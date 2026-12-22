@@ -1,3 +1,37 @@
-<section class="section"><div class="container"><%= render "admin/navigation" %><div class="intro"><p class="eyebrow">Enquiry #<%= @inquiry.id %></p><h1><%= @inquiry.kind.humanize %></h1></div>
-<div class="form-layout"><dl class="detail-list"><% { "Name" => @inquiry.adult_name, "Email" => @inquiry.email, "Phone" => @inquiry.phone, "Grade" => @inquiry.grade, "Preferred date" => @inquiry.preferred_date, "Message" => @inquiry.message }.each do |label,value| %><div><dt><%= label %></dt><dd><%= value.presence || "—" %></dd></div><% end %></dl>
-<div class="aside"><h3>Review status</h3><% if @inquiry.errors.any? %><div class="errors"><%= @inquiry.errors.full_messages.to_sentence %></div><% end %><%= form_with model: [:admin, @inquiry], class: "form", local: true do |f| %><div class="field full"><%= f.label :status %><%= f.select :status, Inquiry::STATUSES.map { |s| [s.humanize,s] } %></div><%= f.submit "Update status", class: "button primary full" %><% end %></div></div></div></section>
+<section class="section">
+	<div class="container">
+		<%= render "admin/navigation" %>
+		<div class="intro">
+			<p class="eyebrow">Enquiry #<%= @inquiry.id %></p>
+			<h1><%= @inquiry.kind.humanize %></h1>
+		</div>
+
+		<div class="form-layout">
+			<dl class="detail-list">
+				<% { "Name" => @inquiry.adult_name, "Email" => @inquiry.email, "Phone" => @inquiry.phone, "Grade" => @inquiry.grade, "Preferred date" => @inquiry.preferred_date, "Message" => @inquiry.message }.each do |label,value| %>
+				<div>
+					<dt><%= label %></dt>
+					<dd><%= value.presence || "—" %></dd>
+				</div>
+				<% end %>
+			</dl>
+
+			<div class="aside">
+				<h3>Review status</h3>
+				<% if @inquiry.errors.any? %>
+					<div class="errors">
+						<%= @inquiry.errors.full_messages.to_sentence %>
+					</div>
+				<% end %>
+
+				<%= form_with model: [:admin, @inquiry], class: "form", local: true do |f| %>
+					<div class="field full">
+						<%= f.label :status %>
+						<%= f.select :status, Inquiry::STATUSES.map { |s| [s.humanize,s] } %>
+					</div>
+					<%= f.submit "Update status", class: "button primary full" %>
+				<% end %>
+			</div>
+		</div>
+	</div>
+</section>

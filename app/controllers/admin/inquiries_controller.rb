@@ -1,5 +1,6 @@
 module Admin
   class InquiriesController < BaseController
+
     def index
       @page_title = "Enquiry Inbox"
       @kind = params[:kind].presence_in(Inquiry::KINDS)
@@ -11,10 +12,12 @@ module Admin
       @total = scope.count
       @inquiries = scope.order(created_at: :desc).limit(25).offset((@page - 1) * 25)
     end
+
     def show
       @inquiry = Inquiry.find(params[:id])
       @page_title = "Enquiry"
     end
+
     def update
       @inquiry = Inquiry.find(params[:id])
       @page_title = "Enquiry"
@@ -24,5 +27,6 @@ module Admin
         render :show, status: :unprocessable_entity
       end
     end
+    
   end
 end

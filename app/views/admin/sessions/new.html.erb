@@ -1,5 +1,24 @@
-<section class="section"><div class="container login"><div class="intro"><p class="eyebrow">Staff access</p><h1>Sign in</h1><p>For authorized administrators only.</p></div>
-<%= form_with url: admin_login_path, local: true, class: "form" do |f| %>
-<div class="field"><%= f.label :email, "Email" %><%= f.email_field :email, required: true, autocomplete: "username" %></div>
-<div class="field"><%= f.label :password, "Password" %><%= f.password_field :password, required: true, autocomplete: "current-password" %></div>
-<%= f.submit "Sign in", class: "button primary" %><% end %></div></section>
+<section class="section">
+	<div class="container login">
+		<div class="intro">
+			<p class="eyebrow">Staff access</p>
+			<h1>Sign in</h1>
+			<p>For authorized administrators only.</p>
+		</div>
+		
+		<%= form_with url: admin_login_path, local: true, class: "form" do |f| %>
+
+			<div class="field">
+				<%= f.label :email, "Email" %>
+				<%= f.email_field :email, required: true, autocomplete: "username" %>
+			</div>
+
+			<div class="field">
+				<%= f.label :password, "Password" %>
+				<%= f.password_field :password, required: true, autocomplete: "current-password" %>
+			</div>
+
+			<%= f.submit "Sign in", class: "button primary" %>
+		<% end %>
+	</div>
+</section>

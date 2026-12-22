@@ -1,1 +1,40 @@
-<section class="section"><div class="container"><%= render "admin/navigation" %><div class="intro"><p class="eyebrow">Staff workspace</p><h1>News & calendar</h1><p>Draft or publish school updates and event dates.</p></div><%= link_to "New announcement", new_admin_announcement_path, class: "button primary" %><div class="table-wrap"><table class="data-table"><thead><tr><th>Title</th><th>Type</th><th>Date</th><th>Visibility</th><th>Action</th></tr></thead><tbody><% @announcements.each do |item| %><tr><td><%= item.title %></td><td><%= item.kind.humanize %></td><td><%= item.event_date || "—" %></td><td><%= item.published? ? "Published" : "Draft" %></td><td><%= link_to "Edit", edit_admin_announcement_path(item) %></td></tr><% end %><% if @announcements.empty? %><tr><td colspan="5">No announcements yet.</td></tr><% end %></tbody></table></div></div></section>
+<section class="section">
+	<div class="container">
+		<%= render "admin/navigation" %>
+		<div class="intro">
+			<p class="eyebrow">Staff workspace</p>
+			<h1>News & calendar</h1>
+			<p>Draft or publish school updates and event dates.</p>
+		</div><%= link_to "New announcement", new_admin_announcement_path, class: "button primary" %>
+		<div class="table-wrap">
+			<table class="data-table">
+				<thead>
+					<tr>
+						<th>Title</th>
+						<th>Type</th>
+						<th>Date</th>
+						<th>Visibility</th>
+						<th>Action</th>
+					</tr>
+				</thead>
+				<tbody>
+					<% @announcements.each do |item| %>
+						<tr>
+							<td><%= item.title %></td>
+							<td><%= item.kind.humanize %></td>
+							<td><%= item.event_date || "—" %></td>
+							<td><%= item.published? ? "Published" : "Draft" %></td>
+							<td><%= link_to "Edit", edit_admin_announcement_path(item) %></td>
+						</tr>
+					<% end %>
+					<% if @announcements.empty? %>
+						<tr>
+							<td colspan="5">No announcements yet.</td>
+						</tr>
+					<% end %>
+				</tbody>
+			</table>
+		</div>
+	</div>
+</section>
+
