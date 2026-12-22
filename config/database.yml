@@ -2,6 +2,10 @@ default: &default
   adapter: postgresql
   encoding: unicode
   pool: <%= ENV.fetch("RAILS_MAX_THREADS", 5) %>
+  username: <%= require 'json'; JSON.generate(ENV["CEDARBRIDGE_DB_USERNAME"] || ENV["PGUSER"]) %>
+  password: <%= require 'json'; JSON.generate(ENV["CEDARBRIDGE_DB_PASSWORD"] || ENV["PGPASSWORD"]) %>
+  host: localhost
+  port: 5432
 
 development:
   <<: *default
