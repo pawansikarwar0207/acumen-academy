@@ -1,1 +1,23 @@
-<section class="subhero"><div class="container"><p class="eyebrow">School resources</p><h1>News & events</h1><p>Find published school updates, community announcements and upcoming events.</p></div></section><section class="section"><div class="container"><h2>Latest updates</h2><div class="listing"><% if @news.empty? %><p>No published news yet. Check back for updates.</p><% end %><% @news.each do |item| %><article><span class="date-label"><%= l(item.created_at.to_date, format: :long) %></span><h3><%= item.title %></h3><p><%= item.body %></p></article><% end %></div><h2 class="listing-heading">Upcoming events</h2><div class="listing"><% if @events.empty? %><p>No upcoming events have been posted.</p><% end %><% @events.each do |item| %><article><span class="date-label"><%= l(item.event_date, format: :long) %></span><h3><%= item.title %></h3><p><%= item.body %></p></article><% end %></div></div></section>
+<section class="subhero">
+  <div class="container">
+    <p class="eyebrow">School resources</p>
+    <h1>News & events</h1>
+    <p>Find published school updates, community announcements and upcoming events.</p>
+  </div>
+</section>
+<section class="section">
+  <div class="container">
+    <h2>Latest updates</h2>
+    <div class="listing"><% if @news.empty? %> <p>No published news yet. Check back for updates.</p><% end %><% @news.each do |item| %> <article>
+        <span class="date-label"><%= l(item.created_at.to_date, format: :long) %> </span>
+        <h3><%= item.title %> </h3>
+        <p><%= item.body %> </p>
+      </article><% end %> </div>
+    <h2 class="listing-heading">Upcoming events</h2>
+    <div class="listing"><% if @events.empty? %> <p>No upcoming events have been posted.</p><% end %><% @events.each do |item| %> <article>
+        <span class="date-label"><%= l(item.event_date, format: :long) %> </span>
+        <h3><%= item.title %> </h3>
+        <p><%= item.body %> </p>
+      </article><% end %> </div>
+  </div>
+</section>
