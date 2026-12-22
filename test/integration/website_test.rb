@@ -1,5 +1,7 @@
 require "test_helper"
+
 class WebsiteTest < ActionDispatch::IntegrationTest
+
   test "public pages render" do
     paths = %w[/ /about /admissions /academics /elementary-school /middle-school /high-school /child-programs /islamic-studies /arabic-language /student-life /summer-programs /academic-calendar /news-events /family-portal /careers /contact /apply /schedule-tour /request-info /donate]
     paths.each do |path|
@@ -7,6 +9,7 @@ class WebsiteTest < ActionDispatch::IntegrationTest
       assert_response :success, path
     end
   end
+
   test "a valid enquiry is saved without accepting admin status" do
     assert_difference("Inquiry.count", 1) do
       post inquiries_path, params: { inquiry: { kind: "admission", adult_name: "Test Adult", email: "test@example.invalid", status: "closed" } }
@@ -14,18 +17,21 @@ class WebsiteTest < ActionDispatch::IntegrationTest
     assert_redirected_to root_path
     assert_equal "new", Inquiry.last.status
   end
+
   test "invalid inquiry is rejected" do
     assert_no_difference("Inquiry.count") do
       post inquiries_path, params: { inquiry: { kind: "contact", adult_name: "", email: "bad" } }
     end
     assert_response :unprocessable_entity
   end
+
   test "admin routes require login" do
     get admin_inquiries_path
     assert_redirected_to admin_login_path
     get admin_announcements_path
     assert_redirected_to admin_login_path
   end
+
   test "authorized admin can change enquiry status and publish event" do
     admin = AdminUser.create!(email: "admin@example.invalid", password: "local-test-password")
     item = Inquiry.create!(kind: "contact", adult_name: "Test Adult", email: "parent@example.invalid")
@@ -43,6 +49,7 @@ class WebsiteTest < ActionDispatch::IntegrationTest
     get admin_inquiries_path
     assert_redirected_to admin_login_path
   end
+  
   test "draft announcement is not public" do
     Announcement.create!(kind: "news", title: "Private draft", body: "Not public", published: false)
     get news_events_path
