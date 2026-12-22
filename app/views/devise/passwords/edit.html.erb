@@ -1,0 +1,37 @@
+<% @page_title = "Reset Password" %>
+
+<section class="auth-section">
+  <div class="auth-container">
+    <%= render "devise/shared/auth_visual" %>
+
+    <div class="auth-panel">
+      <div class="auth-content">
+        <p class="auth-eyebrow">Account Security</p>
+        <h1>Reset your password</h1>
+        <p class="auth-description">
+          Choose a new password for your account.
+        </p>
+
+        <%= render "devise/shared/error_messages", resource: resource %>
+
+        <%= form_for(resource, as: resource_name, url: password_path(resource_name), html: {method: :put, class: "auth-form"}) do |f| %>
+          <%= f.hidden_field :reset_password_token %>
+          <%= render "devise/shared/auth_password", form: f, attribute: :password, label: "New password", autocomplete: "new-password" %>
+
+          <% if @minimum_password_length %>
+            <p class="auth-hint">
+              Minimum <%= @minimum_password_length %> characters.
+            </p>
+          <% end %>
+
+          <%= render "devise/shared/auth_password", form: f, attribute: :password_confirmation, label: "Confirm new password", autocomplete: "new-password" %>
+          <%= f.submit "Update password", class: "auth-submit" %>
+        <% end %>
+
+        <p class="auth-bottom">
+          <%= link_to "Back to sign in", new_session_path(resource_name), class: "auth-link" %>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>

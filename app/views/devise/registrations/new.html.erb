@@ -1,0 +1,45 @@
+<% @page_title = "Create Account" %>
+
+<section class="auth-section">
+  <div class="auth-container">
+    <%= render "devise/shared/auth_visual" %>
+
+    <div class="auth-panel">
+      <div class="auth-content">
+        <p class="auth-eyebrow">Join Our Community</p>
+        <h1>Create an account</h1>
+        <p class="auth-description">
+          Begin your journey with Acumen Academy.
+        </p>
+
+        <%= render "devise/shared/error_messages", resource: resource %>
+
+        <%= form_for(resource, as: resource_name, url: registration_path(resource_name), html: { class: "auth-form" }) do |f| %>
+
+          <div class="auth-field">
+            <%= f.label :email, "Email address" %>
+            <%= f.email_field :email, autofocus: true, autocomplete: "email", placeholder: "you@example.com", required: true %>
+          </div>
+
+          <%= render "devise/shared/auth_password", form: f, attribute: :password, label: "Password", autocomplete: "new-password" %>
+
+          <% if @minimum_password_length %>
+            <p class="auth-hint">
+              Minimum <%= @minimum_password_length %> characters.
+            </p>
+          <% end %>
+
+          <%= render "devise/shared/auth_password", form: f, attribute: :password_confirmation, label: "Confirm password", autocomplete: "new-password" %>
+
+          <%= f.submit "Create account", class: "auth-submit" %>
+        <% end %>
+
+        <p class="auth-bottom">
+          Already have an account?
+
+          <%= link_to "Sign in", new_session_path(resource_name), class: "auth-link" %>
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
