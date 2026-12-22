@@ -1,11 +1,28 @@
-<section class="subhero"><div class="container"><p class="eyebrow">Connect with Cedarbridge</p><h1><%= @page_title %></h1><p><%= {"admission"=>"Start the admissions conversation. This is an initial enquiry, not a completed enrollment application.", "information"=>"Tell us which program your family is exploring.", "tour"=>"Provide your preferred date. Staff will confirm availability.", "contact"=>"Ask about learning, programs and community participation.", "career"=>"Tell us about your professional interests; no open positions are implied.", "donation"=>"Ask about supporting educational initiatives. No payment is collected."}.fetch(@kind, "Send a message.") %></p></div></section><section class="section"><div class="container form-layout"><aside class="aside"><h3>Before you submit</h3><p>Please use your own adult contact details. Do not include student names, birth dates, medical records or other sensitive information.</p><p>School contact information and official policies should be configured before launch.</p><div class="actions"><a class="button outline" href="/academics">Explore programs</a></div></aside><div><h2>Send an enquiry</h2><% if @inquiry.errors.any? %><div class="errors" role="alert"><strong>Please review:</strong><ul><% @inquiry.errors.full_messages.each do |message| %><li><%= message %></li><% end %></ul></div><% end %><%= form_with model: @inquiry, url: inquiries_path, local: true, class: "form" do |f| %>
-<%= f.hidden_field :kind %>
-<div class="field"><%= f.label :adult_name, "Your full name *" %><%= f.text_field :adult_name, required: true, maxlength: 120, autocomplete: "name" %></div>
-<div class="field"><%= f.label :email, "Email *" %><%= f.email_field :email, required: true, maxlength: 254, autocomplete: "email" %></div>
-<div class="field"><%= f.label :phone, "Phone (optional)" %><%= f.telephone_field :phone, maxlength: 40, autocomplete: "tel" %></div>
-<% if %w[admission information tour].include?(@kind) %><div class="field"><%= f.label :grade, "Grade of interest" %><%= f.select :grade, Inquiry::GRADES, include_blank: "Select grade" %></div><% end %>
-<% if @kind == "tour" %><div class="field"><%= f.label :preferred_date, "Preferred tour date *" %><%= f.date_field :preferred_date, required: true, min: Date.current %></div><% end %>
-<div class="field full"><%= f.label :message, "What would you like to know?" %><%= f.text_area :message, maxlength: 2000, placeholder: "Please do not include private student information." %></div>
-<p class="form-note full">Your enquiry will be stored for review by authorized school staff. Do not provide sensitive details.</p>
-<%= f.submit "Send enquiry", class: "button primary full" %>
-<% end %></div></div></section>
+<section class="subhero">
+  <div class="container">
+    <p class="eyebrow">Connect with Acumen Academy</p>
+    <h1><%= @page_title %> </h1>
+    <p><%= {"admission"=>"Start the admissions conversation. This is an initial enquiry, not a completed enrollment application.", "information"=>"Tell us which program your family is exploring.", "tour"=>"Provide your preferred date. Staff will confirm availability.", "contact"=>"Ask about learning, programs and community participation.", "career"=>"Tell us about your professional interests; no open positions are implied.", "donation"=>"Ask about supporting educational initiatives. No payment is collected."}.fetch(@kind, "Send a message.") %> </p>
+  </div>
+</section>
+<section class="section">
+  <div class="container form-layout">
+    <aside class="aside">
+      <h3>Before you submit</h3>
+      <p>Please use your own adult contact details. Do not include student names, birth dates, medical records or other sensitive information.</p>
+      <p>School contact information and official policies should be configured before launch.</p>
+      <div class="actions">
+        <a class="button outline" href="/academics">Explore programs</a>
+      </div>
+    </aside>
+    <div>
+      <h2>Send an enquiry</h2><% if @inquiry.errors.any? %> <div class="errors" role="alert">
+        <strong>Please review:</strong>
+        <ul><% @inquiry.errors.full_messages.each do |message| %> <li><%= message %> </li><% end %> </ul>
+      </div><% end %><%= form_with model: @inquiry, url: inquiries_path, local: true, class: "form" do |f| %><%= f.hidden_field :kind %> <div class="field"><%= f.label :adult_name, "Your full name *" %><%= f.text_field :adult_name, required: true, maxlength: 120, autocomplete: "name" %> </div>
+      <div class="field"><%= f.label :email, "Email *" %><%= f.email_field :email, required: true, maxlength: 254, autocomplete: "email" %> </div>
+      <div class="field"><%= f.label :phone, "Phone (optional)" %><%= f.telephone_field :phone, maxlength: 40, autocomplete: "tel" %> </div><% if %w[admission information tour].include?(@kind) %> <div class="field"><%= f.label :grade, "Grade of interest" %><%= f.select :grade, Inquiry::GRADES, include_blank: "Select grade" %> </div><% end %><% if @kind == "tour" %> <div class="field"><%= f.label :preferred_date, "Preferred tour date *" %><%= f.date_field :preferred_date, required: true, min: Date.current %> </div><% end %> <div class="field full"><%= f.label :message, "What would you like to know?" %><%= f.text_area :message, maxlength: 2000, placeholder: "Please do not include private student information." %> </div>
+      <p class="form-note full">Your enquiry will be stored for review by authorized school staff. Do not provide sensitive details.</p><%= f.submit "Send enquiry", class: "button primary full" %><% end %>
+    </div>
+  </div>
+</section>

@@ -11,6 +11,7 @@ class CreateInquiries < ActiveRecord::Migration[8.1]
       t.string :status, null: false, default: "new"
       t.timestamps
     end
+    
     add_index :inquiries, [:kind, :status, :created_at]
     add_check_constraint :inquiries, "kind IN ('admission','information','tour','contact','career','donation')", name: "inquiries_kind_check"
     add_check_constraint :inquiries, "status IN ('new','reviewing','closed')", name: "inquiries_status_check"

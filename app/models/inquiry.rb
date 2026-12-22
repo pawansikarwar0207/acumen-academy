@@ -14,6 +14,7 @@ class Inquiry < ApplicationRecord
   validates :message, length: { maximum: 2000 }, allow_blank: true
   validates :preferred_date, presence: true, if: -> { kind == "tour" }
   validate :future_tour_date, on: :create
+  
   before_validation { self.email = email.to_s.strip.downcase }
 
   private
