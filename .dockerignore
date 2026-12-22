@@ -1,0 +1,5 @@
+.env
+.git
+preview
+log/*
+tmp/*
