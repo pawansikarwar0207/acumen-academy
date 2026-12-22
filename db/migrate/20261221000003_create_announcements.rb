@@ -8,6 +8,7 @@ class CreateAnnouncements < ActiveRecord::Migration[8.1]
       t.boolean :published, default: false, null: false
       t.timestamps
     end
+    
     add_index :announcements, [:kind, :published, :event_date]
     add_check_constraint :announcements, "kind IN ('news','event')", name: "announcements_kind_check"
   end
