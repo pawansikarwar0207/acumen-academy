@@ -1,4 +1,4 @@
-# Cedarbridge Academy: Rails + PostgreSQL school website
+<!-- # Cedarbridge Academy: Rails + PostgreSQL school website
 
 Original demonstration branding and content, inspired by the public information architecture of the reference academy. No copied school logo, exact design, accreditation, verified operational claims, third-party payment forms, or student portal credentials are included.
 
@@ -79,4 +79,4 @@ Use a separate test database. Integration tests cover public routes, validations
 
 Configure secure environment variables (DATABASE_URL, SECRET_KEY_BASE), HTTPS, verified school identity/contact details, accessibility and privacy notices, retention and access policies, backups, shared rate limiting for multi-instance deployments, monitoring and a school-approved admissions workflow. Configure any external Family Portal or payment provider only with authorized account details. No real donations or email delivery are enabled. Ensure a secure approach to personal student information; these enquiry forms intentionally avoid student identity and sensitive fields.
 
-**Verification limitation:** Ruby/PostgreSQL are not installed in the source-generation environment. This is a complete source project prepared for local installation, not a tested Rails deployment. Run bundle install, migrations and tests on your machine. Static preview and relative assets can be inspected separately.
+**Verification limitation:** Ruby/PostgreSQL are not installed in the source-generation environment. This is a complete source project prepared for local installation, not a tested Rails deployment. Run bundle install, migrations and tests on your machine. Static preview and relative assets can be inspected separately. -->
