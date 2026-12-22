@@ -1,0 +1,174 @@
+/* Acumen Academy Toast Notifications */
+
+.toast-container {
+  position: fixed;
+  top: 24px;
+  right: 24px;
+  z-index: 9999;
+  width: min(380px, calc(100% - 48px));
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  pointer-events: none;
+}
+
+.flash-toast {
+  --toast-color: #16834b;
+
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  padding: 17px 16px 20px;
+  background: #ffffff;
+  border: 1px solid #dbe1e9;
+  border-left: 4px solid var(--toast-color);
+  border-radius: 12px;
+  box-shadow: 0 12px 35px rgba(6, 30, 66, 0.15);
+  overflow: hidden;
+  pointer-events: auto;
+  animation: toast-slide-in 0.4s ease both;
+}
+
+.toast-success {
+  --toast-color: #16834b;
+}
+
+.toast-error {
+  --toast-color: #dc2626;
+}
+
+.toast-warning {
+  --toast-color: #b78616;
+}
+
+.toast-info {
+  --toast-color: #2563eb;
+}
+
+.toast-icon {
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border: 2px solid var(--toast-color);
+  border-radius: 50%;
+  color: var(--toast-color);
+  font-size: 18px;
+  font-weight: 800;
+}
+
+.toast-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.toast-title {
+  display: block;
+  color: #061e42;
+  font-size: 15px;
+  font-weight: 750;
+  margin-bottom: 4px;
+}
+
+.toast-message {
+  color: #516075;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.toast-close {
+  flex-shrink: 0;
+  background: transparent;
+  border: 0;
+  color: #68768a;
+  font-size: 23px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 2px 5px;
+}
+
+.toast-close:hover {
+  color: #061e42;
+}
+
+.toast-progress {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 3px;
+  background: #d9aa2c;
+  transform-origin: left;
+}
+
+.toast-progress.is-running {
+  animation: toast-countdown 5s linear forwards;
+}
+
+.flash-toast.is-closing {
+  animation: toast-slide-out 0.3s ease forwards;
+  pointer-events: none;
+}
+
+@keyframes toast-slide-in {
+  from {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes toast-slide-out {
+  from {
+    opacity: 1;
+    transform: translateX(0);
+  }
+
+  to {
+    opacity: 0;
+    transform: translateX(40px);
+  }
+}
+
+@keyframes toast-countdown {
+  from {
+    transform: scaleX(1);
+  }
+
+  to {
+    transform: scaleX(0);
+  }
+}
+
+/* Mobile responsiveness */
+
+@media (max-width: 600px) {
+  .toast-container {
+    top: 14px;
+    right: 14px;
+    width: calc(100% - 28px);
+  }
+
+  .flash-toast {
+    padding: 14px 12px 17px;
+  }
+}
+
+/* Accessibility */
+
+@media (prefers-reduced-motion: reduce) {
+  .flash-toast,
+  .flash-toast.is-closing,
+  .toast-progress.is-running {
+    animation: none;
+  }
+}

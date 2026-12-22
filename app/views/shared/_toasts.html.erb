@@ -1,0 +1,47 @@
+<%
+  toast_types = {
+    notice:  { style: "success", title: "Success", icon: "✓" },
+    success: { style: "success", title: "Success", icon: "✓" },
+    alert:   { style: "error", title: "Error", icon: "!" },
+    error:   { style: "error", title: "Error", icon: "!" },
+    warning: { style: "warning", title: "Warning", icon: "!" },
+    info:    { style: "info", title: "Information", icon: "i" }
+  }
+
+  messages = toast_types.filter_map do |type, options|
+    [options, flash[type]] if flash[type].present?
+  end
+%>
+
+<% if messages.any? %>
+  <div class="toast-container" aria-label="Notifications">
+
+    <% messages.each do |options, message| %>
+
+      <div class="flash-toast toast-<%= options[:style] %>" data-toast data-toast-duration="<%= options[:style] == 'error' ? 0 : 5000 %>" role="<%= options[:style] == 'error' ? 'alert' : 'status' %>">
+
+        <div class="toast-icon" aria-hidden="true">
+          <%= options[:icon] %>
+        </div>
+
+        <div class="toast-content">
+          <strong class="toast-title">
+            <%= options[:title] %>
+          </strong>
+
+          <p class="toast-message">
+            <%= message %>
+          </p>
+        </div>
+
+        <button type="button" class="toast-close" aria-label="Dismiss notification" data-toast-close>
+          &times;
+        </button>
+
+        <% unless options[:style] == "error" %>
+          <div class="toast-progress" aria-hidden="true"></div>
+        <% end %>
+      </div>
+    <% end %>
+  </div>
+<% end %>
