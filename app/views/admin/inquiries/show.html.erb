@@ -1,37 +1,99 @@
-<section class="section">
-	<div class="container">
-		<%= render "admin/navigation" %>
-		<div class="intro">
-			<p class="eyebrow">Enquiry #<%= @inquiry.id %></p>
-			<h1><%= @inquiry.kind.humanize %></h1>
-		</div>
+<div class="admin-page">
+  <div class="admin-breadcrumb">
+    <%= link_to "Dashboard", admin_root_path %>
+    <span>/</span>
+    <%= link_to "Enquiry inbox", admin_inquiries_path %>
+    <span>/</span>
+    <span>Enquiry #<%= @inquiry.id %></span>
+  </div>
 
-		<div class="form-layout">
-			<dl class="detail-list">
-				<% { "Name" => @inquiry.adult_name, "Email" => @inquiry.email, "Phone" => @inquiry.phone, "Grade" => @inquiry.grade, "Preferred date" => @inquiry.preferred_date, "Message" => @inquiry.message }.each do |label,value| %>
-				<div>
-					<dt><%= label %></dt>
-					<dd><%= value.presence || "—" %></dd>
-				</div>
-				<% end %>
-			</dl>
+  <div class="admin-page-heading">
+    <div>
+      <h1>
+        <%= @inquiry.kind.humanize %> enquiry #<%= @inquiry.id %>
+      </h1>
+      <p>
+        Received on <%= l(@inquiry.created_at, format: :long) %>
+      </p>
+    </div>
+    <span class="admin-status status-<%= @inquiry.status %>">
+      <%= @inquiry.status.humanize %>
+    </span>
+  </div>
 
-			<div class="aside">
-				<h3>Review status</h3>
-				<% if @inquiry.errors.any? %>
-					<div class="errors">
-						<%= @inquiry.errors.full_messages.to_sentence %>
-					</div>
-				<% end %>
+  <div class="admin-detail-grid">
+    <section class="admin-panel">
+      <div class="admin-panel-header">
+        <h2>Contact information</h2>
+      </div>
 
-				<%= form_with model: [:admin, @inquiry], class: "form", local: true do |f| %>
-					<div class="field full">
-						<%= f.label :status %>
-						<%= f.select :status, Inquiry::STATUSES.map { |s| [s.humanize,s] } %>
-					</div>
-					<%= f.submit "Update status", class: "button primary full" %>
-				<% end %>
-			</div>
-		</div>
-	</div>
-</section>
+      <dl class="admin-detail-list">
+        <div>
+          <dt>Full name</dt>
+          <dd><%= @inquiry.adult_name %></dd>
+        </div>
+
+        <div>
+          <dt>Email address</dt>
+          <dd><%= mail_to @inquiry.email %></dd>
+        </div>
+
+        <div>
+          <dt>Phone number</dt>
+          <dd><%= @inquiry.phone.presence || "—" %></dd>
+        </div>
+
+        <div>
+          <dt>Enquiry type</dt>
+          <dd><%= @inquiry.kind.humanize %></dd>
+        </div>
+
+        <div>
+          <dt>Grade</dt>
+          <dd><%= @inquiry.grade.presence || "—" %></dd>
+        </div>
+
+        <div>
+          <dt>Preferred date</dt>
+          <dd><%= @inquiry.preferred_date || "—" %></dd>
+        </div>
+      </dl>
+
+      <div class="admin-message-box">
+        <h3>Message</h3>
+        <p class="admin-message-content">
+          <%= @inquiry.message.presence || "No message provided." %>
+        </p>
+      </div>
+    </section>
+
+    <section class="admin-panel admin-status-panel">
+      <div class="admin-panel-header">
+        <h2>Review status</h2>
+      </div>
+
+      <div class="admin-current-status">
+        <span>Current status</span>
+        <span class="admin-status status-<%= @inquiry.status %>">
+          <%= @inquiry.status.humanize %>
+        </span>
+      </div>
+
+      <% if @inquiry.errors.any? %>
+        <div class="errors" role="alert">
+          <%= @inquiry.errors.full_messages.to_sentence %>
+        </div>
+      <% end %>
+
+      <%= form_with model: [:admin, @inquiry], local: true, class: "admin-editor-form" do |f| %>
+        <div class="admin-field">
+          <%= f.label :status, "Update status" %>
+          <%= f.select :status, Inquiry::STATUSES.map { |status| [status.humanize, status] } %>
+        </div>
+        <%= f.submit "Update status", class: "admin-gold-button admin-full-button" %>
+      <% end %>
+
+      <%= link_to "Back to enquiry inbox", admin_inquiries_path, class: "admin-outline-button admin-full-button" %>
+    </section>
+  </div>
+</div>

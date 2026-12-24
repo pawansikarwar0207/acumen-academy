@@ -1,66 +1,129 @@
-<section class="section">
-	<div class="container">
-		<%= render "admin/navigation" %>
-		<div class="intro">
-			<p class="eyebrow">Staff workspace</p>
-			<h1>Enquiry inbox</h1>
-			<p><%= @total %> matching records</p>
-		</div>
-		<%= form_with url: admin_inquiries_path, method: :get, local: true, class: "filter" do |f| %>
+<div class="admin-page">
+  <div class="admin-page-heading">
+    <div>
+      <h1>Enquiry inbox</h1>
+      <p>
+        <%= pluralize(@total, "matching enquiry") %>
+      </p>
+    </div>
+    <%= link_to "Back to dashboard", admin_root_path, class: "admin-outline-button" %>
+  </div>
 
-			<div>
-				<%= f.label :kind, "Type" %>
-				<%= f.select :kind, Inquiry::KINDS.map { |k| [k.humanize, k] }, { selected: @kind, include_blank: "All types" } %>
-			</div>
+  <section class="admin-panel">
+    <div class="admin-panel-header">
+      <h2>Filter enquiries</h2>
+    </div>
 
-			<div>
-				<%= f.label :status, "Status" %>
-				<%= f.select :status, Inquiry::STATUSES.map { |s| [s.humanize, s] }, { selected: @status, include_blank: "All statuses" } %>
-			</div>
+    <%= form_with url: admin_inquiries_path, method: :get, local: true, class: "admin-filter-form" do |f| %>
+      <div class="admin-field">
+        <%= f.label :kind, "Enquiry type" %>
+        <%= f.select :kind, Inquiry::KINDS.map { |kind| [kind.humanize, kind] }, {selected: @kind, include_blank: "All types" } %>
+      </div>
 
-			<%= f.submit "Filter", class: "button primary" %>
-		<% end %>
-		<div class="table-wrap">
-			<table class="data-table">
-				<thead>
-					<tr>
-						<th>Received</th>
-						<th>Type</th>
-						<th>Name</th>
-						<th>Email</th>
-						<th>Status</th>
-						<th>Action</th>
-					</tr>
-				</thead>
-				<tbody>
-					<% @inquiries.each do |record| %>
-						<tr>
-							<td><%= l(record.created_at, format: :short) %></td>
-							<td><%= record.kind.humanize %></td>
-							<td><%= record.adult_name %></td>
-							<td><%= record.email %></td>
-							<td>
-								<span class="tag"><%= record.status.humanize %></span>
-							</td>
-							<td><%= link_to "Open", admin_inquiry_path(record) %></td>
-						</tr>
-					<% end %>
-					<% if @inquiries.empty? %>
-					<tr>
-						<td colspan="6">No matching enquiries.</td>
-					</tr>
-					<% end %>
-				</tbody>
-			</table>
-		</div>
+      <div class="admin-field">
+        <%= f.label :status, "Status" %>
+        <%= f.select :status, Inquiry::STATUSES.map { |status| [status.humanize, status] }, {selected: @status, include_blank: "All statuses"} %>
+      </div>
 
-		<div class="actions">
-			<% if @page > 1 %>
-				<%= link_to "Previous", admin_inquiries_path(page: @page - 1, kind: @kind, status: @status), class: "button outline" %>
-			<% end %>
-			<% if @page * 25 < @total %>
-				<%= link_to "Next", admin_inquiries_path(page: @page + 1, kind: @kind, status: @status), class: "button outline" %>
-			<% end %>
-		</div>
-	</div>
-</section>
+      <div class="admin-filter-actions">
+        <%= f.submit "Apply filters", class: "admin-gold-button" %>
+        <%= link_to "Reset", admin_inquiries_path, class: "admin-outline-button" %>
+      </div>
+    <% end %>
+  </section>
+
+  <section class="admin-panel">
+    <div class="admin-panel-header">
+      <h2>All enquiries</h2>
+      <span class="admin-record-count">
+        <%= @total %> records
+      </span>
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table admin-management-table">
+        <thead>
+          <tr>
+            <th>Reference</th>
+            <th>Received</th>
+            <th>Type</th>
+            <th>Name</th>
+            <th>Email</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% @inquiries.each do |record| %>
+            <tr>
+              <td>
+                <strong>#<%= record.id %></strong>
+              </td>
+              <td>
+                <%= l(record.created_at, format: :short) %>
+              </td>
+              <td>
+                <span class="admin-type-badge">
+                  <%= record.kind.humanize %>
+                </span>
+              </td>
+              <td>
+                <strong><%= record.adult_name %></strong>
+              </td>
+              <td>
+                <span class="admin-table-email">
+                  <%= record.email %>
+                </span>
+              </td>
+              <td>
+                <span class="admin-status status-<%= record.status %>">
+                  <%= record.status.humanize %>
+                </span>
+              </td>
+              <td>
+                <%= link_to "Open →", admin_inquiry_path(record), class: "admin-table-action" %>
+              </td>
+            </tr>
+          <% end %>
+     
+          <% if @inquiries.empty? %>
+            <tr>
+              <td colspan="7" class="admin-empty">
+                <strong>No matching enquiries.</strong>
+                <p>
+                  Try adjusting your enquiry filters.
+                </p>
+              </td>
+            </tr>
+          <% end %>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="admin-pagination">
+      <span class="admin-pagination-summary">
+        <% if @inquiries.any? %>
+          Showing
+          <%= ((@page - 1) * 25) + 1 %>–<%= [@page * 25, @total].min %>
+          of <%= @total %> records
+        <% else %>
+          No records on this page
+        <% end %>
+      </span>
+
+      <div class="admin-pagination-actions">
+        <% if @page > 1 %>
+          <%= link_to "← Previous", admin_inquiries_path(page: @page - 1, kind: @kind, status: @status), class: "admin-outline-button" %>
+        <% end %>
+
+        <span class="admin-page-number">
+          Page <%= @page %>
+        </span>
+
+        <% if @page * 25 < @total %>
+          <%= link_to "Next →", admin_inquiries_path(page: @page + 1, kind: @kind, status: @status), class: "admin-outline-button" %>
+        <% end %>
+      </div>
+    </div>
+  </section>
+</div>
