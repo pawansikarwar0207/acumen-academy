@@ -18,11 +18,16 @@ Rails.application.routes.draw do
   post "/inquiries", to: "inquiries#create", as: :inquiries
   
   namespace :admin do
-    root "inquiries#index"
+    root "dashboard#index"
+
+    get "access", to: "access#show"
+
     get "login", to: "sessions#new"
     post "login", to: "sessions#create"
     delete "logout", to: "sessions#destroy"
+
     resources :inquiries, only: %i[index show update]
+
     resources :announcements, except: %i[show destroy]
   end
   

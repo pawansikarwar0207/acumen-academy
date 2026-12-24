@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#11163d">
+    <title>
+      <%= @page_title || "Administration" %> | Acumen Academy
+    </title>
+
+    <%= csrf_meta_tags %>
+
+    <link rel="icon" type="image/png" href="/assets/acumen-logo.png">
+    <link rel="stylesheet" href="/assets/site.css">
+    <link rel="stylesheet" href="/assets/toast.css">
+    <link rel="stylesheet" href="/assets/admin.css">
+
+    <script defer src="/assets/toast.js"></script>
+    <script defer src="/assets/admin.js"></script>
+  </head>
+
+  <body class="admin-shell">
+    <a class="skip" href="#admin-content">Skip to content</a>
+
+    <aside class="admin-sidebar" id="admin-sidebar">
+      <%= link_to admin_root_path, class: "admin-brand" do %>
+        <img src="/assets/acumen-logo.png" alt="Acumen Academy">
+      <% end %>
+
+      <div class="admin-sidebar-label">Staff workspace</div>
+
+      <div class="admin-side-links" role="navigation" aria-label="Admin navigation">
+        <%= link_to "Dashboard", admin_root_path, class: controller_path == "admin/dashboard" ? "active" : "", aria: {current: controller_path == "admin/dashboard" ? "page" : nil} %>
+
+        <%= link_to "Enquiry inbox", admin_inquiries_path, class: controller_path == "admin/inquiries" ? "active" : "", aria: {current: controller_path == "admin/inquiries" ? "page" : nil } %>
+
+        <%= link_to "News & calendar", admin_announcements_path, class: controller_path == "admin/announcements" ? "active" : "", aria: {current: controller_path == "admin/announcements" ? "page" : nil } %>
+      </div>
+
+      <div class="admin-sidebar-bottom">
+        <%= link_to "View website", root_path, class: "admin-website-link" %>
+        <%= button_to "Sign out", admin_logout_path, method: :delete, class: "admin-logout" %>
+      </div>
+    </aside>
+
+    <div class="admin-workspace">
+      <div class="admin-topbar">
+        <button type="button" class="admin-menu-toggle" aria-controls="admin-sidebar" aria-expanded="false" aria-label="Toggle admin navigation">
+          ☰
+        </button>
+
+        <strong class="admin-page-title">
+          <%= @page_title || "Administration" %>
+        </strong>
+
+        <div class="admin-account">
+          <span class="admin-avatar" aria-hidden="true">
+            A
+          </span>
+
+          <div>
+            <strong>Administrator</strong>
+            <small><%= current_admin.email %></small>
+          </div>
+        </div>
+      </div>
+
+      <%= render "shared/toasts" %>
+
+      <main id="admin-content" tabindex="-1">
+        <%= yield %>
+      </main>
+
+      <footer class="admin-footer">
+        © <%= Date.current.year %> Acumen Academy
+      </footer>
+    </div>
+  </body>
+</html>

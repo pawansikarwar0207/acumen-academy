@@ -85,12 +85,14 @@
 					<% end %>
 
           <a class="button primary mobile-apply" href="/apply">Apply now</a>
+          <%= link_to "Admin", admin_access_path, class: "button outline mobile-apply" %>
           <a class="button outline mobile-apply" href="/donate">Support us</a>
         </nav>
 
         <div class="nav-buttons">
         	<a class="button outline" href="/donate">Give</a>
         	<a class="button primary" href="/apply">Apply now</a>
+          <%= link_to "Admin", admin_access_path, class: "button outline" %>
         </div>
       </div>
     </header>

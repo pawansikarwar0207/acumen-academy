@@ -1,0 +1,135 @@
+<div class="admin-dashboard">
+  <section class="admin-welcome">
+    <div>
+      <p class="admin-kicker">Acumen Academy</p>
+      <h1>Welcome, Administrator</h1>
+      <p>Manage school enquiries, announcements and updates.</p>
+    </div>
+
+    <%= link_to "New announcement", new_admin_announcement_path, class: "admin-gold-button" %>
+  </section>
+
+  <div class="admin-stat-grid">
+    <% [
+      ["Total enquiries",
+       @total_inquiries,
+       admin_inquiries_path],
+
+      ["New enquiries",
+       @inquiry_counts.fetch("new", 0),
+       admin_inquiries_path(status: "new")],
+
+      ["Under review",
+       @inquiry_counts.fetch("reviewing", 0),
+       admin_inquiries_path(status: "reviewing")],
+
+      ["Closed enquiries",
+       @inquiry_counts.fetch("closed", 0),
+       admin_inquiries_path(status: "closed")],
+
+      ["Announcements",
+       @total_announcements,
+       admin_announcements_path],
+
+      ["Published announcements",
+       @published_announcements,
+       admin_announcements_path]
+
+    ].each do |label, value, path| %>
+
+      <%= link_to path, class: "admin-stat-card" do %>
+        <span><%= label %></span>
+        <strong><%= value %></strong>
+        <small>View records →</small>
+      <% end %>
+    <% end %>
+  </div>
+
+  <section class="admin-panel">
+    <div class="admin-panel-header">
+      <h2>Recent enquiries</h2>
+      <%= link_to "View all", admin_inquiries_path %>
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Reference</th>
+            <th>Received</th>
+            <th>Type</th>
+            <th>Name</th>
+            <th>Status</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% @recent_inquiries.each do |item| %>
+            <tr>
+              <td>#<%= item.id %></td>
+              <td><%= l(item.created_at, format: :short) %></td>
+              <td><%= item.kind.humanize %></td>
+              <td><%= item.adult_name %></td>
+              <td>
+                <span class="admin-status status-<%= item.status %>">
+                  <%= item.status.humanize %>
+                </span>
+              </td>
+              <td>
+                <%= link_to "Open", admin_inquiry_path(item) %>
+              </td>
+            </tr>
+          <% end %>
+
+          <% if @recent_inquiries.empty? %>
+            <tr>
+              <td colspan="6" class="admin-empty">
+                No enquiries received yet.
+              </td>
+            </tr>
+          <% end %>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="admin-panel">
+    <div class="admin-panel-header">
+      <h2>Recent announcements</h2>
+      <%= link_to "Manage announcements", admin_announcements_path %>
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Type</th>
+            <th>Visibility</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% @recent_announcements.each do |item| %>
+            <tr>
+              <td><%= item.title %></td>
+              <td><%= item.kind.humanize %></td>
+              <td>
+                <span class="admin-status <%= item.published? ? "status-closed" : "status-new" %>">
+                  <%= item.published? ? "Published" : "Draft" %></span>
+              </td>
+              <td><%= link_to "Edit", edit_admin_announcement_path(item) %></td>
+            </tr>
+          <% end %>
+          <% if @recent_announcements.empty? %>
+            <tr>
+              <td colspan="4" class="admin-empty">
+                No announcements yet.
+              </td>
+            </tr>
+          <% end %>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>
