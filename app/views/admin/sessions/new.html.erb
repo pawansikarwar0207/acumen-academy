@@ -1,24 +1,56 @@
-<section class="section">
-	<div class="container login">
-		<div class="intro">
-			<p class="eyebrow">Staff access</p>
-			<h1>Sign in</h1>
-			<p>For authorized administrators only.</p>
-		</div>
-		
-		<%= form_with url: admin_login_path, local: true, class: "form" do |f| %>
+<section class="staff-login-section">
+  <div class="staff-login-container">
+    <div class="staff-login-card">
+      <div class="staff-login-visual">
+        <div class="staff-login-visual-content">
+          <%= link_to root_path, class: "staff-login-brand", aria: { label: "Acumen Academy home" } do %>
+            <img src="/assets/acumen-logo.png" alt="Acumen Academy">
+          <% end %>
 
-			<div class="field">
-				<%= f.label :email, "Email" %>
-				<%= f.email_field :email, required: true, autocomplete: "username" %>
-			</div>
+          <div class="staff-login-visual-text">
+            <p class="staff-login-eyebrow">Acumen Academy</p>
+            <h2>Staff portal</h2>
+            <p>Manage school enquiries, announcements and academic updates.</p>
+          </div>
+        </div>
+      </div>
 
-			<div class="field">
-				<%= f.label :password, "Password" %>
-				<%= f.password_field :password, required: true, autocomplete: "current-password" %>
-			</div>
+      <div class="staff-login-form-panel">
+        <div class="staff-login-icon" aria-hidden="true">
+          <span class="staff-lock-body"></span>
+          <span class="staff-lock-shackle"></span>
+        </div>
 
-			<%= f.submit "Sign in", class: "button primary" %>
-		<% end %>
-	</div>
+        <div class="staff-login-heading">
+          <h1>Staff sign in</h1>
+          <p>For authorized administrators only.</p>
+        </div>
+
+        <%= form_with url: admin_login_path, method: :post, local: true, class: "staff-login-form" do |f| %>
+          <div class="staff-login-field">
+            <%= f.label :email, "Email address" %>
+            <div class="staff-login-input-wrap">
+              <%= f.email_field :email, required: true, autocomplete: "username", placeholder: "Enter your email address", value: params[:email].to_s, class: "staff-login-input" %>
+            </div>
+          </div>
+
+          <div class="staff-login-field">
+            <%= f.label :password, "Password" %>
+            <div class="staff-login-input-wrap staff-password-wrap">
+              <%= f.password_field :password, id: "staff-login-password", required: true, autocomplete: "current-password", placeholder: "Enter your password", class: "staff-login-input" %>
+              <button type="button" class="staff-password-toggle" aria-controls="staff-login-password" aria-pressed="false" aria-label="Show password" data-staff-password-toggle hidden>Show</button>
+            </div>
+          </div>
+
+          <%= f.submit "Sign in", class: "staff-login-submit" %>
+        <% end %>
+
+        <div class="staff-login-footer">
+          <%= link_to "← Back to website", root_path, class: "staff-login-back" %>
+        </div>
+      </div>
+    </div>
+  </div>
 </section>
+
+<script defer src="/assets/staff-login.js"></script>
