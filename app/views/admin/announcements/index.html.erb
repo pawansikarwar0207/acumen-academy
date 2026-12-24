@@ -1,40 +1,59 @@
-<section class="section">
-	<div class="container">
-		<%= render "admin/navigation" %>
-		<div class="intro">
-			<p class="eyebrow">Staff workspace</p>
-			<h1>News & calendar</h1>
-			<p>Draft or publish school updates and event dates.</p>
-		</div><%= link_to "New announcement", new_admin_announcement_path, class: "button primary" %>
-		<div class="table-wrap">
-			<table class="data-table">
-				<thead>
-					<tr>
-						<th>Title</th>
-						<th>Type</th>
-						<th>Date</th>
-						<th>Visibility</th>
-						<th>Action</th>
-					</tr>
-				</thead>
-				<tbody>
-					<% @announcements.each do |item| %>
-						<tr>
-							<td><%= item.title %></td>
-							<td><%= item.kind.humanize %></td>
-							<td><%= item.event_date || "—" %></td>
-							<td><%= item.published? ? "Published" : "Draft" %></td>
-							<td><%= link_to "Edit", edit_admin_announcement_path(item) %></td>
-						</tr>
-					<% end %>
-					<% if @announcements.empty? %>
-						<tr>
-							<td colspan="5">No announcements yet.</td>
-						</tr>
-					<% end %>
-				</tbody>
-			</table>
-		</div>
-	</div>
-</section>
+<div class="admin-page">
+  <div class="admin-page-heading">
+    <div>
+      <h1>News & calendar</h1>
+      <p>Manage school announcements, news and event dates.</p>
+    </div>
+    <%= link_to "+ New announcement", new_admin_announcement_path, class: "admin-gold-button" %>
+  </div>
 
+  <section class="admin-panel">
+    <div class="admin-panel-header">
+      <h2>Announcements</h2>
+      <span class="admin-record-count"><%= pluralize(@announcements.size, "displayed record") %></span>
+    </div>
+
+    <div class="table-wrap">
+      <table class="data-table admin-management-table">
+        <thead>
+          <tr>
+            <th>Title</th>
+            <th>Type</th>
+            <th>Event date</th>
+            <th>Created</th>
+            <th>Visibility</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <% @announcements.each do |item| %>
+            <tr>
+              <td><strong><%= item.title %></strong></td>
+              <td><span class="admin-type-badge"><%= item.kind.humanize %></span></td>
+              <td><%= item.event_date || "—" %></td>
+              <td><%= l(item.created_at, format: :short) %></td>
+              <td>
+                <% if item.published? %>
+                  <span class="admin-status status-closed">Published</span>
+                <% else %>
+                  <span class="admin-status status-new">Draft</span>
+                <% end %>
+              </td>
+              <td><%= link_to "Edit →", edit_admin_announcement_path(item), class: "admin-table-action" %></td>
+            </tr>
+          <% end %>
+
+          <% if @announcements.empty? %>
+            <tr>
+              <td colspan="6" class="admin-empty">
+                <strong>No announcements yet.</strong>
+                <p>Create your first school announcement.</p>
+                <%= link_to "New announcement", new_admin_announcement_path, class: "admin-gold-button" %>
+              </td>
+            </tr>
+          <% end %>
+        </tbody>
+      </table>
+    </div>
+  </section>
+</div>

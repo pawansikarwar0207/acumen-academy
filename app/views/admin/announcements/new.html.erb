@@ -1,9 +1,24 @@
-<section class="section">
-	<div class="container">
-		<%= render "admin/navigation" %>
-		<div class="intro">
-			<h1><%= @page_title %></h1>
-		</div>
-		<%= render "form" %>
-	</div>
-</section>
+<div class="admin-page">
+  <div class="admin-breadcrumb">
+    <%= link_to "Dashboard", admin_root_path %>
+    <span>/</span>
+    <%= link_to "Announcements", admin_announcements_path %>
+    <span>/</span>
+    <span>New announcement</span>
+  </div>
+
+  <div class="admin-page-heading">
+    <div>
+      <h1>Create announcement</h1>
+      <p>Add school news or an upcoming event.</p>
+    </div>
+    <%= link_to "Back to announcements", admin_announcements_path, class: "admin-outline-button" %>
+  </div>
+
+  <section class="admin-panel admin-editor-panel">
+    <div class="admin-panel-header">
+      <h2>Announcement details</h2>
+    </div>
+    <%= render "form", announcement: @announcement %>
+  </section>
+</div>

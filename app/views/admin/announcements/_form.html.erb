@@ -1,33 +1,51 @@
-<% if @announcement.errors.any? %>
-	<div class="errors" role="alert">
-		<%= @announcement.errors.full_messages.to_sentence %>
-	</div>
+<%= form_with model: [:admin, announcement], local: true, class: "admin-editor-form" do |f| %>
+  <% if announcement.errors.any? %>
+    <div class="admin-form-errors" role="alert">
+      <strong>Please correct the following errors:</strong>
+      <ul>
+        <% announcement.errors.full_messages.each do |message| %>
+          <li><%= message %></li>
+        <% end %>
+      </ul>
+    </div>
+  <% end %>
+
+  <div class="admin-editor-grid">
+    <div class="admin-field admin-field-full">
+      <%= f.label :title, "Announcement title" %>
+      <%= f.text_field :title, placeholder: "Enter announcement title", required: true, maxlength: 160 %>
+    </div>
+
+    <div class="admin-field">
+      <%= f.label :kind, "Announcement type" %>
+      <%= f.select :kind, Announcement::KINDS.map { |kind| [kind.humanize, kind] } %>
+    </div>
+
+    <div class="admin-field">
+      <%= f.label :event_date, "Event date" %>
+      <%= f.date_field :event_date %>
+      <small class="admin-field-help">Required for event announcements.</small>
+    </div>
+
+    <div class="admin-field admin-field-full">
+      <%= f.label :body, "Announcement content" %>
+      <%= f.text_area :body, rows: 10, maxlength: 10000, required: true, placeholder: "Write the school announcement..." %>
+    </div>
+
+    <div class="admin-publish-box admin-field-full">
+      <div>
+        <strong>Publication status</strong>
+        <p>Published announcements are visible on the public website. Unpublished announcements remain drafts.</p>
+      </div>
+      <label class="admin-checkbox">
+        <%= f.check_box :published %>
+        <span>Publish announcement</span>
+      </label>
+    </div>
+  </div>
+
+  <div class="admin-form-actions">
+    <%= f.submit(announcement.persisted? ? "Update announcement" : "Create announcement", class: "admin-gold-button") %>
+    <%= link_to "Cancel", admin_announcements_path, class: "admin-outline-button" %>
+  </div>
 <% end %>
-
-<%= form_with model: [:admin, @announcement], local: true, class: "form" do |f| %>
-<div class="field">
-	<%= f.label :kind, "Type" %>
-	<%= f.select :kind, Announcement::KINDS.map { |k| [k.humanize, k] }, { prompt: "Select type" }, required: true %>
-</div>
-
-<div class="field">
-	<%= f.label :event_date, "Event date (required for events)" %>
-	<%= f.date_field :event_date %>
-</div>
-
-<div class="field full">
-	<%= f.label :title %>
-	<%= f.text_field :title, required: true, maxlength: 160 %>
-</div>
-
-<div class="field full">
-	<%= f.label :body, "Announcement" %>
-	<%= f.text_area :body, required: true, maxlength: 10000 %>
-</div>
-
-<div class="full">
-	<%= f.check_box :published %> 
-	<%= f.label :published, "Publish on the public website" %>
-</div>
-
-<%= f.submit "Save announcement", class: "button primary full" %><% end %>
