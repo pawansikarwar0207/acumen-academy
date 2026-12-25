@@ -1,0 +1,26 @@
+<div class="um-role-management">
+  <div class="um-card-header">
+    <h2>Role management</h2>
+  </div>
+
+  <div class="um-current-role">
+    <span>Current role</span>
+    <span class="um-role-badge um-role-<%= user.account_role %>"><%= user.account_role_label %></span>
+  </div>
+
+  <p class="um-role-description">Assign the appropriate role to this user account. Changing the role will require the user to sign in again.</p>
+
+  <%= form_with url: update_role_admin_user_path(user), method: :patch, local: true, class: "um-role-update-form" do |f| %>
+    <div class="um-field">
+      <%= f.label :account_role, "Assign user role" %>
+      <%= f.select :account_role, User::ACCOUNT_ROLES.map { |value, label| [label, value] }, { selected: user.account_role }, { required: true } %>
+    </div>
+
+    <div class="um-role-note">
+      <strong>Administrator access</strong>
+      <p>Assigning a website role does not grant access to the administrator dashboard.</p>
+    </div>
+
+    <%= f.submit "Update role", class: "um-button um-button-primary um-button-full" %>
+  <% end %>
+</div>

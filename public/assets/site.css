@@ -1,13 +1,13 @@
 :root {
-  --navy: #061e42;
-  --forest: #102c52;
+  --navy: #0a1b2b;
+  --forest: #001c44;
   --green: #835b0b;
-  --cream: #faf7ed;
-  --gold: #d9aa2c;
-  --ink: #102747;
-  --muted: #516075;
-  --line: #dbe1e9;
-  --white: #fff;
+  --cream: #eef2f7;
+  --gold: #f1bb1d;
+  --ink: #0e1821;
+  --muted: #697585;
+  --line: #cbdbeb;
+  --white: #ffffff;
 }
 * {
   box-sizing: border-box;
@@ -91,7 +91,7 @@ header {
   top: 0;
   background: white;
   z-index: 50;
-  box-shadow: 0 2px 10px #061e420a;
+  box-shadow: 0 2px 10px #0a1b2b0a;
 }
 .topbar {
   background: var(--navy);
@@ -125,8 +125,8 @@ header {
 .brand-mark {
   width: 43px;
   height: 43px;
-  border: 1px solid #102c52;
-  background: #102c52;
+  border: 1px solid #001c44;
+  background: #001c44;
   border-radius: 12px;
   position: relative;
   display: grid;
@@ -207,7 +207,7 @@ nav a:hover,
   background: white;
   padding: 10px;
   border-radius: 10px;
-  box-shadow: 0 12px 30px #061e4220;
+  box-shadow: 0 12px 30px #0a1b2b20;
   max-height: 70vh;
   overflow: auto;
 }
@@ -218,7 +218,7 @@ nav a:hover,
   font-size: 14px;
 }
 .dropdown-menu a:hover {
-  background: #edf2f8;
+  background: #eef2f7;
 }
 .nav-buttons {
   display: flex;
@@ -245,23 +245,23 @@ nav a:hover,
   color: white;
 }
 .button.primary:hover {
-  background: #04162f;
+  background: #0e1821;
 }
 .button.gold {
   background: var(--gold);
-  color: #061e42;
+  color: #0a1b2b;
 }
 .button.gold:hover {
-  background: #ebc45b;
+  background: #eeb100;
 }
 .button.outline {
-  border-color: #c7d1df;
+  border-color: #cbdbeb;
   color: var(--forest);
   background: white;
 }
 .button.ghost {
   background: transparent;
-  border-color: #c7d1df;
+  border-color: #cbdbeb;
   color: white;
 }
 .nav-buttons .button {
@@ -299,7 +299,7 @@ nav a:hover,
   object-fit: cover;
   border-radius: 18px 110px 18px 18px;
   display: block;
-  box-shadow: 0 15px 30px #061e4215;
+  box-shadow: 0 15px 30px #0a1b2b15;
 }
 .actions {
   display: flex;
@@ -329,7 +329,7 @@ nav a:hover,
   padding: 75px 0;
 }
 .section.soft {
-  background: #f3f6fa;
+  background: #eef2f7;
 }
 .section.warm {
   background: var(--cream);
@@ -380,7 +380,7 @@ nav a:hover,
 }
 .card:hover {
   transform: translateY(-4px);
-  box-shadow: 0 12px 35px #061e4210;
+  box-shadow: 0 12px 35px #0a1b2b10;
 }
 .card p {
   color: var(--muted);
@@ -394,7 +394,7 @@ nav a:hover,
 .tag {
   display: inline-block;
   background: #e8eef7;
-  color: #102c52;
+  color: #001c44;
   border-radius: 5px;
   font-size: 13px;
   font-weight: 700;
@@ -410,7 +410,7 @@ nav a:hover,
 }
 .benefits li {
   padding: 10px 12px;
-  background: #edf2f8;
+  background: #eef2f7;
   border-radius: 7px;
   font-weight: 650;
 }
@@ -442,7 +442,7 @@ nav a:hover,
   margin-top: 21px;
 }
 .cta {
-  background: var(--forest);
+  background: var(--navy);
   color: white;
   padding: 42px;
   border-radius: 15px;
@@ -482,7 +482,7 @@ nav a:hover,
 .footer p,
 .footer a:not(.brand) {
   font-size: 14px;
-  color: #d8e2ef;
+  color: #cbdbeb;
 }
 .footer p {
   margin-top: 15px;
@@ -506,7 +506,7 @@ nav a:hover,
 }
 .aside {
   padding: 25px;
-  background: #f4f6fa;
+  background: #eef2f7;
   border: 1px solid var(--line);
   border-radius: 10px;
 }
@@ -533,7 +533,7 @@ nav a:hover,
 .filter select {
   width: 100%;
   padding: 11px 12px;
-  border: 1px solid #c7d1df;
+  border: 1px solid #cbdbeb;
   border-radius: 6px;
   background: white;
   color: var(--ink);
@@ -612,7 +612,7 @@ nav a:hover,
   vertical-align: top;
 }
 .data-table th {
-  background: #edf2f8;
+  background: #eef2f7;
 }
 .data-table a {
   color: var(--forest);
@@ -886,7 +886,7 @@ nav a:hover,
 
 .subhero .eyebrow,
 .cta .eyebrow {
-  color: #d9aa2c;
+  color: #f1bb1d;
 }
 
 nav > a:hover,
@@ -895,12 +895,12 @@ nav > a:hover,
 }
 
 .button.gold {
-  background: #d9aa2c;
-  color: #061e42;
+  background: #f1bb1d;
+  color: #0a1b2b;
 }
 
 .button.gold:hover {
-  background: #ebc45b;
+  background: #eeb100;
 }
 
 .header-logo,
@@ -910,13 +910,46 @@ nav > a:hover,
 }
 
 .hero h1 em {
-  color: #102c52;
+  color: #001c44;
 }
 
 .topbar {
-  background: #061e42;
+  background: #0a1b2b;
 }
 
 .footer {
-  background: #061e42;
+  background: #0a1b2b;
+}
+
+/* Acumen Academy - primary button color theme */
+
+.button.primary {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy);
+}
+
+.button.primary:hover {
+  background-color: #eeb100;
+  border-color: #eeb100;
+  color: var(--navy);
+}
+
+.button.primary:focus-visible {
+  outline: 3px solid var(--navy);
+  outline-offset: 3px;
+}
+
+/* Acumen reference theme: primary buttons */
+
+.button.primary {
+  background-color: var(--gold);
+  border-color: var(--gold);
+  color: var(--navy);
+}
+
+.button.primary:hover {
+  background-color: #eeb100;
+  border-color: #eeb100;
+  color: var(--navy);
 }

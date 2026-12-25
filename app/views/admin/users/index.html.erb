@@ -1,0 +1,174 @@
+<section class="um-page">
+  <div class="um-page-header">
+    <div>
+      <h1>User management</h1>
+      <p>Manage registered Acumen Academy accounts and user roles.</p>
+    </div>
+    <%= link_to "Back to dashboard", admin_root_path, class: "um-button um-button-outline" %>
+  </div>
+
+  <div class="um-stats">
+    <%= link_to admin_users_path(anchor: "registered-users"), class: ["um-stat-card", ("um-stat-selected" if @status.blank? && @role.blank? && @query.blank?)].compact.join(" ") do %>
+      <span class="um-stat-label">Total users</span>
+      <strong class="um-stat-value"><%= number_with_delimiter(@total_users) %></strong>
+      <span class="um-stat-link">View all accounts →</span>
+    <% end %>
+
+    <%= link_to admin_users_path(status: "active",anchor: "registered-users"), class: ["um-stat-card", "um-stat-active", ("um-stat-selected" if @status == "active")].compact.join(" ") do %>
+      <span class="um-stat-label">Active users</span>
+      <strong class="um-stat-value"><%= number_with_delimiter(@active_users) %></strong>
+      <span class="um-stat-link">View active accounts →</span>
+    <% end %>
+
+    <%= link_to admin_users_path(status: "inactive", anchor: "registered-users"), class: ["um-stat-card", "um-stat-inactive", ("um-stat-selected" if @status == "inactive")].compact.join(" ") do %>
+      <span class="um-stat-label">Inactive users</span>
+      <strong class="um-stat-value"><%= number_with_delimiter(@inactive_users) %></strong>
+      <span class="um-stat-link">View inactive accounts →</span>
+    <% end %>
+  </div>
+
+  <div class="um-role-stats">
+    <% User::ACCOUNT_ROLES.each do |role, label| %>
+      <%= link_to admin_users_path(role: role, anchor: "registered-users"), class: ["um-role-stat-card", ("um-role-stat-selected" if @role == role)].compact.join(" ") do %>
+        <span class="um-role-stat-label"><%= label.pluralize %></span>
+        <strong class="um-role-stat-count"><%= number_with_delimiter(@role_counts.fetch(role, 0)) %></strong>
+        <span class="um-stat-link">View accounts →</span>
+      <% end %>
+    <% end %>
+  </div>
+
+  <div class="um-card">
+    <div class="um-card-header">
+      <h2>Filter users</h2>
+    </div>
+
+    <%= form_with url: admin_users_path, method: :get, local: true, class: "um-filter-form um-role-filter-form" do |f| %>
+      <div class="um-field">
+        <%= f.label :q, "Search by email" %>
+        <%= f.search_field :q, value: @query, maxlength: 150, placeholder: "Enter email address", autocomplete: "off" %>
+      </div>
+
+      <div class="um-field">
+        <%= f.label :status, "Account status" %>
+        <%= f.select :status, [["All statuses", ""], ["Active", "active"], ["Inactive", "inactive"]], { selected: @status } %>
+      </div>
+
+      <div class="um-field">
+        <%= f.label :role, "User role" %>
+        <%= f.select :role, [["All roles", ""]] + User::ACCOUNT_ROLES.map { |value, label| [label, value] }, { selected: @role } %>
+      </div>
+
+      <div class="um-filter-actions">
+        <%= f.submit "Apply filters", class: "um-button um-button-primary" %>
+        <%= link_to "Reset", admin_users_path, class: "um-button um-button-outline" %>
+      </div>
+    <% end %>
+  </div>
+
+  <div class="um-card" id="registered-users">
+    <div class="um-card-header">
+      <h2>
+        <% if @role.present? %>
+          <%= User::ACCOUNT_ROLES.fetch(@role).pluralize %>
+        <% elsif @status == "active" %>
+          Active users
+        <% elsif @status == "inactive" %>
+          Inactive users
+        <% else %>
+          Registered users
+        <% end %>
+      </h2>
+
+      <div class="um-results-actions">
+        <span class="um-counter">
+          <%= pluralize(@total, "record") %>
+        </span>
+
+        <% if @query.present? || @status.present? || @role.present? %>
+          <%= link_to "Clear filters", admin_users_path(anchor: "registered-users"), class: "um-button um-button-outline um-button-small" %>
+        <% end %>
+      </div>
+    </div>
+
+    <div class="um-table-wrap">
+      <table class="um-table um-role-table">
+        <thead>
+          <tr>
+            <th scope="col">Reference</th>
+            <th scope="col">Email address</th>
+            <th scope="col">Role</th>
+            <th scope="col">Registered on</th>
+            <th scope="col">Status</th>
+            <th scope="col">Action</th>
+          </tr>
+        </thead>
+
+        <tbody>
+          <% @users.each do |user| %>
+            <tr>
+              <td>
+                <strong>#<%= user.id %></strong>
+              </td>
+              <td>
+                <div class="um-user">
+                  <span class="um-avatar" aria-hidden="true"><%= user.email.first.upcase %></span>
+                  <span class="um-user-email"><%= user.email %></span>
+                </div>
+              </td>
+              <td>
+                <span class="um-role-badge um-role-<%= user.account_role %>"><%= user.account_role_label %></span>
+              </td>
+              <td><%= user.created_at.strftime("%d %b %Y, %I:%M %p") %></td>
+              <td>
+                <% if user.account_active? %>
+                  <span class="um-badge um-badge-active">Active</span>
+                <% else %>
+                  <span class="um-badge um-badge-inactive">Inactive</span>
+                <% end %>
+              </td>
+              <td>
+                <%= link_to "View details →", admin_user_path(user), class: "um-button um-button-outline um-button-small" %>
+              </td>
+            </tr>
+          <% end %>
+
+          <% if @users.empty? %>
+            <tr>
+              <td colspan="6">
+                <div class="um-empty-state">
+                  <h3>No users found</h3>
+                  <p>No registered accounts match your filters.</p>
+                  <%= link_to "Clear filters", admin_users_path, class: "um-button um-button-outline" %>
+                </div>
+              </td>
+            </tr>
+          <% end %>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="um-pagination">
+      <span class="um-pagination-info">
+        <% if @total.positive? %>
+          <% first_record = ((@page - 1) * Admin::UsersController::PER_PAGE) + 1 %>
+          <% last_record = [@page * Admin::UsersController::PER_PAGE, @total].min %>
+          Showing <%= first_record %>–<%= last_record %> of <%= pluralize(@total, "record") %>
+        <% else %>
+          Showing 0 records
+        <% end %>
+      </span>
+
+      <nav class="um-pagination-actions" aria-label="User pagination">
+        <% if @page > 1 %>
+          <%= link_to "← Previous", admin_users_path(page: @page - 1, q: @query, status: @status, role: @role), class: "um-button um-button-outline um-button-small" %>
+        <% end %>
+
+        <span class="um-page-number">Page <%= @page %> of <%= @total_pages %></span>
+
+        <% if @page < @total_pages %>
+          <%= link_to "Next →", admin_users_path(page: @page + 1, q: @query, status: @status, role: @role), class: "um-button um-button-outline um-button-small" %>
+        <% end %>
+      </nav>
+    </div>
+  </div>
+</section>

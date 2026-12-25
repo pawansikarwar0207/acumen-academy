@@ -21,10 +21,10 @@
   gap: 12px;
   padding: 17px 16px 20px;
   background: #ffffff;
-  border: 1px solid #dbe1e9;
+  border: 1px solid #cbdbeb;
   border-left: 4px solid var(--toast-color);
   border-radius: 12px;
-  box-shadow: 0 12px 35px rgba(6, 30, 66, 0.15);
+  box-shadow: 0 12px 35px rgba(10, 27, 43, 0.15);
   overflow: hidden;
   pointer-events: auto;
   animation: toast-slide-in 0.4s ease both;
@@ -67,14 +67,14 @@
 
 .toast-title {
   display: block;
-  color: #061e42;
+  color: #0a1b2b;
   font-size: 15px;
   font-weight: 750;
   margin-bottom: 4px;
 }
 
 .toast-message {
-  color: #516075;
+  color: #697585;
   font-size: 14px;
   line-height: 1.5;
   margin: 0;
@@ -85,7 +85,7 @@
   flex-shrink: 0;
   background: transparent;
   border: 0;
-  color: #68768a;
+  color: #697585;
   font-size: 23px;
   line-height: 1;
   cursor: pointer;
@@ -93,7 +93,7 @@
 }
 
 .toast-close:hover {
-  color: #061e42;
+  color: #0a1b2b;
 }
 
 .toast-progress {
@@ -102,7 +102,7 @@
   right: 0;
   bottom: 0;
   height: 3px;
-  background: #d9aa2c;
+  background: #f1bb1d;
   transform-origin: left;
 }
 

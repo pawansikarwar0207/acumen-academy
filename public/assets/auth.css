@@ -1,7 +1,7 @@
 /* Cedarbridge Academy Authentication */
 
 .auth-section {
-  background: #faf7ed;
+  background: #eef2f7;
   padding: 60px 24px;
   min-height: 650px;
 }
@@ -12,15 +12,15 @@
   max-width: 1100px;
   margin: 0 auto;
   background: #ffffff;
-  border: 1px solid #dbe1e9;
+  border: 1px solid #cbdbeb;
   border-radius: 20px;
   overflow: hidden;
-  box-shadow: 0 20px 60px rgba(6, 30, 66, 0.08);
+  box-shadow: 0 20px 60px rgba(10, 27, 43, 0.08);
 }
 
 .auth-visual {
   padding: 40px;
-  background: #061e42;
+  background: #0a1b2b;
   color: #ffffff;
   display: flex;
   flex-direction: column;
@@ -41,7 +41,7 @@
 }
 
 .auth-brand small {
-  color: #d9aa2c;
+  color: #f1bb1d;
   text-transform: uppercase;
   letter-spacing: 3px;
   font-size: 12px;
@@ -61,7 +61,7 @@
 }
 
 .auth-visual-content p {
-  color: #d8e2ef;
+  color: #cbdbeb;
   margin-top: 15px;
 }
 
@@ -78,7 +78,7 @@
 }
 
 .auth-eyebrow {
-  color: #102c52;
+  color: #001c44;
   font-size: 13px;
   font-weight: 800;
   letter-spacing: 2px;
@@ -88,13 +88,13 @@
 
 .auth-content h1 {
   font-size: 43px;
-  color: #061e42;
+  color: #0a1b2b;
   line-height: 1.15;
   margin-bottom: 15px;
 }
 
 .auth-description {
-  color: #516075;
+  color: #697585;
   margin-bottom: 25px;
   line-height: 1.6;
 }
@@ -112,7 +112,7 @@
 }
 
 .auth-field label {
-  color: #102747;
+  color: #0e1821;
   font-weight: 650;
   font-size: 14px;
 }
@@ -121,16 +121,16 @@
   width: 100%;
   min-height: 50px;
   padding: 12px 15px;
-  border: 1px solid #c7d1df;
+  border: 1px solid #cbdbeb;
   border-radius: 7px;
   background: #ffffff;
-  color: #102747;
+  color: #0e1821;
   font-size: 15px;
 }
 
 .auth-field input:focus {
   border-color: #835b0b;
-  outline: 2px solid rgba(217, 170, 44, 0.25);
+  outline: 2px solid rgba(241, 187, 29, 0.25);
 }
 
 .auth-password-wrapper {
@@ -149,7 +149,7 @@
   border: 0;
   padding: 5px;
   background: transparent;
-  color: #102c52;
+  color: #001c44;
   font-weight: 700;
   font-size: 13px;
   cursor: pointer;
@@ -172,13 +172,13 @@
 }
 
 .auth-checkbox input {
-  accent-color: #102c52;
+  accent-color: #001c44;
   width: 16px;
   height: 16px;
 }
 
 .auth-link {
-  color: #102c52;
+  color: #001c44;
   font-weight: 700;
   text-decoration: none;
 }
@@ -191,7 +191,7 @@
   width: 100%;
   min-height: 50px;
   padding: 14px;
-  background: #102c52;
+  background: #001c44;
   color: #ffffff;
   border: 0;
   border-radius: 7px;
@@ -202,7 +202,7 @@
 }
 
 .auth-submit:hover {
-  background: #061e42;
+  background: #0a1b2b;
   transform: translateY(-2px);
 }
 
@@ -210,11 +210,11 @@
   text-align: center;
   margin-top: 25px;
   font-size: 14px;
-  color: #516075;
+  color: #697585;
 }
 
 .auth-hint {
-  color: #516075;
+  color: #697585;
   font-size: 13px;
   margin-top: -10px;
 }
@@ -247,7 +247,7 @@
   padding: 0;
   background: transparent;
   border: none;
-  color: #102c52;
+  color: #001c44;
   font-size: 14px;
   font-weight: 700;
   cursor: pointer;
@@ -318,31 +318,31 @@
 }
 
 .auth-visual {
-  background: #061e42;
+  background: #0a1b2b;
 }
 
 .auth-brand {
   padding-bottom: 20px;
-  border-bottom: 1px solid rgba(217, 170, 44, 0.3);
+  border-bottom: 1px solid rgba(241, 187, 29, 0.3);
 }
 
 .auth-submit {
-  background: #d9aa2c;
-  color: #061e42;
+  background: #f1bb1d;
+  color: #0a1b2b;
 }
 
 .auth-submit:hover {
-  background: #ebc45b;
-  color: #061e42;
+  background: #eeb100;
+  color: #0a1b2b;
 }
 
 .auth-field input:focus {
   border-color: #b78616;
-  outline: 2px solid rgba(217, 170, 44, 0.25);
+  outline: 2px solid rgba(241, 187, 29, 0.25);
 }
 
 .auth-checkbox input {
-  accent-color: #061e42;
+  accent-color: #0a1b2b;
 }
 
 .auth-link:hover {
@@ -358,13 +358,13 @@
    ================================================== */
 
 .staff-login-section {
-  --staff-navy: #11163d;
-  --staff-navy-light: #253766;
-  --staff-gold: #d9aa2c;
-  --staff-border: #d6dce8;
-  --staff-muted: #657087;
+  --staff-navy: #0a1b2b;
+  --staff-navy-light: #001c44;
+  --staff-gold: #f1bb1d;
+  --staff-border: #cbdbeb;
+  --staff-muted: #697585;
 
-  background: #f8f7f2;
+  background: #eef2f7;
 
   min-height: 650px;
 
@@ -398,13 +398,13 @@
 
   background: #ffffff;
 
-  border: 1px solid #e7e8ed;
+  border: 1px solid #cbdbeb;
   border-radius: 20px;
 
   overflow: hidden;
 
   box-shadow:
-    0 20px 60px rgba(17, 22, 61, 0.09);
+    0 20px 60px rgba(10, 27, 43, 0.09);
 
   animation: staff-card-enter 0.45s ease-out both;
 }
@@ -425,9 +425,9 @@
   background:
     linear-gradient(
       180deg,
-      rgba(17, 22, 61, 0.97) 0%,
-      rgba(17, 22, 61, 0.90) 48%,
-      rgba(17, 22, 61, 0.67) 100%
+      rgba(10, 27, 43, 0.97) 0%,
+      rgba(10, 27, 43, 0.90) 48%,
+      rgba(10, 27, 43, 0.67) 100%
     ),
     url("/assets/classroom.webp");
 
@@ -483,7 +483,7 @@
 }
 
 .staff-login-visual-text .staff-login-eyebrow {
-  color: #e5c56f;
+  color: #f1bb1d;
 
   margin: 0 0 16px;
 
@@ -509,7 +509,7 @@
 
   margin: 0;
 
-  color: #e0e4ef;
+  color: #cbdbeb;
 
   font-size: 16px;
   line-height: 1.8;
@@ -563,7 +563,7 @@
   width: 19px;
   height: 14px;
 
-  background: #987114;
+  background: #835b0b;
 
   border-radius: 3px;
 }
@@ -575,7 +575,7 @@
   width: 11px;
   height: 13px;
 
-  border: 2px solid #987114;
+  border: 2px solid #835b0b;
   border-bottom: 0;
   border-radius: 8px 8px 0 0;
 
@@ -664,7 +664,7 @@
 }
 
 .staff-login-field .staff-login-input::placeholder {
-  color: #8991a3;
+  color: #697585;
 }
 
 .staff-login-field .staff-login-input:focus {
@@ -673,7 +673,7 @@
   border-color: var(--staff-gold);
 
   box-shadow:
-    0 0 0 3px rgba(217, 170, 44, 0.16);
+    0 0 0 3px rgba(241, 187, 29, 0.16);
 }
 
 
@@ -712,7 +712,7 @@
 }
 
 .staff-password-toggle:hover {
-  color: #987114;
+  color: #835b0b;
 }
 
 
@@ -751,12 +751,12 @@
 }
 
 .staff-login-submit:hover {
-  background: #e6b941;
+  background: #eeb100;
 
   transform: translateY(-2px);
 
   box-shadow:
-    0 7px 18px rgba(217, 170, 44, 0.20);
+    0 7px 18px rgba(241, 187, 29, 0.20);
 }
 
 .staff-login-submit:active {
@@ -772,7 +772,7 @@
   margin-top: 28px;
   padding-top: 22px;
 
-  border-top: 1px solid #edf0f5;
+  border-top: 1px solid #eef2f7;
 
   text-align: center;
 }

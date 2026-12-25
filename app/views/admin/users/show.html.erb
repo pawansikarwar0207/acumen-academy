@@ -1,0 +1,123 @@
+<section class="um-page">
+  <div class="um-page-header">
+    <div>
+      <h1>User details</h1>
+      <p>Manage account #<%= @user.id %> and its access permissions.</p>
+    </div>
+    <%= link_to "← Back to users", admin_users_path, class: "um-button um-button-outline" %>
+  </div>
+
+  <div class="um-profile-banner">
+    <div class="um-profile-avatar" aria-hidden="true">
+      <%= @user.email.first.upcase %>
+    </div>
+    <div class="um-profile-heading">
+      <h2><%= @user.email %></h2>
+      <p>Registered website user · <%= @user.account_role_label %></p>
+    </div>
+    <div class="um-profile-status">
+      <% if @user.account_active? %>
+        <span class="um-badge um-badge-active">Active account</span>
+      <% else %>
+        <span class="um-badge um-badge-inactive">Inactive account</span>
+      <% end %>
+    </div>
+  </div>
+
+  <div class="um-detail-grid">
+    <article class="um-card">
+      <div class="um-card-header">
+        <h2>Account information</h2>
+      </div>
+
+      <dl class="um-detail-list">
+        <div class="um-detail-row">
+          <dt>User reference</dt>
+          <dd>#<%= @user.id %></dd>
+        </div>
+
+        <div class="um-detail-row">
+          <dt>Email address</dt>
+          <dd><%= @user.email %></dd>
+        </div>
+
+        <div class="um-detail-row">
+          <dt>Account type</dt>
+          <dd>Website user</dd>
+        </div>
+
+        <div class="um-detail-row">
+          <dt>Assigned role</dt>
+          <dd>
+            <span class="um-role-badge um-role-<%= @user.account_role %>">
+              <%= @user.account_role_label %>
+            </span>
+          </dd>
+        </div>
+
+        <div class="um-detail-row">
+          <dt>Registration date</dt>
+          <dd><%= @user.created_at.strftime("%d %B %Y, %I:%M %p") %></dd>
+        </div>
+
+        <div class="um-detail-row">
+          <dt>Last updated</dt>
+          <dd><%= @user.updated_at.strftime("%d %B %Y, %I:%M %p") %></dd>
+        </div>
+
+        <div class="um-detail-row">
+          <dt>Account status</dt>
+          <dd>
+            <% if @user.account_active? %>
+              <span class="um-badge um-badge-active">Active</span>
+            <% else %>
+              <span class="um-badge um-badge-inactive">Inactive</span>
+            <% end %>
+          </dd>
+        </div>
+      </dl>
+    </article>
+
+    <aside class="um-card">
+      <div class="um-card-header">
+        <h2>Account management</h2>
+      </div>
+
+      <% if @user.account_active? %>
+        <div class="um-access-notice um-access-active">
+          <strong>Account is active</strong>
+          <p>This account is enabled for website authentication.</p>
+        </div>
+
+        <div class="um-management-action">
+          <h3>Deactivate account</h3>
+          <p>Deactivating this account will prevent the user from signing in and invalidate their existing authentication sessions.</p>
+          <p>Account information will not be deleted.</p>
+
+          <details class="um-confirmation">
+            <summary class="um-button um-button-danger um-button-full">Deactivate account</summary>
+            <div class="um-confirmation-content">
+              <p>Are you sure you want to deactivate this account?</p>
+              <%= button_to "Confirm deactivation", deactivate_admin_user_path(@user), method: :patch, class: "um-button um-button-danger um-button-full" %>
+            </div>
+          </details>
+        </div>
+      <% else %>
+        <div class="um-access-notice um-access-inactive">
+          <strong>Account is inactive</strong>
+          <p>This user is currently blocked from signing in to the website.</p>
+        </div>
+
+        <div class="um-management-action">
+          <h3>Activate account</h3>
+          <p>Restore website access for this user. They will be able to sign in again using their existing credentials.</p>
+          <%= button_to "Activate account", activate_admin_user_path(@user), method: :patch, class: "um-button um-button-success um-button-full" %>
+        </div>
+      <% end %>
+
+      <%= render "role_management", user: @user %>
+      
+    </aside>
+  </div>
+</section>
+

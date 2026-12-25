@@ -3,12 +3,12 @@
    ================================================== */
 
 .admin-shell {
-  --admin-navy: #11163d;
-  --admin-navy-light: #253766;
-  --admin-gold: #d9aa2c;
-  --admin-bg: #f4f5f9;
-  --admin-border: #e1e5ee;
-  --admin-muted: #657087;
+  --admin-navy: #0a1b2b;
+  --admin-navy-light: #001c44;
+  --admin-gold: #f1bb1d;
+  --admin-bg: #eef2f7;
+  --admin-border: #cbdbeb;
+  --admin-muted: #697585;
 
   margin: 0;
   min-height: 100vh;
@@ -59,7 +59,7 @@
 }
 
 .admin-sidebar-label {
-  color: #d4b96f;
+  color: #f1bb1d;
   font-size: 11px;
   font-weight: 600;
   text-transform: uppercase;
@@ -113,7 +113,7 @@
 
   cursor: pointer;
   font: inherit;
-  color: #eccb7b;
+  color: #f1bb1d;
 }
 
 .admin-logout:hover,
@@ -224,8 +224,8 @@
 
   background: linear-gradient(
     120deg,
-    #11163d,
-    #253766
+    #0a1b2b,
+    #001c44
   );
 
   color: #ffffff;
@@ -244,12 +244,12 @@
 }
 
 .admin-welcome p {
-  color: #d8ddec;
+  color: #cbdbeb;
   margin: 0;
 }
 
 .admin-welcome .admin-kicker {
-  color: #e3bf64;
+  color: #f1bb1d;
   text-transform: uppercase;
   font-size: 11px;
   letter-spacing: 2px;
@@ -259,7 +259,7 @@
   display: inline-block;
 
   background: var(--admin-gold);
-  color: #11163d;
+  color: #0a1b2b;
 
   padding: 13px 17px;
   border-radius: 7px;
@@ -273,7 +273,7 @@
 }
 
 .admin-gold-button:hover {
-  background: #e8bd49;
+  background: #eeb100;
 }
 
 
@@ -310,7 +310,7 @@
 .admin-stat-card:hover {
   transform: translateY(-3px);
 
-  box-shadow: 0 8px 24px rgba(17, 22, 61, 0.09);
+  box-shadow: 0 8px 24px rgba(10, 27, 43, 0.09);
 }
 
 .admin-stat-card span {
@@ -384,7 +384,7 @@
 }
 
 .admin-shell .data-table th {
-  background: #eef0f6;
+  background: #eef2f7;
   color: var(--admin-navy);
   font-size: 13px;
 }
@@ -456,7 +456,7 @@
 
 .admin-footer {
   padding: 20px 28px;
-  color: #70798b;
+  color: #697585;
   font-size: 12px;
 }
 
@@ -636,7 +636,7 @@
 }
 
 .admin-outline-button:hover {
-  background: #f7f8fb;
+  background: #eef2f7;
   border-color: var(--admin-navy);
 }
 
@@ -706,7 +706,7 @@
 
   padding: 12px;
 
-  border: 1px solid #d6dce8;
+  border: 1px solid #cbdbeb;
   border-radius: 8px;
 
   background: #ffffff;
@@ -727,7 +727,7 @@
 
   border-color: var(--admin-gold);
 
-  box-shadow: 0 0 0 3px rgba(217, 170, 44, 0.15);
+  box-shadow: 0 0 0 3px rgba(241, 187, 29, 0.15);
 }
 
 .admin-field textarea {
@@ -751,7 +751,7 @@
 
   padding: 6px 12px;
 
-  background: #eef0f6;
+  background: #eef2f7;
   color: var(--admin-navy);
 
   border-radius: 20px;
@@ -790,8 +790,8 @@
 
   padding: 5px 9px;
 
-  background: #eef1f7;
-  color: #3a4b73;
+  background: #eef2f7;
+  color: #001c44;
 
   border-radius: 6px;
 
@@ -806,7 +806,7 @@
   padding: 7px 12px;
 
   border-radius: 7px;
-  border: 1px solid #dfe4ee;
+  border: 1px solid #cbdbeb;
 
   background: #ffffff;
   color: var(--admin-navy);
@@ -915,7 +915,7 @@
 .admin-message-box {
   margin-top: 22px;
   padding: 18px;
-  background: #f6f7fb;
+  background: #eef2f7;
   border: 1px solid var(--admin-border);
   border-radius: 9px;
 }
@@ -945,7 +945,7 @@
 
   margin-bottom: 20px;
 
-  background: #f6f7fb;
+  background: #eef2f7;
   border-radius: 8px;
 }
 

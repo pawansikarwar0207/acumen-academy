@@ -29,6 +29,14 @@ Rails.application.routes.draw do
     resources :inquiries, only: %i[index show update]
 
     resources :announcements, except: %i[show destroy]
+
+    resources :users, only: %i[index show] do
+      member do
+        patch :activate
+        patch :deactivate
+        patch :update_role
+      end
+    end
   end
   
   get "/up", to: "rails/health#show", as: :rails_health_check

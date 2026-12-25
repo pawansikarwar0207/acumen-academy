@@ -1,0 +1,4 @@
+en:
+  devise:
+    failure:
+      account_disabled: "Your account has been deactivated. Please contact the school administration."
