@@ -4,9 +4,16 @@ Rails.application.configure do
   config.consider_all_requests_local = false
   config.force_ssl = true
   config.public_file_server.enabled = true
-  config.secret_key_base = ENV.fetch("SECRET_KEY_BASE")
-  config.log_level = ENV.fetch("RAILS_LOG_LEVEL", "info")
+  config.require_master_key = true
+  config.log_level = ENV.fetch(
+    "RAILS_LOG_LEVEL",
+    "info"
+  )
   config.logger = ActiveSupport::Logger.new($stdout)
   config.active_record.dump_schema_after_migration = false
-  config.session_store :cookie_store, key: "_cedarbridge_session", same_site: :lax, httponly: true, secure: true
+  config.session_store :cookie_store,
+                       key: "_cedarbridge_session",
+                       same_site: :lax,
+                       httponly: true,
+                       secure: true
 end

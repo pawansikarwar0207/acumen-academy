@@ -1,5 +1,35 @@
-.env
+# Git repository
 .git
+.gitignore
+
+# Environment variables
+.env
+.env.*
+**/.env
+**/.env.*
+
+# Rails encryption keys
+config/master.key
+config/credentials/*.key
+config/credentials/**/*.key
+
+# Local dependencies
+.bundle
+vendor/bundle
+node_modules
+
+# Development files
 preview
 log/*
 tmp/*
+coverage
+
+# Local database backups
+*.sql
+*.dump
+*.bak
+
+# Temporary files
+*.swp
+*.swo
+*~
