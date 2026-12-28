@@ -1,0 +1,122 @@
+
+/* Section container */
+.volunteer-opportunities-section {
+  /*background: #f7f9fc;*/
+  background: url("/assets/eduact-original/media/0a14f2d16da15bec9e570b89.jpg");
+    background-repeat: no-repeat; /* Prevents tiling */
+  background-position: center center; /* Centers image */
+  background-size: cover;
+  padding: 60px 20px;
+}
+
+.volunteer-opportunities-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+/* Title */
+.volunteer-opportunities-title {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #003366;
+}
+
+.volunteer-opportunities-desc {
+  color: #555;
+  font-size: 16px;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+}
+
+/* Grid layout */
+.volunteer-opportunities-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 50px;
+}
+
+/* Volunteer card */
+.volunteer-card {
+  background: white;
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.volunteer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+/* Volunteer card base style */
+.volunteer-card {
+  padding: 25px 20px;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+  color: #333; /* Dark text for light backgrounds */
+}
+
+/* Hover effect */
+.volunteer-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+
+/* Icon colors - soft but visible */
+/*.volunteer-icon {*/
+/*  font-size: 40px;*/
+  /*color: #1976d2;*/
+/*  margin-bottom: 12px;*/
+/*}*/
+
+/* Headings */
+/*.volunteer-card h3 {*/
+/*  font-size: 20px;*/
+/*  margin-bottom: 8px;*/
+/*  font-weight: 600;*/
+/*}*/
+
+/* Paragraph */
+/*.volunteer-card p {*/
+/*  font-size: 14px;*/
+/*  line-height: 1.5;*/
+/*  color: #555;*/
+/*}*/
+
+/* Icons */
+.volunteer-icon {
+  font-size: 40px;
+  color: #001a41;
+  margin-bottom: 12px;
+}
+
+.volunteer-card h3 {
+  font-size: 20px;
+  color: #003366;
+  margin-bottom: 8px;
+}
+
+.volunteer-card p {
+  font-size: 14px;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* Mobile styles */
+@media (max-width: 600px) {
+  .volunteer-opportunities-title {
+    font-size: 26px;
+  }
+  .volunteer-opportunities-desc {
+    font-size: 14px;
+    margin-bottom: 30px;
+  }
+  .volunteer-card {
+    padding: 20px;
+  }
+}

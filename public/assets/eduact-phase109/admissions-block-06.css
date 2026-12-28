@@ -1,0 +1,182 @@
+
+
+.tour-session-section {
+  padding: 60px 30px;
+  background: url("/assets/eduact-phase105/media/959759d40f954b6262a19b9f.png");
+  color: #222;
+  text-align: center;
+}
+
+.tour-session-heading {
+  font-size: 38px;
+  color: #002b5e;
+  margin-bottom: 20px;
+}
+
+.tour-intro {
+  max-width: 800px;
+  margin: 0 auto 40px auto;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.tour-cards-container {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+  justify-content: center;
+  margin-bottom: 40px;
+}
+
+.tour-card {
+  background: white;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  width: 20%;
+  transition: transform 0.3s ease;
+}
+
+.tour-card:hover {
+  transform: translateY(-5px);
+}
+
+.tour-card img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+}
+
+.tour-card h3 {
+  font-size: 20px;
+  color: #004080;
+  margin: 15px 0 5px;
+}
+
+.tour-card p {
+  padding: 0 15px 20px;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.tour-details {
+  display: flex;
+  font-size: 16px;
+  line-height: 1.7;
+  max-width: 700px;
+  justify-content: space-between;
+  margin: 0 auto;
+}
+
+.left-side {
+  text-align: left;
+}
+
+.right-side {
+  text-align: left;
+}
+
+.book-tour-btn {
+  margin-top: 20px;
+  padding: 12px 28px;
+  font-size: 16px;
+  background-color: #f1bb1d;
+  color: #011a42;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.book-tour-btn:hover {
+  background-color: #011a42;
+  color: #fff;
+}
+
+/* Large Desktops (1440px and above) */
+@media (min-width: 1440px) {
+  .tour-session-heading {
+    font-size: 44px;
+  }
+
+}
+
+/* Laptops & Desktops (1025px - 1439px) */
+@media (min-width: 1025px) and (max-width: 1439px) {
+  .tour-session-heading {
+    font-size: 40px;
+  }
+}
+
+/* Tablets (768px - 1024px) */
+@media (min-width: 768px) and (max-width: 1024px) {
+  .tour-session-heading {
+    font-size: 32px;
+  }
+  .tour-intro {
+    font-size: 16px;
+  }
+  .tour-cards-container {
+    gap: 20px;
+  }
+  .tour-card {
+    width: 45%;
+  }
+  .tour-details {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+  .left-side,
+  .right-side {
+    text-align: center;
+  }
+}
+
+/* Large Mobile (481px - 767px) */
+@media (min-width: 481px) and (max-width: 767px) {
+  .tour-session-heading {
+    font-size: 28px;
+  }
+  .tour-intro {
+    font-size: 15px;
+    line-height: 1.6;
+  }
+  .tour-card {
+    width: 100%;
+  }
+  .tour-details {
+    flex-direction: column;
+    text-align: center;
+  }
+}
+
+/* Small Mobile (max-width: 480px) */
+@media (max-width: 480px) {
+  .tour-session-heading {
+    font-size: 24px;
+  }
+  .tour-intro {
+    font-size: 14px;
+    padding: 0 10px;
+  }
+  .tour-card {
+    width: 100%;
+  }
+  .tour-card h3 {
+    font-size: 18px;
+  }
+  .tour-card p {
+    font-size: 14px;
+  }
+  .tour-details {
+    flex-direction: column;
+    text-align: center;
+    font-size: 14px;
+  }
+  .book-tour-btn {
+    width: 100%;
+    padding: 14px;
+    font-size: 15px;
+  }
+}

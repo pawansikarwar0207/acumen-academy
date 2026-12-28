@@ -1,0 +1,115 @@
+
+    /* Newsletter Section */
+.section-newsletter-subscribe {
+  background: linear-gradient(to right, #f0f4ff, #e0eaff);
+  padding: 60px 20px;
+}
+
+.newsletter-subscribe-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+.newsletter-subscribe-content {
+  flex: 1 1 50%;
+  margin-top: -9%;
+  padding: 20px;
+}
+
+.newsletter-subscribe-heading {
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 15px;
+}
+
+.newsletter-subscribe-text {
+  font-size: 1rem;
+  margin-bottom: 25px;
+  color: #333;
+  max-width: 500px;
+}
+
+.newsletter-subscribe-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.newsletter-subscribe-input {
+  padding: 12px;
+  flex: 1 1 250px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.newsletter-subscribe-button {
+  padding: 12px 24px;
+      background: #f1bb1d;
+    color: #001c43;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.newsletter-subscribe-button:hover {
+  background: #003d80;
+  color: #fff;
+}
+
+.newsletter-subscribe-image {
+  flex: 1 1 40%;
+  padding: 20px;
+  text-align: center;
+}
+
+.newsletter-subscribe-image img {
+  max-width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Mobile Responsive */
+@media screen and (max-width: 768px) {
+  .newsletter-subscribe-container {
+    flex-direction: column-reverse;
+    align-items: center;
+  }
+
+  .newsletter-subscribe-content,
+  .newsletter-subscribe-image {
+    flex: 1 1 100%;
+    text-align: center;
+  }
+
+  .newsletter-subscribe-heading {
+    font-size: 1.8rem;
+    margin-top: 22px;
+  }
+
+  .newsletter-subscribe-text {
+    font-size: 0.95rem;
+  }
+
+  .newsletter-subscribe-form {
+        /* flex-direction: column; */
+        align-items: center;
+        height: 60px;
+  }
+
+  .newsletter-subscribe-input {
+    width: 100%;
+            height: 50px !important;
+  }
+
+  .newsletter-subscribe-button {
+    width: 38%;
+  }
+}

@@ -1,0 +1,88 @@
+
+    .section-sponsorship-opportunities {
+  background: linear-gradient(to right, #f0f9ff, #e0f2fe);
+  padding: 80px 20px;
+}
+
+.header-sponsorship-opportunities {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.title-sponsorship {
+  font-size: 34px;
+  color: #001a43;
+  margin-bottom: 10px;
+}
+
+.subtitle-sponsorship {
+  font-size: 17px;
+  color: #475569;
+}
+
+.grid-sponsorship-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-sponsorship {
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card-sponsorship:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.1);
+}
+
+.card-sponsorship img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.card-sponsorship-content {
+  padding: 20px;
+  text-align: center;
+}
+
+.card-sponsorship-title {
+  font-size: 20px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.card-sponsorship-description {
+  font-size: 16px;
+  color: #475569;
+  line-height: 1.5;
+}
+
+/* Mobile Only */
+@media (max-width: 480px) {
+  .title-sponsorship {
+    font-size: 26px;
+  }
+
+  .subtitle-sponsorship {
+    font-size: 15px;
+  }
+
+  .card-sponsorship-title {
+    font-size: 18px;
+  }
+
+  .card-sponsorship-description {
+    font-size: 14px;
+  }
+
+  .grid-sponsorship-cards {
+    padding: 0 10px;
+  }
+}

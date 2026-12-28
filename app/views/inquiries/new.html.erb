@@ -1,3 +1,6 @@
+<% if %w[contact career].include?(@kind) %>
+<div class="aa-program-inquiry">
+<% end %>
 <section class="subhero">
   <div class="container">
     <p class="eyebrow">Connect with Acumen Academy</p>
@@ -26,3 +29,78 @@
     </div>
   </div>
 </section>
+<% if @kind == "contact" %>
+
+  <section class="aa-program-contact">
+
+    <div class="aa-program-container">
+
+      <h2 class="aa-program-title">
+        Contact Us
+      </h2>
+
+      <div class="aa-program-contact-grid">
+
+        <article class="aa-program-card">
+
+          <h3>Address</h3>
+
+          <p>900 Mount Curve Ave</p>
+
+          <p>Minneapolis, MN 55403</p>
+
+        </article>
+
+        <article class="aa-program-card">
+
+          <h3>Phone</h3>
+
+          <p>
+            <a href="tel:+16127299900">
+              +1 (612) 729-9900
+            </a>
+          </p>
+
+          <p>
+            <a href="tel:+18778276517">
+              +1 (877) 827-6517
+            </a>
+          </p>
+
+        </article>
+
+        <article class="aa-program-card">
+
+          <h3>Email</h3>
+
+          <p>
+            <a href="mailto:info@acumenacademymn.org">
+              info@acumenacademymn.org
+            </a>
+          </p>
+
+        </article>
+
+        <article class="aa-program-card">
+
+          <h3>Office Hours</h3>
+
+          <p>Monday – Friday</p>
+
+          <p>8:00 AM – 4:00 PM</p>
+
+          <p>Please confirm current availability.</p>
+
+        </article>
+
+      </div>
+
+    </div>
+
+  </section>
+
+<% end %>
+
+<% if %w[contact career].include?(@kind) %>
+</div>
+<% end %>

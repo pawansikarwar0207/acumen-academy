@@ -1,0 +1,134 @@
+
+.diversity-inclusion-alt {
+  max-width: 1000px;
+  margin: 60px auto;
+  padding: 40px 20px;
+  background: #fff;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  color: #2e2e2e;
+  position: relative;
+  overflow: visible;
+}
+
+.diversity-inclusion-alt h2 {
+     font-size: 2.8rem;
+    font-weight: 700;
+    color: #0a1b2b;
+  margin-bottom: 10px;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+}
+
+.diversity-inclusion-alt p {
+  font-size: 1.2rem;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+  color: #4a4a4a;
+  line-height: 1.6;
+  font-weight: 500;
+}
+
+/* Features Grid */
+.di-features {
+  display: grid;
+  grid-template-columns: repeat(auto-fit,minmax(280px,1fr));
+  gap: 30px;
+  margin-bottom: 45px;
+}
+
+.di-card {
+  background: linear-gradient(135deg, #ff8c00 0%, #ffc107 100%);
+  color: white;
+  border-radius: 16px;
+  padding: 30px 25px 35px 25px;
+  box-shadow: 0 12px 25px rgba(255, 152, 0, 0.4);
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.di-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 40px rgba(255, 152, 0, 0.6);
+}
+
+.di-accent {
+  position: absolute;
+  top: -30px;
+  left: -50px;
+  width: 150%;
+  height: 60px;
+  background: rgba(255, 255, 255, 0.15);
+  transform: rotate(25deg);
+  pointer-events: none;
+  filter: blur(15px);
+  z-index: 0;
+}
+
+.di-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  position: relative;
+  z-index: 1;
+  filter: drop-shadow(0 2px 3px rgba(0,0,0,0.25));
+}
+
+.di-card h3 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin-bottom: 15px;
+  position: relative;
+  z-index: 1;
+}
+
+.di-card p {
+  font-size: 1rem;
+  line-height: 1.5;
+  font-weight: 500;
+  position: relative;
+  z-index: 1;
+}
+
+/* CTA Button */
+.di-cta-btn {
+  background: #005b96;
+  color: white;
+  border: none;
+  padding: 14px 48px;
+  font-weight: 700;
+  font-size: 1.15rem;
+  border-radius: 30px;
+  cursor: pointer;
+  box-shadow: 0 10px 30px rgba(0, 91, 150, 0.6);
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+  user-select: none;
+}
+
+.di-cta-btn:hover {
+  background-color: #003f6e;
+  box-shadow: 0 14px 40px rgba(0, 63, 110, 0.8);
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .diversity-inclusion-alt h2 {
+    font-size: 2rem;
+  }
+
+  .diversity-inclusion-alt p {
+    font-size: 1.1rem;
+    max-width: 100%;
+  }
+
+  .di-icon {
+    font-size: 3rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .di-features {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+}

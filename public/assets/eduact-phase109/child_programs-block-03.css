@@ -1,0 +1,102 @@
+
+    /* Section Styling */
+.sel-section {
+  background: #f8f9f5 url("/assets/eduact-original/media/0a14f2d16da15bec9e570b89.jpg") no-repeat center/cover;
+  padding: 60px 20px;
+}
+
+.sel-container {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  max-width: 1200px;
+  margin: auto;
+  flex-wrap: wrap;
+}
+
+/* Image */
+.sel-image img {
+  border-radius: 20px;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease;
+}
+.sel-image img:hover {
+  transform: scale(1.05);
+}
+
+/* Content */
+.sel-content h2 {
+  font-size: 2rem;
+    font-weight: 700;
+    color: #001a45;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+/* List */
+.sel-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.sel-list li {
+  background: white;
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.sel-icon {
+  color: #001a45;
+  font-size: 1.4em;
+}
+.sel-list li:hover {
+  transform: translateY(-4px) scale(1.02);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+/* Darker color palette for SEL list items */
+.sel-list .color1 { background: #f59e0b; color: #fff; } /* Amber */
+.sel-list .color2 { background: #10b981; color: #fff; } /* Emerald green */
+.sel-list .color3 { background: #2563eb; color: #fff; } /* Royal blue */
+.sel-list .color4 { background: #db2777; color: #fff; } /* Deep pink */
+.sel-list .color5 { background: #7c3aed; color: #fff; } /* Deep purple */
+.sel-list .color6 { background: #dc2626; color: #fff; } /* Crimson red */
+.sel-list .color7 { background: #0d9488; color: #fff; } /* Teal */
+
+/* Make icons white too for dark backgrounds */
+.sel-list .color1 .sel-icon,
+.sel-list .color2 .sel-icon,
+.sel-list .color3 .sel-icon,
+.sel-list .color4 .sel-icon,
+.sel-list .color5 .sel-icon,
+.sel-list .color6 .sel-icon,
+.sel-list .color7 .sel-icon {
+  color: #fff;
+}
+
+
+/* Responsive */
+@media (max-width: 992px) {
+  .sel-container {
+    flex-direction: column;
+    text-align: center;
+  }
+  .sel-image img {
+    max-width: 300px;
+  }
+  .sel-list li {
+    justify-content: center;
+  }
+}
+@media (max-width: 600px) {
+  .sel-content h2 {
+    font-size: 1.6rem;
+  }
+  .sel-list li {
+    font-size: 0.95rem;
+  }
+}

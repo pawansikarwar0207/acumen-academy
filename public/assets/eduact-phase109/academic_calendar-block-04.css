@@ -1,0 +1,190 @@
+
+    .faqs-techhelp-section {
+        background: linear-gradient(135deg, #f5f9ff, #ffffff);
+        padding: 80px 20px;
+    }
+    h3.faq-category-heading {
+    color: #f1bb1d;
+}
+
+   .faqs-techhelp-container {
+  max-width: 1300px;
+  margin-left: 7%;   /* default for large screens */
+  padding: 0 20px;
+}
+
+    .faqs-techhelp-heading {
+        text-align: center;
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #0a1b2b;
+        margin-bottom: 15px;
+    }
+
+    .faqs-techhelp-subtext {
+        text-align: center;
+        font-size: 1.1rem;
+        color: #555;
+        max-width: 700px;
+        margin: 0 auto 40px;
+    }
+
+    .faq-techhelp-list {
+        display: grid;
+        gap: 20px;
+    }
+
+    .faq-techhelp-item {
+        background: #fff;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.06);
+        overflow: hidden;
+    }
+
+    .faq-question {
+        width: 100%;
+        background: none;
+        border: none;
+        outline: none;
+        padding: 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        cursor: pointer;
+        font-size: 1.1rem;
+        font-weight: 600;
+        color: #001b42;
+        transition: background 0.3s ease;
+        text-align: left;
+    }
+
+    .faq-question:hover {
+        background: #f0f4ff;
+    }
+
+    .faq-question span i {
+        margin-right: 8px;
+        color: #f1bb1d;
+    }
+
+    .faq-arrow {
+        transition: transform 0.3s ease;
+    }
+
+    .faq-answer {
+        max-height: 0;
+        overflow: hidden;
+        background: #fafafa;
+        padding: 0 20px;
+        color: #333;
+        font-size: 0.95rem;
+        line-height: 1.5;
+        transition: max-height 0.5s ease, padding 0.3s ease;
+    }
+
+    .faq-answer a {
+        color: #1565c0;
+        text-decoration: underline;
+    }
+
+    /* When Open */
+    .faq-techhelp-item.active .faq-answer {
+        max-height: 500px;
+        /* enough for long text */
+        padding: 15px 20px 20px;
+    }
+
+    .faq-techhelp-item.active .faq-arrow {
+        transform: rotate(180deg);
+    }
+
+    /* Responsive */
+    @media (max-width: 1024px) {
+        .faqs-techhelp-heading {
+            font-size: 2.2rem;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .faqs-techhelp-heading {
+            font-size: 2rem;
+        }
+
+        .faq-question {
+            font-size: 1rem;
+            padding: 15px;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .faqs-techhelp-heading {
+            font-size: 1.6rem;
+        }
+
+        .faqs-techhelp-subtext {
+            font-size: 1rem;
+        }
+
+        .faq-question {
+            font-size: 0.95rem;
+            padding: 12px;
+        }
+    }
+    @media (max-width: 480px) {
+  .faqs-techhelp-section {
+    padding: 50px 15px;
+  }
+
+  .faqs-techhelp-container {
+    padding: 0 10px;
+  }
+}
+/* Extra Small Devices (Phones ≤480px) */
+@media (max-width: 480px) {
+  .faqs-techhelp-container {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0 10px;
+  }
+}
+
+/* Small Devices (Phones 481px – 767px) */
+@media (min-width: 481px) and (max-width: 767px) {
+  .faqs-techhelp-container {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0 15px;
+  }
+}
+
+/* Medium Devices (Tablets 768px – 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .faqs-techhelp-container {
+    max-width: 100%;
+    margin-left: 0;
+    margin-right: 0;
+    padding: 0 20px;
+  }
+}
+
+/* Large Devices (Laptops 992px – 1279px) */
+@media (min-width: 992px) and (max-width: 1279px) {
+  .faqs-techhelp-container {
+    max-width: 1200px;
+    margin-left: 5%;
+    margin-right: 5%;
+    padding: 0 25px;
+  }
+}
+
+/* Extra Large Devices (Desktops ≥1280px) */
+@media (min-width: 1280px) {
+  .faqs-techhelp-container {
+    max-width: 1300px;
+    margin-left: 8%;   /* aligned with your header/logo */
+    margin-right: auto;
+    padding: 0 20px;
+  }
+}

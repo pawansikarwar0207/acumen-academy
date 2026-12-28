@@ -1,0 +1,114 @@
+
+/* ================== Section ================== */
+.enrollment-req-modern {
+  padding: 60px 20px;
+  background: url("/assets/eduact-phase105/media/9efc69e67117df3e70412de8.jpg") no-repeat center/cover;
+  text-align: center;
+}
+
+.enrollment-req-title {
+  font-size: 2rem;
+  margin-bottom: 50px;
+  color: #222;
+  font-weight: 700;
+}
+
+/* ================== Flex Container ================== */
+.enrollment-req-flex {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  max-width: 1140px; /* optional container width for better alignment */
+  margin: 0 auto;
+}
+
+/* ================== Card ================== */
+.enrollment-card {
+  background-color: #fff;
+  padding: 30px 20px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  text-align: center;
+  transition: transform 0.3s, box-shadow 0.3s;
+  flex: 0 0 calc((100% - 2 * 40px) / 3); /* 3 per row strictly */
+}
+
+.enrollment-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.12);
+}
+
+.enrollment-card img {
+  max-width: 80px;
+  margin-bottom: 20px;
+}
+
+.enrollment-card h4 {
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+  color: #333;
+  font-weight: 600;
+}
+
+.enrollment-card p {
+  font-size: 0.95rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* ================== Responsive ================== */
+
+/* Large screens (1440px and below) */
+@media (max-width: 1440px) {
+  .enrollment-card {
+    flex: 0 0 calc((100% - 2 * 40px) / 3); /* 3 per row */
+  }
+}
+
+/* Laptops / Medium screens (1025px - 1440px) */
+@media (max-width: 1025px) {
+  .enrollment-card {
+    flex: 0 0 calc((100% - 2 * 40px) / 3); /* 3 per row */
+  }
+}
+
+/* Tablets (769px - 1024px) */
+@media (max-width: 769px) {
+  .enrollment-card {
+    flex: 0 0 calc((100% - 40px) / 2); /* 2 per row */
+    padding: 25px 15px;
+  }
+
+  .enrollment-req-title {
+    font-size: 1.8rem;
+    margin-bottom: 40px;
+  }
+}
+
+/* Mobile / Small screens (480px and below) */
+@media (max-width: 480px) {
+  .enrollment-card {
+    flex: 0 0 100%; /* 1 per row */
+    padding: 20px 12px;
+  }
+
+  .enrollment-req-title {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+
+  .enrollment-card img {
+    max-width: 60px;
+    margin-bottom: 15px;
+  }
+
+  .enrollment-card h4 {
+    font-size: 1rem;
+    margin-bottom: 8px;
+  }
+
+  .enrollment-card p {
+    font-size: 0.85rem;
+  }
+}

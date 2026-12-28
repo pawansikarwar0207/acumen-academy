@@ -1,0 +1,210 @@
+
+  /* FAMILY & COMMUNITY ENGAGEMENT SECTION CSS */
+  .family-engagement-section {
+    /*background-color: #f9fbff;*/
+    /*background-image: url('assets/images/family-community01.jpg');*/
+   background:linear-gradient(135deg, #f1bb1d, #464238);
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin: 0 auto 60px;
+    padding: 40px 20px;
+    margin-bottom: 1px;
+    margin-top: -60px;
+  }
+
+  .family-header {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2rem;
+    font-weight: 700;
+    color: #fff;
+    letter-spacing: 1.2px;
+  }
+
+  .family-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 26px;
+  }
+
+  .family-list li {
+    width: 50%;
+    background: #fff;
+    border-radius: 14px;
+    padding: 20px 28px;
+    box-shadow: 2 8px 20px rgba(0,0,0,0.07);
+    display: flex
+;
+    align-items: center;
+    gap: 22px;
+    transition: background-color 0.3s ease, box-shadow 0.3s ease;
+    cursor: default;
+    margin-left: 25%;
+  }
+
+  .family-list li:hover {
+    background-color: #eef7ff;
+    box-shadow: 0 12px 30px rgba(0, 105, 255, 0.15);
+  }
+
+  .list-icon {
+    flex-shrink: 0;
+    width: 54px;
+    height: 54px;
+    border-radius: 50%;
+    color: white;
+    font-size: 26px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+    transition: box-shadow 0.3s ease;
+  }
+  .list-icon.blue { background: #007bff; }
+  .list-icon.teal { background: #20c997; }
+  .list-icon.orange { background: #fd7e14; }
+  .list-icon.purple { background: #6f42c1; }
+
+  .family-list li:hover .list-icon {
+    box-shadow: 0 8px 24px rgba(0, 123, 255, 0.6);
+  }
+
+  .list-content h3 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin: 0 0 6px 0;
+    color: #1a2733 !important;
+  }
+
+  .list-content p {
+    margin: 0;
+    font-size: 1rem;
+    color: #657786;
+    line-height: 1.4;
+  }
+
+  /* Responsive for Family Engagement Section */
+/* ================== Responsive Family & Community Engagement ================== */
+
+/* Large laptops/desktops (<= 1200px) */
+@media (max-width: 1200px) {
+  .family-list li {
+    width: 60%;
+    margin-left: 20%;
+    padding: 18px 24px;
+    gap: 18px;
+  }
+
+  .list-icon {
+    width: 50px;
+    height: 50px;
+    font-size: 24px;
+  }
+
+  .list-content h3 {
+    font-size: 1.2rem;
+  }
+
+  .list-content p {
+    font-size: 0.95rem;
+  }
+}
+
+/* Medium laptops/tablets (<= 992px) */
+@media (max-width: 992px) {
+  .family-list li {
+    width: 70%;
+    margin-left: 15%;
+    padding: 16px 20px;
+    gap: 16px;
+  }
+
+  .list-icon {
+    width: 48px;
+    height: 48px;
+    font-size: 22px;
+  }
+
+  .list-content h3 {
+    font-size: 1.15rem;
+  }
+
+  .list-content p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Tablets & large mobile devices (<= 768px) */
+@media (max-width: 768px) {
+  .family-list li {
+    width: 90%;
+    margin-left: 5%;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 12px;
+    padding: 14px 18px;
+  }
+
+  .list-icon {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+  }
+
+  .list-content h3 {
+    font-size: 1.1rem;
+  }
+
+  .list-content p {
+    font-size: 0.85rem;
+  }
+}
+
+/* Small mobile devices (<= 480px) */
+@media (max-width: 480px) {
+  .family-list li {
+    width: 100%;
+    margin-left: 0;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+    padding: 12px 16px;
+  }
+
+  .list-icon {
+    width: 40px;
+    height: 40px;
+    font-size: 18px;
+  }
+
+  .list-content h3 {
+    font-size: 1rem;
+  }
+
+  .list-content p {
+    font-size: 0.8rem;
+  }
+}
+
+
+  /* Dark theme backgrounds for each item */
+/* Hover effect: lighten slightly */
+/*.family-list li.blue-bg:hover {*/
+/*  background: linear-gradient(135deg, #0066cc, #004080);*/
+/*  box-shadow: 0 12px 30px rgba(0, 102, 204, 0.4);*/
+/*}*/
+/*.family-list li.teal-bg:hover {*/
+/*  background: linear-gradient(135deg, #149e91, #0b7470);*/
+/*  box-shadow: 0 12px 30px rgba(20, 158, 145, 0.4);*/
+/*}*/
+/*.family-list li.orange-bg:hover {*/
+/*  background: linear-gradient(135deg, #e65c00, #993d00);*/
+/*  box-shadow: 0 12px 30px rgba(230, 92, 0, 0.4);*/
+/*}*/
+/*.family-list li.purple-bg:hover {*/
+/*  background: linear-gradient(135deg, #6a0dad, #40006b);*/
+/*  box-shadow: 0 12px 30px rgba(106, 13, 173, 0.4);*/
+/*}*/

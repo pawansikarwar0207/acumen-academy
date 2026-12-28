@@ -1,0 +1,92 @@
+<div class="academy-nav-links">
+
+  <%= link_to "Home", root_path %>
+
+  <%= link_to "About Us", about_path %>
+
+  <details class="academy-dropdown">
+    <summary>Programs</summary>
+
+    <div class="academy-dropdown-panel">
+
+      <%= link_to "Admissions", admissions_path %>
+
+      <details class="academy-submenu">
+        <summary>Academic Programs</summary>
+
+        <div class="academy-submenu-panel">
+
+          <%= link_to "Academic Overview", academics_path %>
+
+          <%= link_to "Elementary School (PreK–5)",
+                      elementary_school_path %>
+
+          <%= link_to "Middle School (Grades 6–8)",
+                      middle_school_path %>
+
+          <%= link_to "High School (Grades 9–12)",
+                      high_school_path %>
+
+          <%= link_to "Child Programs & Practices",
+                      child_programs_path %>
+
+        </div>
+      </details>
+
+      <details class="academy-submenu">
+
+        <summary>Islamic Studies</summary>
+
+        <div class="academy-submenu-panel">
+
+          <%= link_to "Islamic Studies Curriculum",
+                      islamic_studies_path %>
+
+        </div>
+
+      </details>
+
+      <%= link_to "Arabic Language", arabic_language_path %>
+
+      <%= link_to "Student Life", student_life_path %>
+
+      <%= link_to "Summer Programs", summer_programs_path %>
+
+    </div>
+  </details>
+
+  <details class="academy-dropdown">
+    <summary>Resources</summary>
+
+    <div class="academy-dropdown-panel">
+
+      <%= link_to "Academic Calendar",
+                  academic_calendar_path %>
+
+      <%= link_to "News & Events", news_events_path %>
+
+      <%= link_to "Family Portal", family_portal_path %>
+
+      <%= link_to "Careers", careers_path %>
+
+    </div>
+  </details>
+
+  <%= link_to "Contact Us", contact_path %>
+
+  <% if user_signed_in? %>
+
+    <%= button_to "Logout",
+                  destroy_user_session_path,
+                  method: :delete,
+                  class: "academy-nav-auth" %>
+
+  <% else %>
+
+    <%= link_to "Login", new_user_session_path %>
+
+  <% end %>
+
+  <%= link_to "Admin", admin_access_path %>
+
+</div>

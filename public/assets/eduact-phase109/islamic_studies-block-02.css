@@ -1,0 +1,363 @@
+
+    /* Curriculum Overview */
+.islamic-curriculum-section {
+  background: #f5f5f582;
+  /*background: url('https://static.vecteezy.com/system/resources/thumbnails/005/431/163/small_2x/white-background-abstract-with-modern-design-gray-free-vector.jpg');*/
+  padding: 60px 20px;
+  /*  background-size: cover;*/
+  /*background-position: center;*/
+  /*background-repeat: no-repeat;*/
+}
+.islamic-curriculum-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  text-align: center;
+}
+.islamic-curriculum-title {
+  font-size: 36px;
+  margin-bottom: 20px;
+  color: #001b42;
+}
+.islamic-curriculum-intro {
+  max-width: 800px;
+  margin: 0 auto 40px;
+  font-size: 18px;
+  color: #555;
+  line-height: 1.6;
+}
+.islamic-curriculum-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-bottom: 40px;
+}
+.islamic-curriculum-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 25px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+.islamic-curriculum-card:hover {
+  transform: translateY(-5px);
+}
+.islamic-curriculum-icon {
+  font-size: 48px;
+  color:#f1bb1d;
+  margin-bottom: 15px;
+}
+.islamic-curriculum-card-title {
+  font-size: 20px;
+  color: #001b42;
+  margin-bottom: 10px;
+}
+.islamic-curriculum-card-desc {
+  font-size: 16px;
+  color: #666;
+}
+.islamic-curriculum-quote {
+  margin-top: 40px;
+  font-style: italic;
+  color: #333;
+}
+.islamic-curriculum-quote blockquote {
+  font-size: 20px;
+  margin: 0;
+}
+.islamic-curriculum-quote span {
+  display: block;
+  margin-top: 10px;
+  font-size: 16px;
+  color: #888;
+}
+
+/* Grade Topics */
+.islamic-grade-topics {
+  padding: 60px 20px;
+  background: #fdfdfd;
+  background: url("/assets/eduact-original/media/6e7fb9296e9d3c2f7c204924.jpg");
+}
+.islamic-grade-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.islamic-grade-title {
+  text-align: center;
+  font-size: 32px;
+  color: #1c3c63;
+  margin-bottom: 40px;
+}
+.islamic-grade-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+.islamic-grade-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.06);
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.islamic-grade-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.1);
+}
+.islamic-grade-img {
+  width: 100%;
+  height: 180px;
+  overflow: hidden;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+.islamic-grade-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+.islamic-grade-card:hover .islamic-grade-img img {
+  transform: scale(1.05);
+}
+.islamic-grade-card h3 {
+  font-size: 20px;
+  color: #1c3c63;
+  margin: 10px 0;
+}
+.islamic-grade-card p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.6;
+}
+
+/* Benefits */
+.islamic-benefits-section {
+  background: #f9f9f9;
+  padding: 80px 20px;
+}
+.islamic-benefits-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.islamic-benefits-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 50px;
+  color: #1c2b36;
+}
+.islamic-benefits-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 30px;
+}
+.islamic-benefit-item {
+  background: #fff;
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  transition: transform 0.3s ease;
+}
+.islamic-benefit-item:hover {
+  transform: translateY(-8px);
+}
+.islamic-benefit-item i {
+  font-size: 50px;
+  color: #f1bb1d;
+  margin-bottom: 15px;
+}
+.islamic-benefit-item h3 {
+  font-size: 20px;
+  color: #1a3b5d;
+  margin-bottom: 10px;
+}
+.islamic-benefit-item p {
+  font-size: 14px;
+  color: #555;
+}
+
+/* Methodology */
+.islamic-methodology-section {
+  /*background: #f7f9fb;*/
+  background: url("/assets/eduact-original/media/0a14f2d16da15bec9e570b89.jpg");
+  padding: 80px 20px;
+}
+.islamic-methodology-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+.islamic-methodology-title {
+  text-align: center;
+  font-size: 32px;
+  margin-bottom: 40px;
+  color: #1c2b36;
+}
+.islamic-methodology-wrapper {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+.islamic-methodology-text {
+  flex: 1;
+  font-size: 16px;
+  color: #333;
+}
+.islamic-methodology-text ul {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+}
+.islamic-methodology-text li {
+  padding: 10px 0;
+  font-size: 16px;
+  color: #4a4a4a;
+}
+.islamic-methodology-image {
+  flex: 1;
+  text-align: center;
+}
+.islamic-methodology-image img {
+  width: 90%;
+  border-radius: 10px;
+}
+
+/* FAQs */
+/* FAQs */
+.islamic-faq-section {
+  /*background: #fdfaf5;*/
+  background: url("/assets/eduact-original/media/82ac6f13e4d1b8dc3f713d71.jpg");
+  padding: 60px 20px;
+}
+button.islamic-faq-question {
+    font-weight: 600;
+    color: #001a41;
+}
+button.islamic-faq-question:hover {
+  color: #f1bb1d; /* change this to your desired hover color */
+}
+.islamic-faq-container {
+      margin-left: 109px;
+    margin-right: 71px;
+}
+.islamic-faq-title {
+  text-align: center;
+  font-size: 32px;
+  color: #1c3c4c;
+  margin-bottom: 40px;
+}
+.islamic-faq-list {
+  border-top: none;
+}
+.islamic-faq-item {
+  border-bottom: 1px solid #ccc;
+  margin-bottom: 15px;
+}
+.islamic-faq-question {
+  width: 100%;
+  background: none;
+  border: none;
+  text-align: left;
+  font-size: 20px;
+  padding: 15px;
+  cursor: pointer;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  color: #143c43;
+  transition: background 0.3s;
+}
+.islamic-faq-question:hover {
+  background: #eef4f2;
+}
+.islamic-faq-answer {
+  display: none;
+  padding: 15px 15px 25px;
+  font-size: 16px;
+  color: #4b5f64;
+  line-height: 1.6;
+}
+.islamic-arrow {
+  transition: transform 0.3s;
+}
+.islamic-faq-item.active .islamic-faq-answer {
+  display: block;
+}
+.islamic-faq-item.active .islamic-arrow {
+  transform: rotate(90deg);
+}
+
+
+/* Responsive Media Queries */
+@media (max-width: 768px) {
+  .islamic-curriculum-title { font-size: 28px; }
+  .islamic-curriculum-intro { font-size: 16px; }
+  .islamic-curriculum-quote blockquote { font-size: 18px; }
+  .islamic-curriculum-icon { font-size: 40px; }
+  .islamic-methodology-wrapper { flex-direction: column; }
+  .islamic-methodology-title { font-size: 26px; }
+  .islamic-faq-title { font-size: 26px; }
+  .islamic-faq-question { font-size: 18px; }
+  .islamic-faq-answer { font-size: 15px; }
+}
+@media (max-width: 480px) {
+  .islamic-grade-card { padding: 15px; }
+  .islamic-grade-card h3 { font-size: 18px; }
+  .islamic-grade-card p { font-size: 14px; }
+}
+/* ===== Tablets (≤1024px) ===== */
+@media screen and (max-width: 1024px) {
+  .islamic-faq-container {
+    margin-left: 20px !important;
+    margin-right: 20px !important;
+  }
+  .islamic-faq-title {
+    font-size: 28px;
+  }
+  .islamic-faq-question {
+    font-size: 16px;
+    padding: 12px;
+  }
+  .islamic-faq-answer {
+    font-size: 15px;
+  }
+}
+
+/* ===== Mobile (≤768px) ===== */
+@media screen and (max-width: 768px) {
+  .islamic-faq-container {
+    margin-left: 10px !important;
+    margin-right: 10px !important;
+  }
+  .islamic-faq-title {
+    font-size: 22px;
+    text-align: center;
+  }
+  .islamic-faq-question {
+    font-size: 15px;
+    padding: 10px;
+  }
+  .islamic-faq-answer {
+    font-size: 14px;
+    padding: 0 10px 10px 10px;
+  }
+}
+
+/* ===== Extra Small Mobile (≤480px) ===== */
+@media screen and (max-width: 480px) {
+  .islamic-faq-title {
+    font-size: 20px;
+  }
+  .islamic-faq-question {
+    font-size: 14px;
+  }
+  .islamic-faq-answer {
+    font-size: 13px;
+  }
+}

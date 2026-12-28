@@ -1,0 +1,371 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title><%= @page_title || "Acumen Academy" %> | Acumen Academy</title><%= csrf_meta_tags %>
+<link rel="icon" href="/assets/reference/logo-gold.png?v=2">
+<link href="/assets/fonts/fonts.css" rel="stylesheet">
+<link rel="stylesheet" href="/assets/eduact-original/css/22958b614281-bootstrap.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/af1afefe2966-bootstrap-select.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/eeb64ac4dd22-jquery-ui.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/960ef5acdb69-animate.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/8a4f8340793b-all.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/79f584859464-style.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/04a8f3d233c7-jarallax.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/ee8736e7acc8-jquery.magnific-popup.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/3153de70820a-nouislider.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/523e4e8bdf1e-nouislider.pips.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/c25ad78dbba3-odometer.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/6bd484a7af3d-tiny-slider.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/faafbba519a7-owl.carousel.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/4888f55fea29-owl.theme.default.min.css">
+<link rel="stylesheet" href="/assets/eduact-original/css/15222f14d30c-eduact.css">
+<link rel="stylesheet" href="/assets/eduact-phase109/news_events-block-01.css">
+<link rel="stylesheet" href="/assets/toast.css">
+<link rel="stylesheet" href="/assets/eduact-original/integration.css">
+<link rel="stylesheet" href="/assets/eduact-phase105/integration.css">
+<link rel="stylesheet" href="/assets/eduact-phase109/news_events-inline.css">
+</head><body class="eduact-source-public" data-original-remaining="news_events">
+<a class="eduact-skip" href="#main">Skip to content</a><div class="page-wrapper">
+<header class="main-header">
+            <nav class="main-menu">
+                <div class="container">
+                     <div class="main-menu__logo">
+                        <a href="/">
+                            <img src="/assets/eduact-original/media/b62c3473cd9a18ce29e22054.svg" height="120" width="150" alt="Eduact" class="Eduactt">
+                        </a>
+                    </div>
+                    <div class="main-menu__nav">
+                        <ul class="main-menu__list">
+                            <li class="">
+                                <a href="/">Home</a>
+
+                            </li>
+                            <li><a href="/about">About Us</a></li>
+
+                            <li class="dropdown">
+                                <a href="#">Programs</a>
+                                  <ul>
+                                      <li><a href="/admissions">Admissions</a>
+                                    </li><li class="dropdown"><a href="#">Academic Programs</a>
+                                    <ul>
+                                        <li><a href="/elementary-school">Elementary School (Grades PreK-5)</a></li>
+                                         <li><a href="/middle-school">Middle School (Grades 6-8)</a></li>
+                                          <li><a href="/high-school">High School (Grades 9-12)</a></li>
+                                           <li><a href="/child-programs">Child Programs &amp; Practices</a></li>
+                                    </ul>
+                                    </li>
+
+                                    <li class="dropdown"><a href="#">Islamic Studies</a>
+                                    <ul>
+                                        <li><a href="/islamic-studies">Islamic Studies Curriculum</a></li>
+                                    </ul>
+                                    </li>
+                                        <li><a href="/arabic-language">Arabic Language</a></li>
+
+                                      <li><a href="/student-life">Student Life</a>
+
+                                    </li><li><a href="/summer-programs">Summer Programs</a></li>
+
+                                </ul>
+                            </li>
+                             <li class="dropdown current">
+                                <a href="#">Resources</a>
+                                  <ul>
+                                    <li><a href="/academic-calendar">Academic Calender</a></li>
+
+                                    <li class="current"><a href="/news-events" aria-current="page">News &amp; Events</a></li>
+                                     <li><a href="/family-portal">FACTS Family Portal </a></li>
+                                    <li><a href="/careers">Careers</a></li>
+
+                                </ul>
+                            </li>
+                              <li><a href="/contact">Contact Us</a></li>
+
+
+                        </ul>
+                    </div><div class="main-menu__right">
+                         <a href="/donate" class="eduact-btn"><span class="eduact-btn__curve"></span>Donate</a>
+                    </div>
+                    <div class="main-menu__right">
+                        <a href="/apply" class="eduact-btn eduact-btn-second applyNowBtn"><span class="eduact-btn__curve"></span>Apply Now</a>
+                        <a href="#" class="main-menu__toggler mobile-nav__toggler"><i class="fa fa-bars"></i></a>
+                    </div>
+
+                </div></nav>
+            </header>
+<div class="stricky-header stricked-menu main-menu">
+            <div class="sticky-header__content"></div></div>
+<%= render "shared/toasts" %><main id="main" tabindex="-1">
+<section class="about-banner">
+  <div class="about-banner__overlay">
+    <div class="container">
+      <div class="about-banner__content">
+        <h1>News &amp; Events</h1>
+        <ul class="page-header__breadcrumb list-unstyled">
+                    <li><a href="/">Home</a></li>
+                    <li><span>News &amp; Events</span></li>
+                </ul>
+      </div>
+    </div>
+  </div>
+</section>
+<div class="aa105-live"><h2>Latest updates</h2>
+    <div class="listing"><% if @news.empty? %> <p>No published news yet. Check back for updates.</p><% end %><% @news.each do |item| %> <article>
+        <span class="date-label"><%= l(item.created_at.to_date, format: :long) %> </span>
+        <h3><%= item.title %> </h3>
+        <p><%= item.body %> </p>
+      </article><% end %> </div>
+    <h2 class="listing-heading">Upcoming events</h2>
+    <div class="listing"><% if @events.empty? %> <p>No upcoming events have been posted.</p><% end %><% @events.each do |item| %> <article>
+        <span class="date-label"><%= l(item.event_date, format: :long) %> </span>
+        <h3><%= item.title %> </h3>
+        <p><%= item.body %> </p>
+      </article><% end %> </div>
+  </div>
+
+<section class="news-events-section">
+  <div class="news-events-container">
+    <h2 class="news-events-title">News &amp; Events</h2>
+    <p class="news-events-subtitle">
+      Stay updated with the latest school news, events, and important announcements.
+    </p>
+
+    <div class="news-events-grid">
+
+      <div class="news-events-card">
+        <div class="news-events-icon">
+          <i class="fas fa-school"></i>
+        </div>
+        <div class="news-events-content">
+          <h3 class="news-events-heading">Back to School</h3>
+          <p>All students should arrive by <strong>8:00 AM</strong>. Orientation starts at <strong>9:00 AM</strong> in the main hall.</p>
+        </div>
+      </div>
+
+      <div class="news-events-card">
+        <div class="news-events-icon">
+          <i class="fas fa-users"></i>
+        </div>
+        <div class="news-events-content">
+          <h3 class="news-events-heading">PTM Scheduled</h3>
+          <p>Respected parents are cordially invited to meet teachers. Starts at <strong>10:30 AM</strong> in the conference hall.</p>
+        </div>
+      </div>
+
+      <div class="news-events-card">
+        <div class="news-events-icon">
+          <i class="fas fa-calendar-day"></i>
+        </div>
+        <div class="news-events-content">
+          <h3 class="news-events-heading">Labor Day Holiday</h3>
+          <p>School will remain closed for <strong>Labor Day</strong>. Classes resume on Sep 3.</p>
+        </div>
+      </div>
+
+      <div class="news-events-card">
+        <div class="news-events-icon">
+          <i class="fas fa-flask"></i>
+        </div>
+        <div class="news-events-content">
+          <h3 class="news-events-heading">Science Fair</h3>
+          <p>Grades 6–12 students will showcase their creative science projects. Interested visitors are welcome from <strong>11 AM - 2 PM</strong>.</p>
+        </div>
+      </div>
+
+      <div class="news-events-card">
+        <div class="news-events-icon">
+          <i class="fas fa-music"></i>
+        </div>
+        <div class="news-events-content">
+          <h3 class="news-events-heading">Music &amp; Arts Fest</h3>
+          <p>A celebration of music, dance, and art. Open to students, parents, and community members.</p>
+        </div>
+      </div>
+
+      <div class="news-events-card">
+        <div class="news-events-icon">
+          <i class="fas fa-running"></i>
+        </div>
+        <div class="news-events-content">
+          <h3 class="news-events-heading">Annual Sports Day</h3>
+          <p>Track &amp; field, thrilling games, and engaging fun activities. All parents are invited to cheer and support.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<link rel="stylesheet" href="/assets/eduact-phase109/news_events-block-02.css">
+<link rel="stylesheet" href="/assets/eduact-phase109/news_events-block-03.css">
+<section class="seloquent-gallery">
+  <div class="container">
+    <h2 class="gallery-title">Open House Event</h2>
+
+    <div class="gallery-slider">
+      <button class="gallery-btn prev-btn" type="button">❮</button>
+      <div class="gallery-track-container">
+        <div class="gallery-track" id="galleryTrack">
+
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/a1e09c2e7b4dc676388bd5cd.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/a1d7a670840c5f64a56e4441.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/856f3cf50977e7d356bb2f6c.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/17c777ca0677df0b690a75b5.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/5e9cc91fed86a3818415075b.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/0a1ab0c6e79902538ff51dad.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/195f34178fcd679f625c9088.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/9d801c4fc3acc6a964dfb986.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/1ab5843982dfcefcdfc7b9ee.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/df6d0302d21a64fe04de343e.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/f649a2aa110a9c18ed1b7bc5.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/e7dfd02d95d8f8ea53e8b41d.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/4bb6e1d0bfde7b08cc332d7f.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/859d6ed9768ce2ecd4a6bdfc.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/2fbfd481f509842adab9c092.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/fa16d39b2fdb6f706c5c7476.jpg"></div>
+
+        </div>
+      </div>
+      <button class="gallery-btn next-btn" type="button">❯</button>
+    </div>
+  </div>
+</section>
+<section class="seloquent-gallery" data-aa109-inline="news_events-1">
+  <div class="container">
+    <h2 class="gallery-title">Eid al-Fitr</h2>
+
+    <div class="gallery-slider">
+      <button class="gallery-btn prev-btn" data-aa109-inline="news_events-2" type="button">❮</button>
+      <div class="gallery-track-container">
+        <div class="gallery-track" id="seloquentGalleryTrack">
+<div class="gallery-item"><img src="/assets/eduact-phase105/media/120dc27ab931e296e517fbb3.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/b1c390ecd94d7a3bdf1869d9.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/582a389ae67c60ce9b67a560.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/c9cf2b727144620d73217351.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/4c33f1fce4d928598d2dbe2d.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/c18ece552c1f7ab4612a1bcf.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/ad3b2bf79fd8a5e130eefab5.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/0541d71930b3e1ec12622af7.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/15044524b166dd3744c72f40.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/4aa0c3c53a56c0e175c3d198.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/e199d57eb4d70b26f274267c.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/aa93ab90e738e716560848e6.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/990fc17826d23af84c14913e.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/73058e03aa816ffb0ea03f25.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/837e9c21b15939649f09f487.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/fcddbcb74bf2ba8401bb8b47.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/1f60ee8e33947181cab32e56.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/067311156cc8ee660694b80f.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/520c4a8bde059284926b0157.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/965d127d145dc6770f3c5e90.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/214de7cccdd2686000ab56fb.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/52fdf9757a645660998bf0d7.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/a359e3723366e53d092d0aba.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/9b6a9f462ac4ba9819ea8da9.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/e7e73f7dd3d21371b1d78737.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/4372030eca18742a2fa5f9f6.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/29ab44ab4207fc1cb7b0234f.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/29ab44ab4207fc1cb7b0234f.jpg" data-phase107-replacement="true" alt="School gallery image, substitute for unavailable image 28"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/9636c53087cf71ab3bbb8d68.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/ed23f1e56ea98d3404c668d2.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/dec3dc33d6b64d7eb4df51a0.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/7d389ebc1f80c3e23adfbc4a.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/35f782a8d203e806c218fbae.jpg"></div>
+          <div class="gallery-item"><img src="/assets/eduact-phase105/media/243b43c4854c0ddf36937c69.jpg"></div>
+
+        </div>
+      </div>
+      <button class="gallery-btn next-btn" data-aa109-inline="news_events-3" type="button">❯</button>
+    </div>
+  </div>
+</section>
+<link rel="stylesheet" href="/assets/eduact-phase109/news_events-block-04.css">
+<section class="section-newsletter-subscribe">
+  <div class="newsletter-subscribe-container">
+    <div class="newsletter-subscribe-content">
+      <h2 class="newsletter-subscribe-heading"> Stay in the Loop!</h2>
+      <p class="newsletter-subscribe-text">
+        Subscribe to our monthly newsletter and never miss exciting school news, events, updates, and special announcements.
+      </p>
+      <p><a class="newsletter-subscribe-button" href="/request-info">Request updates from the school</a></p></div>
+    <div class="newsletter-subscribe-image">
+              <img src="/assets/eduact-phase105/media/81a147a8658d90d02aeee209.jpg" alt="Newsletter">
+
+      </div>
+  </div>
+</section>
+<link rel="stylesheet" href="/assets/eduact-phase109/news_events-block-05.css">
+<section class="section-photo-video-gallery">
+  <h2 class="gallery-title">Photo / Video Gallery</h2>
+  <div class="gallery-grid">
+    <div class="gallery-item">
+      <img src="/assets/eduact-phase105/media/03b084190f056ffd5a358766.jpg" alt="Science Fair 2025" title="Science Fair 2025 - Students presenting experiments">
+      </div>
+
+    <div class="gallery-item">
+      <div class="aa10101-video-unavailable"><i class="fas fa-video" aria-hidden="true"></i><p>Video currently unavailable.</p></div></div>
+
+    <div class="gallery-item">
+      <img src="/assets/eduact-phase105/media/dd32f829ca77794172f4e16c.jpg" title="Sports Day 2025 - Relay Race Finals">
+      </div>
+
+    <div class="gallery-item">
+      <div class="aa10101-video-unavailable"><i class="fas fa-video" aria-hidden="true"></i><p>Video currently unavailable.</p></div></div>
+  </div>
+</section>
+<link rel="stylesheet" href="/assets/eduact-phase109/news_events-block-06.css">
+</main><%= render "shared/original_programs/footer" %></div>
+<div class="mobile-nav__wrapper">
+        <div class="mobile-nav__overlay mobile-nav__toggler"></div>
+        <div class="mobile-nav__content">
+            <span class="mobile-nav__close mobile-nav__toggler"><i class="fa fa-times"></i></span>
+            <div class="logo-box">
+                <a href="/" aria-label="logo image"><img src="/assets/eduact-original/media/e05e1107b9d5dde8cc05e481.png" width="183" height="48" alt="eduact"></a>
+            </div>
+            <div class="mobile-nav__container"></div>
+            <ul class="mobile-nav__contact list-unstyled">
+                <li>
+                    <i class="fas fa-envelope"></i>
+                    <a href="mailto:info@acumenacademymn.org">info@acumenacademymn.org</a>
+                </li>
+               <li>
+  <span class="icon-Telephone"></span>
+  <a href="tel:+16127299900">+1 (612) 729-9900</a>
+</li>
+<li>
+  <span class="icon-Telephone"></span>
+  <a href="tel:+18778276517">+1 (877) 827-6517</a>
+</li>
+
+            </ul><div class="mobile-nav__social">
+               <a href="#" class="facebook" aria-disabled="true" tabindex="-1"><i class="fab fa-facebook-f"></i></a>
+  <a href="#" class="instagram" aria-disabled="true" tabindex="-1"><i class="fab fa-instagram"></i></a>
+  <a href="#" class="youtube" aria-disabled="true" tabindex="-1"><i class="fab fa-youtube"></i></a>
+            </div></div>
+        </div>
+<a href="#" class="scroll-top">
+        <svg class="scroll-top__circle" width="100%" height="100%" viewbox="-1 -1 102 102">
+            <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"></path>
+        </svg>
+    </a>
+<script src="/assets/eduact-original/js/f2ce75514766-jquery-3.5.1.min.js"></script>
+<script src="/assets/eduact-original/js/9a13c1abf23d-bootstrap.bundle.min.js"></script>
+<script src="/assets/eduact-original/js/916515b28afc-bootstrap-select.min.js"></script>
+<script src="/assets/eduact-original/js/09e680d6efde-jquery-ui.js"></script>
+<script src="/assets/eduact-original/js/20cc3f4c33a7-jarallax.min.js"></script>
+<script src="/assets/eduact-original/js/23e6efcd54a4-jquery.ajaxchimp.min.js"></script>
+<script src="/assets/eduact-original/js/53f6f99ccb55-jquery.appear.min.js"></script>
+<script src="/assets/eduact-original/js/f5dc13a18d5e-jquery.circle-progress.min.js"></script>
+<script src="/assets/eduact-original/js/a9ee5d9e1a37-jquery.magnific-popup.min.js"></script>
+<script src="/assets/eduact-original/js/5ce53f4aa8e3-jquery.validate.min.js"></script>
+<script src="/assets/eduact-original/js/2173dfcdf4d9-nouislider.min.js"></script>
+<script src="/assets/eduact-original/js/c2321ac95217-odometer.min.js"></script>
+<script src="/assets/eduact-original/js/8ba3c25a4d9e-tiny-slider.min.js"></script>
+<script src="/assets/eduact-original/js/2b76f89bf421-owl.carousel.min.js"></script>
+<script src="/assets/eduact-original/js/882d39c418c3-wNumb.min.js"></script>
+<script src="/assets/eduact-original/js/493d07533132-jquery.circleType.js"></script>
+<script src="/assets/eduact-original/js/1634ec2bb059-jquery.lettering.min.js"></script>
+<script src="/assets/eduact-original/js/b94f2b503c92-tilt.jquery.js"></script>
+<script src="/assets/eduact-original/js/ffa7559a4939-wow.js"></script>
+<script src="/assets/eduact-original/js/bb5541201c94-isotope.js"></script>
+<script src="/assets/eduact-original/js/40883d68d297-countdown.min.js"></script>
+<script src="/assets/eduact-original/js/92afa57f0879-eduact.js"></script>
+<script src="/assets/eduact-phase105/integration.js"></script><script defer src="/assets/toast.js"></script></body></html>

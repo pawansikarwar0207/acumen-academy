@@ -1,0 +1,679 @@
+/* Acumen Academy - Admissions Page */
+
+.aa-admissions-page {
+  --admissions-gold: #f1bb1d;
+  --admissions-navy: #001b43;
+  --admissions-dark: #0e1821;
+
+  font-family: "Urbanist", sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  color: #333333;
+
+  overflow-wrap: break-word;
+}
+
+.aa-admissions-page *,
+.aa-admissions-page *::before,
+.aa-admissions-page *::after {
+  box-sizing: border-box;
+}
+
+.aa-admissions-page img {
+  display: block;
+  max-width: 100%;
+}
+
+.academy-public .aa-admissions-page h1,
+.academy-public .aa-admissions-page h2,
+.academy-public .aa-admissions-page h3,
+.academy-public .aa-admissions-page p,
+.academy-public .aa-admissions-page a,
+.academy-public .aa-admissions-page table {
+  font-family: "Urbanist", sans-serif;
+}
+
+.aa-admissions-container {
+  width: min(1140px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.aa-admissions-wide-container {
+  width: min(1300px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.academy-public .aa-admissions-page .aa-admissions-heading {
+  margin: 0 0 30px;
+
+  color: #003366;
+
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+  line-height: 1.25;
+
+  text-align: center;
+}
+
+.academy-public .aa-admissions-page .aa-admissions-intro {
+  max-width: 800px;
+
+  margin: 0 auto 40px;
+
+  color: #555555;
+
+  font-size: 18px;
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+/* Original Admissions Banner */
+
+.academy-public .aa-admissions-page .aa-admissions-banner {
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.73),
+      rgba(0, 0, 0, 0.73)
+    ),
+    url("/assets/reference/admissions-banner.jpg")
+    center center / cover no-repeat;
+}
+
+/* Enrollment Requirements */
+
+.aa-admissions-requirements {
+  padding: 60px 0;
+
+  background:
+    url("/assets/reference/admissions-requirements-bg.jpg")
+    center center / cover no-repeat;
+
+  text-align: center;
+}
+
+.academy-public
+.aa-admissions-requirements .aa-admissions-heading {
+  color: #222222;
+
+  font-size: 32px;
+
+  margin-bottom: 40px;
+}
+
+.aa-admissions-document-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 40px;
+}
+
+.aa-admissions-document-card {
+  padding: 30px 20px;
+
+  background: #ffffff;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 6px 22px rgba(0, 0, 0, 0.08);
+
+  text-align: center;
+
+  transition:
+    transform 200ms ease;
+}
+
+.aa-admissions-document-card img {
+  width: 80px;
+  height: 80px;
+
+  object-fit: contain;
+
+  margin: 0 auto 20px;
+}
+
+.academy-public .aa-admissions-document-card h3 {
+  margin: 0 0 10px;
+
+  color: #333333;
+
+  font-size: 19.2px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.academy-public .aa-admissions-document-card p {
+  margin: 0;
+
+  color: #666666;
+
+  font-size: 15.2px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+@media (hover: hover) {
+
+  .aa-admissions-document-card:hover {
+    transform: translateY(-5px);
+  }
+
+}
+
+/* Application Call to Action */
+
+.aa-admissions-apply {
+  padding: 35px 0;
+
+  background: #ffffff;
+}
+
+.aa-admissions-apply-inner {
+  padding: 30px;
+
+  display: flex;
+
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+
+  gap: 20px;
+
+  background: #f5f7fb;
+
+  border: 1px solid #dfe5ed;
+  border-radius: 12px;
+}
+
+.academy-public .aa-admissions-apply h2 {
+  margin: 0;
+
+  color: #001b43;
+
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.aa-admissions-actions {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+}
+
+.academy-public .aa-admissions-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 44px;
+
+  padding: 12px 28px;
+
+  color: #011a42;
+
+  background: var(--admissions-gold);
+
+  border: 1px solid var(--admissions-gold);
+  border-radius: 7px;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.academy-public .aa-admissions-button:hover {
+  color: #ffffff;
+  background: var(--admissions-navy);
+  border-color: var(--admissions-navy);
+}
+
+.academy-public .aa-admissions-outline {
+  background: #ffffff;
+
+  border-color: #001b43;
+
+  color: #001b43;
+}
+
+/* Tuition and Financial Aid */
+
+.aa-admissions-tuition {
+  padding: 40px 0 65px;
+
+  background: #ffffff;
+}
+
+.academy-public
+.aa-admissions-tuition .aa-admissions-heading {
+  color: #003366;
+
+  font-size: 32px;
+
+  text-transform: uppercase;
+
+  margin-bottom: 15px;
+}
+
+.academy-public
+.aa-admissions-tuition .aa-admissions-intro {
+  font-size: 16px;
+}
+
+.aa-admissions-tuition-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 24px;
+}
+
+.aa-admissions-tuition-card {
+  padding: 30px 20px;
+
+  text-align: center;
+
+  background: #ffffff;
+
+  border: 1px solid #dddddd;
+  border-radius: 10px;
+
+  box-shadow:
+    0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.aa-admissions-tuition-icon {
+  display: grid;
+
+  place-items: center;
+
+  width: 64px;
+  height: 64px;
+
+  margin: 0 auto 15px;
+
+  color: #071829;
+
+  background: #fff5d6;
+
+  border-radius: 50%;
+
+  font-size: 32px;
+  font-weight: 700;
+}
+
+.academy-public .aa-admissions-tuition-card h3 {
+  margin: 0 0 12px;
+
+  color: #012e66;
+
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.academy-public .aa-admissions-tuition-card p {
+  margin: 0;
+
+  color: #444444;
+
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.6;
+}
+
+/* Tour and Information Session */
+
+.aa-admissions-tour {
+  padding: 60px 0;
+
+  background:
+    #f9fafc
+    url("/assets/reference/admissions-tour-bg.png")
+    center center / cover no-repeat;
+
+  text-align: center;
+
+  scroll-margin-top: 150px;
+}
+
+.academy-public
+.aa-admissions-tour .aa-admissions-heading {
+  color: #002b5e;
+
+  text-transform: uppercase;
+}
+
+.aa-admissions-tour-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 30px;
+
+  margin-bottom: 40px;
+}
+
+.aa-admissions-tour-card {
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border-radius: 12px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.aa-admissions-tour-card img {
+  width: 100%;
+  height: 180px;
+
+  object-fit: cover;
+}
+
+.aa-admissions-qa-visual {
+  height: 180px;
+
+  display: grid;
+  place-items: center;
+
+  background:
+    linear-gradient(
+      135deg,
+      #f8de8a,
+      #f1bb1d
+    );
+
+  color: #001b43;
+}
+
+.aa-admissions-qa-visual span {
+  font-size: 54px;
+  font-weight: 800;
+}
+
+.academy-public .aa-admissions-tour-card h3 {
+  margin: 20px 12px 10px;
+
+  color: #004080;
+
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.academy-public .aa-admissions-tour-card p {
+  margin: 0;
+
+  padding: 0 15px 20px;
+
+  color: #333333;
+
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.aa-admissions-tour-details {
+  max-width: 800px;
+
+  display: grid;
+
+  grid-template-columns:
+    repeat(2, minmax(0, 1fr));
+
+  gap: 15px 25px;
+
+  margin: 0 auto 20px;
+
+  text-align: left;
+}
+
+.aa-admissions-tour-detail {
+  display: block;
+
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.aa-admissions-tour-detail dt {
+  display: inline;
+
+  font-weight: 700;
+
+  color: #001b43;
+}
+
+.aa-admissions-tour-detail dd {
+  display: inline;
+
+  margin: 0;
+
+  color: #333333;
+}
+
+.academy-public .aa-admissions-page .aa-admissions-note {
+  margin: 0 auto 25px;
+
+  color: #555555;
+
+  font-size: 15px;
+  line-height: 1.6;
+
+  text-align: center;
+}
+
+/* Key Dates */
+
+.aa-admissions-dates {
+  padding: 60px 0;
+
+  background: #f7f9fc;
+}
+
+.academy-public
+.aa-admissions-dates .aa-admissions-heading {
+  color: #2c3e50;
+
+  font-size: 36px;
+
+  text-transform: uppercase;
+}
+
+.aa-admissions-table-wrapper {
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border-radius: 10px;
+
+  box-shadow:
+    0 5px 20px rgba(0, 0, 0, 0.07);
+}
+
+.aa-admissions-table {
+  width: 100%;
+
+  border-collapse: collapse;
+
+  table-layout: fixed;
+}
+
+.aa-admissions-table th,
+.aa-admissions-table td {
+  padding: 20px;
+
+  text-align: left;
+
+  font-size: 16px;
+  font-weight: 500;
+
+  overflow-wrap: break-word;
+}
+
+.aa-admissions-table thead th {
+  color: #ffffff;
+
+  background: #34495e;
+
+  font-weight: 700;
+}
+
+.aa-admissions-table tbody th,
+.aa-admissions-table tbody td {
+  border-bottom: 1px solid #e5e9ef;
+
+  color: #465464;
+}
+
+.aa-admissions-table tbody tr:nth-child(even) {
+  background: #f7f9fc;
+}
+
+.aa-admissions-table tbody tr:last-child th,
+.aa-admissions-table tbody tr:last-child td {
+  border-bottom: 0;
+}
+
+.aa-admissions-dates .aa-admissions-actions {
+  margin-top: 30px;
+}
+
+/* Navigation Active State */
+
+body:has(.aa-admissions-page)
+.academy-header a[href="/admissions"],
+
+body:has(.aa-admissions-page)
+.academy-mobile-drawer a[href="/admissions"] {
+  color: #b58a00;
+  font-weight: 700;
+}
+
+.aa-admissions-page a:focus-visible {
+  outline: 3px solid #b58a00;
+  outline-offset: 4px;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 1024px) {
+
+  .aa-admissions-document-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+  }
+
+  .aa-admissions-tuition-grid,
+  .aa-admissions-tour-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 24px;
+  }
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+  .aa-admissions-container,
+  .aa-admissions-wide-container {
+    width: calc(100% - 32px);
+  }
+
+  .aa-admissions-requirements,
+  .aa-admissions-tuition,
+  .aa-admissions-tour,
+  .aa-admissions-dates {
+    padding: 40px 0;
+  }
+
+  .aa-admissions-document-grid,
+  .aa-admissions-tuition-grid,
+  .aa-admissions-tour-grid,
+  .aa-admissions-tour-details {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 22px;
+  }
+
+  .academy-public
+  .aa-admissions-page .aa-admissions-heading {
+    font-size: 28px;
+  }
+
+  .academy-public
+  .aa-admissions-page .aa-admissions-intro {
+    font-size: 16px;
+  }
+
+  .aa-admissions-document-card {
+    padding: 30px 20px;
+  }
+
+  .aa-admissions-apply-inner {
+    justify-content: center;
+
+    text-align: center;
+
+    padding: 24px;
+  }
+
+  .academy-public .aa-admissions-apply h2 {
+    width: 100%;
+    text-align: center;
+  }
+
+  .aa-admissions-tour-card img {
+    height: 210px;
+  }
+
+  .aa-admissions-table th,
+  .aa-admissions-table td {
+    padding: 14px 12px;
+
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .aa-admissions-apply .aa-admissions-actions {
+    width: 100%;
+
+    flex-direction: column;
+  }
+
+  .aa-admissions-apply .aa-admissions-button {
+    width: 100%;
+  }
+
+  .aa-admissions-table th,
+  .aa-admissions-table td {
+    padding: 12px 9px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .aa-admissions-page * {
+    transition: none;
+  }
+
+}

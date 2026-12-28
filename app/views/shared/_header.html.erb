@@ -1,0 +1,115 @@
+<header class="academy-header">
+
+  <div class="academy-topbar">
+    <div class="container">
+
+      <span>Faith-centered learning · PreK–12</span>
+
+      <div class="academy-topbar-links">
+        <%= link_to "Request Info", request_info_path %>
+        <%= link_to "Schedule a Tour", schedule_tour_path %>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container academy-header-row">
+
+    <%= link_to root_path,
+                class: "academy-header-brand",
+                aria: { label: "Acumen Academy home" } do %>
+
+      <img src="/assets/reference/logo-gold.png?v=2"
+           alt="Acumen Academy">
+
+    <% end %>
+
+    <nav class="academy-desktop-nav"
+         aria-label="Main navigation">
+
+      <%= render "shared/navigation" %>
+
+    </nav>
+
+    <div class="academy-header-actions">
+
+      <%= link_to "Donate",
+                  donate_path,
+                  class: "academy-header-button academy-donate" %>
+
+      <%= link_to "Apply Now",
+                  apply_path,
+                  class: "academy-header-button academy-apply" %>
+
+      <button type="button"
+              class="academy-menu-trigger"
+              aria-label="Open navigation"
+              aria-controls="academy-mobile-drawer"
+              aria-expanded="false">
+
+        <span></span>
+        <span></span>
+        <span></span>
+
+      </button>
+
+    </div>
+
+  </div>
+
+  <dialog id="academy-mobile-drawer"
+          class="academy-mobile-drawer"
+          aria-label="Mobile navigation">
+
+    <div class="academy-drawer-content">
+
+      <div class="academy-drawer-heading">
+
+        <%= link_to root_path,
+                    class: "academy-drawer-brand" do %>
+
+          <img src="/assets/reference/logo-gold.png?v=2"
+               alt="Acumen Academy">
+
+        <% end %>
+
+        <button type="button"
+                class="academy-drawer-close"
+                aria-label="Close navigation">
+
+          &times;
+
+        </button>
+
+      </div>
+
+      <nav class="academy-mobile-nav"
+           aria-label="Mobile navigation">
+
+        <%= render "shared/navigation" %>
+
+      </nav>
+
+      <div class="academy-drawer-contact">
+
+        <%= render "shared/contact_details" %>
+
+      </div>
+
+      <div class="academy-drawer-actions">
+
+        <%= link_to "Request Info",
+                    request_info_path,
+                    class: "academy-header-button academy-donate" %>
+
+        <%= link_to "Schedule a Tour",
+                    schedule_tour_path,
+                    class: "academy-header-button academy-apply" %>
+
+      </div>
+
+    </div>
+
+  </dialog>
+
+</header>

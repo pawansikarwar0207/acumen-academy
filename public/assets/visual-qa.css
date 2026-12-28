@@ -1,0 +1,449 @@
+/*
+ * Acumen Academy
+ * Phase 8 - Frontend Visual QA
+ */
+
+/* ======================================
+   SHARED INNER PAGE BANNERS
+   ====================================== */
+
+.academy-public .subhero,
+.academy-public .aa-program-banner {
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.academy-public .subhero .container {
+  width: min(1200px, calc(100% - 40px));
+  margin-inline: auto;
+  min-width: 0;
+}
+
+.academy-public .subhero h1,
+.academy-public .aa-program-banner h1 {
+  color: #ffffff;
+  text-align: center;
+  margin-inline: auto;
+  overflow-wrap: break-word;
+}
+
+/* Contact Us and shared enquiry subtitles */
+
+.academy-public .subhero p:not(.eyebrow) {
+  display: block;
+  box-sizing: border-box;
+
+  width: 100%;
+  max-width: 800px;
+
+  margin: 16px auto 0;
+  padding-inline: 12px;
+
+  color: #ffffff;
+
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.65;
+
+  text-align: center;
+
+  white-space: normal;
+  overflow-wrap: break-word;
+}
+
+.academy-public .subhero .eyebrow {
+  margin-inline: auto;
+  text-align: center;
+  white-space: normal;
+}
+
+.academy-public .subhero .actions {
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.academy-public .aa-program-banner nav {
+  justify-content: center;
+  flex-wrap: wrap;
+  text-align: center;
+}
+
+/* ======================================
+   STICKY HEADER SCROLL OFFSETS
+   ====================================== */
+
+html:has(.academy-public) {
+  scroll-padding-top: calc(
+    var(--aa-public-header-height, 150px) + 16px
+  );
+}
+
+/* ======================================
+   PROGRAM CARD IMAGES
+   ====================================== */
+
+.academy-public .aa-program-page
+.aa-qa-card-image {
+  display: block;
+
+  width: 100%;
+  max-width: 100%;
+  height: 220px;
+
+  margin: 0 0 18px;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 10px;
+}
+
+.academy-public .aa-program-page
+:is(article, .aa-program-card) {
+  min-width: 0;
+}
+
+.academy-public .aa-program-page
+article:has(.aa-qa-card-image),
+
+.academy-public .aa-program-page
+.aa-program-card:has(.aa-qa-card-image) {
+  overflow: hidden;
+}
+
+/* ======================================
+   ELEMENTARY SCHOOL CORE SUBJECTS
+   ====================================== */
+
+.academy-public .aa-qa-elementary-core {
+  background: #d7d7d7;
+
+  padding: 60px 0 52px;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.academy-public .aa-qa-elementary-core
+:is(.container, .aa-program-container) {
+  box-sizing: border-box;
+
+  width: min(1200px, calc(100% - 40px));
+  max-width: 1200px;
+
+  margin-inline: auto;
+}
+
+.academy-public .aa-qa-elementary-core h2 {
+  font-family: Arial, Helvetica, sans-serif;
+
+  color: #333333;
+
+  font-size: clamp(25px, 3vw, 32px);
+  font-weight: 700;
+  line-height: 1.3;
+
+  letter-spacing: 0;
+  text-align: center;
+
+  margin: 0 auto 40px;
+}
+
+.academy-public .aa-qa-elementary-core
+:is(
+  .aa-program-grid,
+  .aa-program-card-grid,
+  .aa-program-cards,
+  .card-grid
+),
+
+.academy-public .aa-qa-elementary-core
+div:has(> article > h3),
+
+.academy-public .aa-qa-elementary-core
+div:has(> .aa-program-card) {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  align-items: stretch;
+
+  gap: 30px;
+
+  width: 100%;
+  max-width: 1200px;
+
+  margin-inline: auto;
+}
+
+/* Subject cards */
+
+.academy-public .aa-qa-elementary-core article,
+
+.academy-public .aa-qa-elementary-core
+.aa-program-card,
+
+.academy-public .aa-qa-elementary-core
+div:has(> .aa-qa-card-image + h3) {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+
+  min-width: 0;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 12px;
+
+  background: #ffffff;
+
+  overflow: hidden;
+
+  text-align: center;
+
+  box-shadow: 0 5px 12px rgba(0, 0, 0, .10);
+
+  transition:
+    transform .2s ease,
+    box-shadow .2s ease;
+}
+
+@media (hover: hover) and (pointer: fine) {
+
+  .academy-public .aa-qa-elementary-core
+  :is(article, .aa-program-card):hover {
+    transform: translateY(-4px);
+
+    box-shadow:
+      0 8px 20px rgba(0, 0, 0, .13);
+  }
+}
+
+.academy-public .aa-qa-elementary-core
+.aa-qa-card-image,
+
+.academy-public .aa-qa-elementary-core
+article > img,
+
+.academy-public .aa-qa-elementary-core
+.aa-program-card > img {
+  display: block;
+
+  width: 100%;
+  height: 200px;
+
+  margin: 0;
+
+  object-fit: cover;
+  object-position: center;
+
+  border-radius: 0;
+}
+
+.academy-public .aa-qa-elementary-core
+:is(h3, h4) {
+  font-family: Arial, Helvetica, sans-serif;
+
+  color: #ff6600;
+
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 1.4;
+
+  letter-spacing: 0;
+
+  text-align: center;
+
+  margin: 14px 0 10px;
+  padding: 0 18px;
+}
+
+.academy-public .aa-qa-elementary-core p {
+  font-family: Arial, Helvetica, sans-serif;
+
+  color: #555555;
+
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 1.7;
+
+  text-align: center;
+
+  margin: 0;
+  padding: 0 20px 34px;
+
+  overflow-wrap: break-word;
+}
+
+/* ======================================
+   RESPONSIVE CONTENT SAFETY
+   ====================================== */
+
+.academy-public .aa-program-page img,
+.academy-public .aa-program-resource img,
+.academy-public .aa-program-inquiry img {
+  max-width: 100%;
+}
+
+.academy-public .form-layout > *,
+.academy-public .form > *,
+.academy-public .field {
+  min-width: 0;
+}
+
+.academy-public .form-layout
+:is(input, select, textarea) {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+
+.academy-public .aa-program-inquiry
+:is(p, a, li),
+
+.academy-public .academy-footer
+:is(p, a) {
+  overflow-wrap: anywhere;
+}
+
+/* ======================================
+   TABLET
+   ====================================== */
+
+@media (max-width: 991px) {
+
+  .academy-public .aa-qa-elementary-core {
+    padding: 42px 0;
+  }
+
+  .academy-public .aa-qa-elementary-core
+  :is(
+    .aa-program-grid,
+    .aa-program-card-grid,
+    .aa-program-cards,
+    .card-grid
+  ),
+
+  .academy-public .aa-qa-elementary-core
+  div:has(> article > h3),
+
+  .academy-public .aa-qa-elementary-core
+  div:has(> .aa-program-card) {
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+  }
+}
+
+/* ======================================
+   MOBILE
+   ====================================== */
+
+@media (max-width: 575px) {
+
+  .academy-public .subhero {
+    padding-block: 40px;
+  }
+
+  .academy-public .subhero .container {
+    width: calc(100% - 32px);
+  }
+
+  .academy-public .subhero h1,
+  .academy-public .aa-program-banner h1 {
+    font-size: clamp(29px, 9vw, 40px);
+    line-height: 1.2;
+  }
+
+  .academy-public .subhero p:not(.eyebrow) {
+    font-size: 16px;
+    line-height: 1.65;
+
+    margin-top: 12px;
+    padding-inline: 0;
+  }
+
+  .academy-public .subhero .eyebrow {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .academy-public .aa-qa-elementary-core
+  :is(.container, .aa-program-container) {
+    width: calc(100% - 32px);
+  }
+
+  .academy-public .aa-qa-elementary-core
+  :is(
+    .aa-program-grid,
+    .aa-program-card-grid,
+    .aa-program-cards,
+    .card-grid
+  ),
+
+  .academy-public .aa-qa-elementary-core
+  div:has(> article > h3),
+
+  .academy-public .aa-qa-elementary-core
+  div:has(> .aa-program-card) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 22px;
+  }
+
+  .academy-public .aa-qa-elementary-core h2 {
+    margin-bottom: 28px;
+  }
+
+  .academy-public .aa-qa-elementary-core p {
+    padding-bottom: 24px;
+  }
+
+  .academy-public .aa-program-page
+  .aa-qa-card-image {
+    height: 195px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .academy-public .aa-qa-elementary-core
+  :is(article, .aa-program-card) {
+    transition: none;
+  }
+}
+
+/*
+ * Phase 8.1 Academic Icon Alignment
+ */
+
+.academy-public .aa-program-page
+.aa-qa-card-image.aa-qa-card-icon {
+  display: block;
+
+  width: 72px;
+  max-width: 100%;
+
+  height: 72px;
+
+  margin: 0 0 18px;
+
+  object-fit: contain;
+  object-position: center;
+
+  border-radius: 0;
+
+  flex: 0 0 auto;
+}
+
+@media (max-width: 575px) {
+
+  .academy-public .aa-program-page
+  .aa-qa-card-image.aa-qa-card-icon {
+    width: 60px;
+    height: 60px;
+
+    margin-bottom: 14px;
+  }
+}

@@ -1,0 +1,8 @@
+/* Rails integration only. Original section CSS is preserved. */
+.eduact-skip { position:absolute; left:12px; top:8px; z-index:99999; padding:8px 14px; transform:translateY(-180%); background:white; color:#13244a; }
+.eduact-skip:focus { transform:none; }
+.eduact-source-public .main-menu .main-menu__list li:focus-within>ul,
+.eduact-source-public .stricky-header .main-menu__list li:focus-within>ul { opacity:1; visibility:visible; transform:scaleY(1) translateZ(0); }
+.eduact-source-public a[aria-disabled="true"] { cursor:default; }
+.eduact-source-public img[data-original-image-unavailable] { color:inherit; }
+@media (prefers-reduced-motion: reduce) { .eduact-source-public .wow { visibility:visible !important; animation:none !important; } }

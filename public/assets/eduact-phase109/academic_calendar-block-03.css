@@ -1,0 +1,106 @@
+
+.forms-section {
+  );
+  background: url("/assets/eduact-original/media/0a14f2d16da15bec9e570b89.jpg");
+  padding: 70px 20px;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.forms-container {
+  max-width: 1200px;
+  margin: auto;
+  text-align: center;
+}
+
+.forms-heading {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #0a1b2b;
+  margin-bottom: 15px;
+}
+
+.forms-subtext {
+  font-size: 1.1rem;
+  color: #555;
+  max-width: 700px;
+  margin: 0 auto 50px;
+}
+
+.forms-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+}
+
+.forms-card {
+  background: #fff;
+  padding: 30px 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 25px rgba(0,0,0,0.08);
+  transition: all 0.3s ease;
+}
+
+/*.forms-card:hover {*/
+/*  transform: translateY(-8px);*/
+/*  box-shadow: 0 12px 30px rgba(0,0,0,0.15);*/
+/*}*/
+.forms-card:hover {
+         transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+}
+
+.forms-card i {
+  font-size: 3rem;
+  color: #001a40;
+  margin-bottom: 20px;
+}
+
+i.fas.fa-download.download-btn {
+    color: #001a40;
+    font-size: 27px;
+    margin-bottom: -10px;
+    transition: color 0.3s ease;
+}
+
+button.download-link:hover i.download-btn {
+    color: #fff !important;
+}
+
+.forms-card h3 {
+  font-size: 1.3rem;
+  color: #003366;
+  margin-bottom: 12px;
+}
+
+.forms-card p {
+  font-size: 0.95rem;
+  color: #666;
+  margin-bottom: 20px;
+}
+
+.download-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #f1bb1d;
+  color: #003366;
+  font-weight: bold;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.download-link:hover {
+  background: #003366;
+  color: #fff;
+}
+
+@media (max-width: 768px) {
+  .forms-heading {
+    font-size: 2rem;
+  }
+  .forms-subtext {
+    font-size: 1rem;
+  }
+}

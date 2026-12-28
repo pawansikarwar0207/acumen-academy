@@ -1,0 +1,125 @@
+
+/* Section */
+.open-positions-section {
+  /*background: #f7f9fc;*/
+  background: url("/assets/eduact-original/media/6e7fb9296e9d3c2f7c204924.jpg");
+    background-repeat: no-repeat; /* Prevents tiling */
+  background-position: center center; /* Centers image */
+  background-size: cover;
+  padding: 60px 20px;
+}
+
+.open-positions-container {
+  max-width: 1100px;
+  margin: auto;
+  text-align: center;
+}
+
+.open-positions-title {
+  font-size: 32px;
+  margin-bottom: 10px;
+  color: #003366;
+}
+
+.open-positions-desc {
+  color: #555;
+  font-size: 16px;
+  max-width: 700px;
+  margin: 0 auto 40px auto;
+}
+
+/* Grid */
+.open-positions-grid {
+  display: flex;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+/* Job Card */
+.job-card {
+  background: white;
+  padding: 25px 20px;
+  width: 25%;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: center;
+}
+
+.job-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.job-icon {
+  font-size: 40px;
+  color: #011b42;
+  margin-bottom: 12px;
+}
+
+.job-card h3 {
+  font-size: 20px;
+  color: #003366;
+  margin-bottom: 8px;
+}
+
+/* All Job Type Tags Same Color */
+.job-type {
+  display: inline-block;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 13px;
+  font-weight: 600;
+  background: #ffc107;
+  color: #333;
+}
+
+/* ===== Tablets (up to 992px) ===== */
+@media (max-width: 992px) {
+  .open-positions-grid {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+  }
+
+  .job-card {
+    width: 45%; /* Two per row on tablets */
+  }
+
+  .open-positions-title {
+    font-size: 28px;
+  }
+
+  .open-positions-desc {
+    font-size: 15px;
+  }
+}
+
+/* ===== Mobiles (up to 600px) ===== */
+@media (max-width: 600px) {
+  .open-positions-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .job-card {
+    width: 100%; /* Single column on mobile */
+    padding: 18px;
+  }
+
+  .open-positions-title {
+    font-size: 24px;
+  }
+
+  .open-positions-desc {
+    font-size: 14px;
+  }
+
+  .job-card h3 {
+    font-size: 18px;
+  }
+  .about-banner__content {
+    margin-top: 38%;
+}
+}

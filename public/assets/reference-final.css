@@ -1,0 +1,583 @@
+/*
+ * Acumen Academy
+ * Phase 8.5 - Reference Design Alignment
+ */
+
+/* General child program section layout */
+
+.academy-public .aa-final-section {
+  box-sizing: border-box;
+  padding: 65px 24px;
+  background: #ffffff;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.academy-public .aa-final-container {
+  width: 100%;
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+.academy-public .aa-final-section h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: clamp(25px, 3vw, 32px);
+  line-height: 1.3;
+  font-weight: 700;
+  letter-spacing: .2px;
+  color: #101047;
+  text-align: center;
+  margin: 0 0 45px;
+}
+
+.academy-public .aa-final-intro {
+  color: #555555;
+  text-align: center;
+  font-size: 17px;
+  margin: -20px auto 32px;
+}
+
+.academy-public .aa-final-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 30px;
+  align-items: stretch;
+}
+
+.academy-public .aa-final-card {
+  box-sizing: border-box;
+  min-width: 0;
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 28px 25px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, .12);
+  text-align: center;
+}
+
+.academy-public .aa-final-card h3 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #222222;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.3;
+  letter-spacing: 0;
+  margin: 0 0 10px;
+}
+
+.academy-public .aa-final-card p {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #555555;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0;
+  overflow-wrap: break-word;
+}
+
+.academy-public .aa-final-card p:empty {
+  display: none;
+}
+
+.academy-public .aa-final-icon {
+  width: 80px;
+  height: 80px;
+  flex: 0 0 80px;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  color: #efc500;
+  background: linear-gradient(145deg, #101047, #35488e);
+  border-radius: 50%;
+  box-shadow: 0 8px 15px rgba(20, 30, 100, .2);
+  margin: 0 auto 22px;
+  font-size: 32px;
+}
+
+/* Academic enrichment and physical education */
+
+.academy-public .aa-final-enrichment {
+  background: linear-gradient(120deg, #ddf5fa, #edf8e8);
+}
+
+.academy-public .aa-final-physical {
+  background: #ffffff;
+}
+
+/* First Service Learning - photographs */
+
+.academy-public .aa-final-photos {
+  background: #f4f5f6;
+}
+
+.academy-public .aa-final-program-image,
+.academy-public .aa-final-media-placeholder {
+  width: 100%;
+  height: 220px;
+  display: block;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 20px;
+}
+
+.academy-public .aa-final-media-placeholder {
+  display: grid;
+  place-items: center;
+  background: linear-gradient(145deg, #dcefd9, #a9d1b6);
+}
+
+.academy-public .aa-final-media-placeholder .aa-final-icon {
+  margin: 0;
+}
+
+.academy-public .aa-final-photos .aa-final-card {
+  text-align: left;
+}
+
+/* Creative and Performing Arts */
+
+.academy-public .aa-final-creative {
+  background: linear-gradient(135deg, #f8f9fc, #eef1f8);
+}
+
+.academy-public .aa-final-creative .aa-final-grid {
+  max-width: 950px;
+  margin-inline: auto;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.academy-public .aa-final-creative .aa-final-card {
+  display: flex;
+  align-items: center;
+  gap: 22px;
+  text-align: left;
+  padding: 18px 25px;
+}
+
+.academy-public .aa-final-creative .aa-final-icon {
+  width: 58px;
+  height: 58px;
+  flex-basis: 58px;
+  font-size: 25px;
+  margin: 0;
+}
+
+/* Cultural Identity and Global Citizenship */
+
+.academy-public .aa-final-cultural {
+  background: #ffffff;
+}
+
+.academy-public .aa-final-cultural .aa-final-grid {
+  gap: 40px;
+}
+
+.academy-public .aa-final-cultural .aa-final-card {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  text-align: left;
+  min-height: 235px;
+  padding: 30px 25px;
+  border-radius: 18px;
+  box-shadow: 0 12px 28px rgba(0, 0, 0, .22);
+}
+
+.academy-public .aa-final-cultural .aa-final-icon {
+  margin: 0;
+}
+
+.academy-public .aa-final-cultural .aa-final-card h3 {
+  font-size: 22px;
+  text-align: left;
+}
+
+.academy-public .aa-final-cultural .aa-final-card p {
+  color: #222222;
+}
+
+/* Leadership and Life Skills */
+
+.academy-public .aa-final-leadership {
+  background:
+    linear-gradient(
+      rgba(255,255,255,.75),
+      rgba(255,255,255,.75)
+    ),
+    url("/assets/reference/homepage-pattern.png")
+    center / cover no-repeat;
+}
+
+.academy-public .aa-final-leadership .aa-final-container {
+  max-width: 1300px;
+}
+
+.academy-public .aa-final-leadership .aa-final-card {
+  border: 1px solid #dddddd;
+  border-radius: 12px;
+  min-height: 230px;
+}
+
+.academy-public .aa-final-leadership .aa-final-card h3 {
+  color: #343c75;
+  font-size: 16px;
+}
+
+.academy-public .aa-final-leadership .aa-final-card p {
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+/* Second Service Learning - monochrome icons */
+
+.academy-public .aa-final-service {
+  background: #f2f2f2;
+}
+
+.academy-public .aa-final-service .aa-final-card {
+  min-height: 285px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+}
+
+.academy-public .aa-final-service .aa-final-icon {
+  background: #dddddd;
+  color: #333333;
+  width: 72px;
+  height: 72px;
+  box-shadow: 0 8px 15px rgba(0,0,0,.08);
+}
+
+.academy-public .aa-final-service .aa-final-card h3 {
+  color: #111111;
+  font-size: 25px;
+}
+
+/* Family and Community Engagement */
+
+.academy-public .aa-final-family {
+  background:
+    linear-gradient(120deg, #efc500, #414034);
+  padding-block: 40px;
+}
+
+.academy-public .aa-final-family h2 {
+  color: #ffffff;
+  margin-bottom: 40px;
+}
+
+.academy-public .aa-final-family .aa-final-grid {
+  grid-template-columns: 1fr;
+  gap: 24px;
+  max-width: 900px;
+  margin-inline: auto;
+}
+
+.academy-public .aa-final-family .aa-final-card {
+  display: flex;
+  gap: 22px;
+  align-items: center;
+  padding: 20px 28px;
+  border-radius: 15px;
+  text-align: left;
+  box-shadow: none;
+}
+
+.academy-public .aa-final-family .aa-final-icon {
+  width: 54px;
+  height: 54px;
+  flex-basis: 54px;
+  margin: 0;
+  font-size: 25px;
+  color: #ffffff;
+  background: #5147ff;
+}
+
+.academy-public .aa-final-family .aa-final-card:nth-child(2)
+.aa-final-icon {
+  background: #00c892;
+}
+
+.academy-public .aa-final-family .aa-final-card:nth-child(3)
+.aa-final-icon {
+  background: #ff8000;
+}
+
+.academy-public .aa-final-family .aa-final-card:nth-child(4)
+.aa-final-icon {
+  background: #8200cf;
+}
+
+.academy-public .aa-final-family .aa-final-card h3 {
+  font-size: 20px;
+  color: #202838;
+  margin-bottom: 5px;
+}
+
+.academy-public .aa-final-family .aa-final-card p {
+  color: #64748b;
+}
+
+/* ======================================
+   GLOBAL FOOTER
+   ====================================== */
+
+.academy-footer.aa-final-footer {
+  padding: 25px 24px 18px;
+
+  background:
+    url("/assets/reference/footer-background.png")
+      center / cover no-repeat,
+    linear-gradient(125deg, #eac000, #151a1b);
+
+  color: #ffffff;
+
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.aa-final-footer-container {
+  width: 100%;
+  max-width: 1280px;
+  margin-inline: auto;
+}
+
+.aa-final-footer-grid {
+  display: grid;
+  grid-template-columns:
+    1.3fr 1fr .7fr .8fr 1.3fr;
+  gap: 28px;
+  align-items: start;
+}
+
+.aa-final-footer-grid.aa-footer-four-columns {
+  grid-template-columns:
+    1.2fr 1fr 1fr 1.3fr;
+}
+
+.aa-final-footer-grid > div {
+  min-width: 0;
+}
+
+.aa-final-footer h2 {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.3;
+  margin: 0 0 25px;
+  letter-spacing: 0;
+}
+
+.aa-final-footer h2::after {
+  content: "";
+  display: block;
+  width: 85px;
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    #f0c500 40%,
+    rgba(240,197,0,.4) 40%
+  );
+  margin-top: 10px;
+}
+
+.aa-final-footer .aa-footer-logo-link {
+  display: block;
+}
+
+.aa-final-footer .aa-footer-logo-link img {
+  display: block;
+  width: 175px;
+  height: 175px;
+  object-fit: contain;
+  margin: 0 0 18px;
+}
+
+.aa-footer-quote {
+  max-width: 255px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.aa-final-footer p,
+.aa-final-footer a,
+.aa-final-footer li {
+  font-family: Arial, Helvetica, sans-serif;
+  color: #ffffff;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.aa-final-footer ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.aa-final-footer li {
+  margin-bottom: 8px;
+}
+
+.aa-final-footer a {
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+
+.aa-final-footer a:hover {
+  color: #ffdd20;
+}
+
+.aa-footer-badges {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 15px;
+}
+
+.aa-footer-badges img {
+  display: block;
+  width: 85px;
+  height: 85px;
+  object-fit: contain;
+}
+
+.aa-footer-contact-item {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-bottom: 18px;
+}
+
+.aa-footer-contact-item i {
+  color: #efc500;
+  font-size: 23px;
+  flex-shrink: 0;
+}
+
+.aa-footer-contact-item a {
+  display: block;
+}
+
+.aa-footer-social {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.aa-footer-social a {
+  width: 40px;
+  height: 40px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #4945ee;
+  font-size: 19px;
+}
+
+.aa-footer-social .aa-social-instagram {
+  background: linear-gradient(
+    145deg,
+    #a400c8,
+    #ff375f,
+    #ffb13e
+  );
+}
+
+.aa-footer-social .aa-social-youtube {
+  background: #ff0000;
+}
+
+.aa-final-footer-copyright {
+  text-align: center;
+  color: #ffffff;
+  font-size: 15px;
+  padding-top: 35px;
+}
+
+/* TABLET */
+
+@media (max-width: 1100px) {
+
+  .aa-final-footer-grid,
+  .aa-final-footer-grid.aa-footer-four-columns {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+    gap: 35px;
+  }
+
+  .academy-public .aa-final-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+  }
+
+  .academy-public .aa-final-cultural .aa-final-card {
+    gap: 15px;
+    min-height: 0;
+  }
+}
+
+/* MOBILE */
+
+@media (max-width: 575px) {
+
+  .academy-public .aa-final-section {
+    padding: 40px 16px;
+  }
+
+  .academy-public .aa-final-section h2 {
+    margin-bottom: 28px;
+  }
+
+  .academy-public .aa-final-grid {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 20px;
+  }
+
+  .academy-public .aa-final-card {
+    padding: 23px 18px;
+  }
+
+  .academy-public .aa-final-section .aa-final-icon {
+    width: 58px;
+    height: 58px;
+    flex-basis: 58px;
+    font-size: 25px;
+  }
+
+  .academy-public .aa-final-cultural .aa-final-card {
+    padding: 22px 16px;
+    gap: 16px;
+  }
+
+  .academy-public .aa-final-cultural .aa-final-card h3,
+  .academy-public .aa-final-family .aa-final-card h3 {
+    font-size: 18px;
+  }
+
+  .academy-public .aa-final-family .aa-final-card {
+    gap: 15px;
+    padding: 18px 16px;
+  }
+
+  .academy-public .aa-final-family .aa-final-icon {
+    width: 46px;
+    height: 46px;
+    flex-basis: 46px;
+    font-size: 20px;
+  }
+
+  .aa-final-footer-grid,
+  .aa-final-footer-grid.aa-footer-four-columns {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 30px;
+  }
+
+  .academy-footer.aa-final-footer {
+    padding: 35px 24px 20px;
+  }
+
+  .aa-final-footer-copyright {
+    padding-top: 25px;
+    font-size: 13px;
+  }
+}

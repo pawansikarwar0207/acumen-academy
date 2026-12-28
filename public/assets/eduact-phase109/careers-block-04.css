@@ -1,0 +1,131 @@
+
+/* Section Styling */
+.apply-now-section {
+  position: relative;
+  width: 100%;
+}
+
+/* Background container */
+.apply-now-container {
+  position: relative;
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Background image */
+.apply-now-container::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url("/assets/eduact-original/media/77184abb7774a77da0230b6b.jpeg") no-repeat center center/cover;
+  z-index: 0;
+}
+
+/* Transparent black overlay */
+.apply-now-container::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: 1;
+}
+
+/* Form box */
+.apply-now-form-wrapper {
+position: relative;
+    z-index: 2;
+    background: rgb(255 255 255 / 46%);
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    max-width: 750px;
+    width: 100%;
+}
+
+/* Title and description */
+.apply-now-title {
+  font-size: 32px;
+    text-align: center;
+    margin-bottom: 5px;
+    color: #0a1e3c;
+}
+
+.apply-now-desc {
+  text-align: center;
+  margin-bottom: 20px;
+  color: black;
+  font-size: 14px;
+}
+
+/* Labels & Inputs */
+.apply-now-label {
+  display: block;
+  margin: 8px 0 3px;
+  font-weight: 600;
+  color: black;
+  font-size: 14px;
+}
+
+.apply-now-input,
+.apply-now-select,
+.apply-now-textarea {
+  width: 100%;
+  padding: 11px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  margin-bottom: 12px;
+  box-sizing: border-box;
+}
+
+.apply-now-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Button */
+.apply-now-button {
+padding: 15px 0;
+    background-color: #f1bb1d;
+    border: none;
+    color: #0a1b2b;
+    font-weight: 700;
+    font-size: 18px;
+    width: 26%;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.apply-now-button:hover {
+  background: #0a1b2b;
+  color: #fff;
+}
+
+/* Two fields per row */
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.form-group {
+  flex: 1;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 768px) {
+  .form-row {
+    flex-direction: column;
+  }
+  .apply-now-form-wrapper {
+            max-width: 88%;
+        padding: 20px;
+        margin-top: 3%;
+        margin-bottom: 3%;
+  }
+  button.apply-now-button {
+    width: 46%;
+}
+}

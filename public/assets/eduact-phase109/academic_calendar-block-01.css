@@ -1,0 +1,175 @@
+
+.acad-calendar-section {
+  position: relative;
+  background: url("/assets/eduact-phase105/media/9efc69e67117df3e70412de8.jpg") no-repeat center center/cover;
+  padding: 100px 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 100vh; /* full screen */
+  overflow: hidden;
+}
+
+/* overlay */
+.acad-calendar-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgb(14 15 16 / 76%);
+  z-index: 1;
+}
+
+.acad-calendar-container {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  margin: 0 auto;
+  color: #fff;
+}
+
+.acad-calendar-title {
+  font-size: 3rem;
+  margin-bottom: 20px;
+  color: #f1bb1d;
+  margin-top: 5%;
+}
+
+.acad-calendar-desc {
+  font-size: 1.2rem;
+  line-height: 1.7;
+  color: #eee;
+  margin: 0 auto 40px auto;
+  text-align: center;
+    min-width: 82ch;
+}
+
+
+
+.acad-calendar-card {
+  border-radius: 15px;
+  padding: 30px;
+}
+
+.acad-calendar-info h3 {
+  font-size: 2.8rem;
+  margin-bottom: 15px;
+  color: #fff;
+  margin-top:-5%;
+}
+
+.acad-calendar-info p {
+  margin-bottom: 20px;
+  font-size: 1rem;
+  color: #ddd;
+}
+
+.acad-calendar-btn {
+  display: inline-block;
+  background: #f1bb1d;
+  color: #001b42;
+  padding: 12px 20px;
+  border-radius: 8px;
+  font-size: 1rem;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.acad-calendar-btn:hover {
+  background: #001b42;
+  color: #fff;
+}
+
+/* ----------------- Responsive Media Queries ----------------- */
+
+/* Small Mobile (Portrait) - upto 480px */
+@media (max-width: 480px) {
+  .acad-calendar-title {
+    font-size: 1.8rem;
+  }
+  .acad-calendar-desc {
+    font-size: 0.9rem;
+    margin-bottom: 25px;
+  }
+  .acad-calendar-info h3 {
+    font-size: 1.2rem;
+  }
+  .acad-calendar-info p {
+    font-size: 0.9rem;
+  }
+  .acad-calendar-btn {
+    padding: 10px 16px;
+    font-size: 0.9rem;
+  }
+}
+
+/* Large Mobile / Small Tablets (481px - 767px) */
+@media (max-width: 767px) {
+  .acad-calendar-title {
+    font-size: 2rem;
+  }
+  .acad-calendar-desc {
+    font-size: 1rem;
+  }
+  .acad-calendar-info h3 {
+    font-size: 1.3rem;
+  }
+}
+
+/* Tablets (768px - 1023px) */
+@media (max-width: 1023px) {
+  .acad-calendar-title {
+    font-size: 2.4rem;
+  }
+  .acad-calendar-desc {
+    font-size: 1.1rem;
+  }
+  .acad-calendar-info h3 {
+    font-size: 1.5rem;
+  }
+}
+
+/* Small Laptops (1024px - 1279px) */
+@media (max-width: 1279px) {
+  .acad-calendar-title {
+    font-size: 2.6rem;
+  }
+  .acad-calendar-desc {
+    font-size: 1.15rem;
+  }
+  .acad-calendar-info h3 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Medium Laptops (1280px - 1439px) */
+@media (max-width: 1439px) {
+  .acad-calendar-title {
+    font-size: 2.8rem;
+  }
+  .acad-calendar-desc {
+    font-size: 1.2rem;
+  }
+}
+
+/* Large Desktops (1440px - 1919px) */
+@media (max-width: 1919px) {
+  .acad-calendar-title {
+    font-size: 3rem;
+  }
+}
+
+/* Extra Large Screens (1920px and above) */
+@media (min-width: 1920px) {
+  .acad-calendar-container {
+    max-width: 1000px;
+  }
+  .acad-calendar-title {
+    font-size: 3.5rem;
+  }
+  .acad-calendar-desc {
+    font-size: 1.3rem;
+  }
+}

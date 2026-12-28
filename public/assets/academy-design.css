@@ -1,0 +1,412 @@
+/* Acumen Academy - Original Typography and Design */
+
+.academy-public {
+  --academy-font: "Urbanist", sans-serif;
+  --academy-script-font: "Water Brush", cursive;
+  --eduact-font: "Urbanist", sans-serif;
+  --academy-gold: #f1bb1d;
+  --academy-dark: #0e1821;
+
+  font-family: var(--academy-font);
+  font-size: 16px;
+  font-weight: 500;
+  line-height: 1.65;
+}
+
+.academy-public h1,
+.academy-public h2,
+.academy-public h3,
+.academy-public h4,
+.academy-public h5,
+.academy-public h6 {
+  font-family: var(--academy-font);
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+.academy-public button,
+.academy-public input,
+.academy-public select,
+.academy-public textarea {
+  font-family: var(--academy-font);
+}
+
+.academy-public .academy-footer-column h2 {
+  font-family: var(--academy-font);
+  font-size: 23.5px;
+  font-weight: 600;
+}
+
+.academy-script-text {
+  font-family: var(--academy-script-font);
+}
+
+/* Original school branding */
+
+.academy-header-brand img {
+  width: 115px;
+  height: 115px;
+  object-fit: contain;
+}
+
+.academy-nav-links > a,
+.academy-dropdown > summary,
+.academy-nav-auth {
+  font-family: var(--academy-font);
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.academy-nav-links > a:hover,
+.academy-dropdown > summary:hover,
+.academy-dropdown[open] > summary {
+  color: #d2a000;
+}
+
+/* Homepage Campus Hero */
+
+.academy-home-hero {
+  position: relative;
+  display: flex;
+  align-items: center;
+  min-height: 610px;
+  padding: 95px 0;
+
+  background-image:
+    url("/assets/reference/home-campus-hero.jpg");
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  overflow: hidden;
+  isolation: isolate;
+}
+
+.academy-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  z-index: -1;
+}
+
+.academy-hero-decoration {
+  position: absolute;
+  left: -180px;
+  top: -55px;
+
+  width: 759px;
+  height: 759px;
+
+  border-radius: 50%;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.09),
+    rgba(255, 255, 255, 0)
+  );
+
+  pointer-events: none;
+  z-index: -1;
+}
+
+.academy-hero-container {
+  width: min(1200px, calc(100% - 56px));
+}
+
+.academy-hero-content {
+  max-width: 850px;
+  color: #ffffff;
+}
+
+.academy-public .academy-hero-content h1 {
+  color: #ffffff;
+  font-size: 70px;
+  line-height: 1.21;
+  font-weight: 800;
+  margin: 0 0 18px;
+}
+
+.academy-public .academy-hero-content h2 {
+  color: #ffffff;
+  font-size: 30px;
+  line-height: 1.35;
+  font-weight: 800;
+  margin: 0 0 28px;
+}
+
+.academy-hero-content p {
+  color: #ffffff;
+  font-size: 23px;
+  line-height: 1.5;
+  font-weight: 650;
+  margin-bottom: 34px;
+}
+
+.academy-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+.academy-hero-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  min-height: 51px;
+  padding: 13px 25px;
+
+  background: var(--academy-gold);
+  color: var(--academy-dark);
+
+  border: 1px solid var(--academy-gold);
+  border-radius: 8px;
+
+  font-size: 16px;
+  font-weight: 750;
+  white-space: nowrap;
+
+  transition:
+    background 180ms ease,
+    color 180ms ease;
+}
+
+.academy-hero-button:hover {
+  background: var(--academy-dark);
+  color: var(--academy-gold);
+}
+
+/* Original Footer Background */
+
+.academy-footer {
+  background-image:
+    url("/assets/reference/footer-background.png"),
+    linear-gradient(334deg, #0e1821, #eeb100);
+
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* Tablet */
+
+@media (max-width: 1120px) {
+
+  .academy-header-brand img {
+    width: 85px;
+    height: 85px;
+  }
+
+  .academy-home-hero {
+    min-height: 520px;
+    padding: 70px 0;
+  }
+
+  .academy-public .academy-hero-content h1 {
+    font-size: 55px;
+    line-height: 1.18;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 600px) {
+
+  .academy-header-brand img {
+    width: 70px;
+    height: 70px;
+  }
+
+  .academy-home-hero {
+    min-height: 390px;
+    padding: 45px 0 60px;
+    background-position: center;
+  }
+
+  .academy-hero-container {
+    width: calc(100% - 48px);
+  }
+
+  .academy-public .academy-hero-content h1 {
+    font-size: 40px;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 18px;
+  }
+
+  .academy-public .academy-hero-content h2 {
+    font-size: 22px;
+    font-weight: 800;
+    line-height: 1.3;
+    margin-bottom: 25px;
+  }
+
+  .academy-hero-content p {
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 25px;
+  }
+
+  .academy-hero-actions {
+    gap: 9px;
+  }
+
+  .academy-hero-button {
+    min-height: 38px;
+    padding: 9px 10px;
+    font-size: 11px;
+    border-radius: 8px;
+  }
+
+  .academy-hero-decoration {
+    width: 450px;
+    height: 450px;
+    top: -100px;
+    left: -180px;
+  }
+
+}
+
+@media (max-width: 360px) {
+
+  .academy-hero-container {
+    width: calc(100% - 30px);
+  }
+
+  .academy-public .academy-hero-content h1 {
+    font-size: 35px;
+  }
+
+  .academy-hero-actions {
+    gap: 6px;
+  }
+
+  .academy-hero-button {
+    padding: 8px;
+    font-size: 10px;
+  }
+
+}
+
+/* Acumen Academy - Golden Logo */
+
+.academy-header-brand img {
+  display: block;
+  width: 125px;
+  height: 125px;
+  object-fit: contain;
+}
+
+.academy-drawer-brand img {
+  display: block;
+  width: 110px;
+  height: 110px;
+  object-fit: contain;
+  background: #ffffff;
+  border-radius: 6px;
+}
+
+@media (max-width: 1120px) {
+
+  .academy-header-brand img {
+    width: 90px;
+    height: 90px;
+  }
+
+}
+
+@media (max-width: 600px) {
+
+  .academy-header-brand img {
+    width: 75px;
+    height: 75px;
+  }
+
+}
+
+/* Acumen Academy - Mobile Golden Logo Alignment */
+
+.academy-header-brand img,
+.academy-drawer-brand img {
+  filter: none;
+  mix-blend-mode: normal;
+  opacity: 1;
+  object-fit: contain;
+}
+
+.academy-mobile-drawer {
+  width: min(350px, 92vw);
+}
+
+.academy-drawer-heading {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 155px;
+
+  padding: 8px 0 24px;
+  margin-bottom: 16px;
+
+  border-bottom: 0;
+}
+
+.academy-drawer-brand {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.academy-drawer-brand img {
+  display: block;
+  width: 125px;
+  height: 125px;
+
+  background: transparent;
+  border-radius: 0;
+
+  object-fit: contain;
+}
+
+.academy-drawer-close {
+  position: absolute;
+  top: 0;
+  right: 0;
+
+  width: 35px;
+  height: 35px;
+
+  background: transparent;
+  border: 0;
+  color: #111111;
+  font-size: 28px;
+}
+
+@media (max-width: 600px) {
+
+  .academy-drawer-content {
+    padding: 20px 24px;
+  }
+
+  .academy-header-brand img {
+    width: 75px;
+    height: 75px;
+  }
+
+  .academy-drawer-brand img {
+    width: 115px;
+    height: 115px;
+  }
+
+  .academy-mobile-nav .academy-nav-links > a,
+  .academy-mobile-nav .academy-dropdown > summary,
+  .academy-mobile-nav .academy-nav-auth {
+    padding: 12px 0;
+    font-size: 16px;
+    font-weight: 700;
+  }
+
+}
