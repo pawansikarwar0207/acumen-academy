@@ -175,3 +175,16 @@ body[data-original-remaining="careers"] .apply-now-form-wrapper p {color:#16264a
     font-size: 13px;
   }
 }
+
+/* Acumen header auth links: retain the theme navigation and mobile clone. */
+@media (min-width: 1200px) {
+  .eduact-source-public .main-menu .main-menu__list > li + li,
+  .eduact-source-public .stricky-header .main-menu__list > li + li {
+    margin-left: clamp(9px, 1.05vw, 19px) !important;
+  }
+  .eduact-source-public .main-menu .main-menu__list > li > a,
+  .eduact-source-public .stricky-header .main-menu__list > li > a {
+    white-space: nowrap;
+    letter-spacing: 0.15px;
+  }
+}
