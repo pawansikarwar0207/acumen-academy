@@ -1,0 +1,166 @@
+
+ .summer-program-experience{
+    background:#f8fafc;
+    overflow:hidden;
+}
+
+.summer-section{
+    max-width:1400px;
+    margin:auto;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:70px;
+    padding:100px 7%;
+}
+
+.section-tag{
+    display:inline-block;
+    background:#f1bb1d;
+    color:#000;
+    padding:8px 18px;
+    border-radius:30px;
+    font-size:14px;
+    font-weight:600;
+    margin-bottom:20px;
+}
+
+.section-tag.light{
+    background:#ffffff;
+    color:#011c47;
+}
+
+.summer-text-block{
+    flex:1;
+}
+
+.summer-text-block h2{
+    font-size:48px;
+    font-weight:700;
+    line-height:1.2;
+    margin-bottom:20px;
+    color:#011c47;
+}
+
+.summer-text-block p{
+    font-size:18px;
+    line-height:1.9;
+    color:#555;
+}
+
+.image-wrap{
+    flex:1;
+    overflow:hidden;
+    border-radius:24px;
+    box-shadow:0 25px 60px rgba(0,0,0,.12);
+}
+
+.summer-img{
+    width:100%;
+
+    object-fit:cover;
+    display:block;
+    transition:.5s;
+}
+
+.image-wrap:hover .summer-img{
+    transform:scale(1.05);
+}
+
+.dark-section{
+    background:#011c47;
+    border-radius:40px;
+    margin:40px auto;
+}
+
+.dark-section h2,
+.dark-section p{
+    color:#fff;
+}
+
+.program-card{
+    background:rgba(255,255,255,.1);
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:15px;
+}
+
+.program-card h4{
+    color:#f1bb1d;
+    margin-bottom:10px;
+}
+
+.program-card p{
+    margin:0;
+    color:#fff;
+}
+
+.benefit-list{
+    margin-top:25px;
+    padding:0;
+}
+
+.benefit-list li{
+    list-style:none;
+    margin-bottom:15px;
+    font-size:18px;
+    font-weight:500;
+}
+
+.benefit-list li:before{
+    content:"✓";
+    color:#f1bb1d;
+    font-weight:bold;
+    margin-right:12px;
+}
+
+.enroll-section{
+    background:linear-gradient(
+        135deg,
+        #0f172a,
+        #1e293b
+    );
+    border-radius:40px;
+    margin-bottom:80px;
+}
+
+.enroll-section h2,
+.enroll-section p{
+    color:#fff;
+}
+
+.summer-btn{
+    display:inline-block;
+    margin-top:30px;
+    background:#f1bb1d;
+    color:#000;
+    padding:16px 35px;
+    border-radius:50px;
+    text-decoration:none;
+    font-weight:700;
+    transition:.3s;
+}
+
+.summer-btn:hover{
+    transform:translateY(-3px);
+}
+
+@media(max-width:991px){
+
+    .summer-section{
+        flex-direction:column;
+        padding:60px 25px;
+        gap:30px;
+    }
+
+    .dark-section{
+        flex-direction:column-reverse;
+    }
+
+    .summer-text-block h2{
+        font-size:34px;
+    }
+
+
+
+}

@@ -1,0 +1,84 @@
+
+    /* Section Styles */
+.news-events-section {
+  padding: 60px 20px;
+  background: url("/assets/eduact-original/media/0a14f2d16da15bec9e570b89.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+.news-events-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.news-events-title {
+  font-size: 36px;
+  font-weight: 700;
+  color: #003366;
+  margin-bottom: 8px;
+}
+
+.news-events-subtitle {
+  font-size: 18px;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+/* Grid */
+.news-events-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+}
+
+.news-events-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 25px rgba(0,0,0,0.12);
+}
+.news-events-card {
+  border-radius: 10px;
+  padding: 20px 25px;
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+  transition: all 0.3s ease;
+  color: #222;
+  border: 1px solid rgba(0,0,0,0.05);
+}
+
+
+/* Icon */
+.news-events-icon {
+  font-size: 30px;
+  color: #f1bb1d;
+  flex-shrink: 0;
+}
+
+/* Text */
+.news-events-heading {
+  font-size: 18px;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 6px;
+}
+
+.news-events-content p {
+  font-size: 15px;
+  color: #555;
+  line-height: 1.5;
+  margin: 0;
+
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .news-events-title {
+    font-size: 28px;
+  }
+  .news-events-subtitle {
+    font-size: 16px;
+  }
+}

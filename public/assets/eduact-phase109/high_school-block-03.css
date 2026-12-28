@@ -1,0 +1,125 @@
+
+   .hs11-12-section {
+  background: #d5d5d5ad;
+  padding: 60px 20px;
+}
+
+.hs11-12-container {
+  margin: 0 auto;
+}
+
+.hs11-12-title {
+  text-align: center;
+  font-size: 2.2rem;
+  color: #1a3f6b;
+  margin-bottom: 50px;
+  font-weight: 600;
+}
+
+.hs11-12-block {
+    margin-right: 76px;
+    margin-left: 119px;
+  background: #ffffff;
+  border-left: 6px solid #1a3f6b;
+  padding: 22px 28px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.hs11-12-block-title {
+  margin-top: 0;
+  margin-bottom: 12px;
+  color: #1a3f6b;
+  font-size: 1.3rem;
+}
+
+.hs11-12-block-content {
+  margin: 0;
+  color: #333333;
+  line-height: 1.65;
+}
+
+.hs11-12-block:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.15);
+}
+@media screen and (max-width: 1440px) and (min-width: 1025px) {
+  .hs11-12-container {
+    width: 90%;
+  }
+  .hs11-12-block {
+    margin-left: 60px;
+    margin-right: 60px;
+    padding: 20px 25px;
+  }
+  .hs11-12-title {
+    font-size: 2rem;
+    margin-bottom: 40px;
+  }
+  .hs11-12-block-title {
+    font-size: 1.2rem;
+  }
+}
+
+/* Laptops / Small laptops (768px - 1024px) */
+@media screen and (max-width: 1024px) and (min-width: 769px) {
+  .hs11-12-container {
+    width: 95%;
+  }
+  .hs11-12-block {
+    margin-left: 40px;
+    margin-right: 40px;
+    padding: 18px 22px;
+  }
+  .hs11-12-title {
+    font-size: 1.8rem;
+    margin-bottom: 35px;
+  }
+  .hs11-12-block-title {
+    font-size: 1.15rem;
+  }
+}
+
+/* Tablets (480px - 768px) */
+@media screen and (max-width: 768px) and (min-width: 481px) {
+  .hs11-12-container {
+    width: 95%;
+  }
+  .hs11-12-block {
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 16px 20px;
+  }
+  .hs11-12-title {
+    font-size: 1.6rem;
+    margin-bottom: 30px;
+  }
+  .hs11-12-block-title {
+    font-size: 1.1rem;
+  }
+}
+
+/* Mobile devices (up to 480px) */
+@media screen and (max-width: 480px) {
+  .hs11-12-container {
+    width: 100%;
+  }
+  .hs11-12-block {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 14px 16px;
+  }
+  .hs11-12-title {
+    font-size: 1.4rem;
+    margin-bottom: 25px;
+  }
+  .hs11-12-block-title {
+    font-size: 1rem;
+  }
+  .hs11-12-block-content {
+    font-size: 0.95rem;
+    line-height: 1.5;
+  }
+}

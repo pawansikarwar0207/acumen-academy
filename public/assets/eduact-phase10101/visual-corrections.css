@@ -1,0 +1,177 @@
+
+/* Phase 10.10.1: targeted visual corrections. No global animation reset. */
+.eduact-source-public .main-footer .footer-space {
+  display:grid; grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,.72fr) minmax(0,.82fr) minmax(0,1.35fr);
+  gap:24px; align-items:start; margin:0; position:relative;
+}
+.eduact-source-public .main-footer .footer-space::before,
+.eduact-source-public .main-footer .footer-space::after {content:none;}
+.eduact-source-public .main-footer .footer-space > [class*="col-"] {
+  width:auto; max-width:none; min-width:0; flex:none; padding:0;
+  visibility:visible!important; opacity:1!important; animation:none!important; transform:none!important;
+}
+.eduact-source-public .main-footer .footer-space > .copyright {
+  grid-column:1/-1; width:100%; margin:0; padding:16px 0 0;
+}
+.eduact-source-public .main-footer .main-footer__about,
+.eduact-source-public .main-footer .main-footer__navmenu,
+.eduact-source-public .main-footer .main-footer__newsletter,
+.eduact-source-public .main-footer .footer-images {margin:0!important; padding:0!important; min-width:0;}
+.eduact-source-public .main-footer .main-footer__logo {margin:0 0 16px!important; display:block;}
+.eduact-source-public .main-footer .main-footer__logo img {margin-left:0!important; max-width:150px; height:auto;}
+.eduact-source-public .main-footer .footer-images img {display:block; max-width:80px; width:100%; height:auto; margin:8px auto;}
+.eduact-source-public .main-footer .main-footer__title {font-size:21px; line-height:1.2; white-space:normal; overflow-wrap:anywhere;}
+.eduact-source-public .main-footer .main-footer__info-list li a,
+.eduact-source-public .main-footer .main-footer__navmenu a,
+.eduact-source-public .main-footer .main-footer__about__text {color:#fff; overflow-wrap:anywhere;}
+.eduact-source-public .main-footer .main-footer__social {display:flex; flex-wrap:wrap; gap:8px; margin-left:0!important;}
+body[data-original-remaining="home"] .highlight-card {
+  opacity:1!important; visibility:visible!important; animation:none!important; transform:none;
+}
+body[data-original-remaining="home"] .about-one__thumb,
+body[data-original-remaining="about"] .testimonial-one__thumb,
+body[data-original-remaining="home"] .cta-one .cta-one__thumb__area,
+body[data-original-remaining="about"] .cta-one .cta-one__thumb__area {
+  opacity:1!important; visibility:visible!important; animation:none!important;
+}
+body[data-original-program="arabic_language"] .arabic-text {
+  opacity:1!important; visibility:visible!important; animation:none!important; transform:none!important;
+}
+body[data-original-remaining] .aa105-live {
+  display:block; width:calc(100% - 32px); max-width:1100px; min-width:0;
+  margin:32px auto; padding:clamp(16px,3vw,28px); color:#16264a; background:#fff;
+  text-align:left; box-sizing:border-box; overflow-wrap:anywhere;
+}
+body[data-original-remaining] .aa105-live h2,
+body[data-original-remaining] .aa105-live h3,
+body[data-original-remaining] .aa105-live p,
+body[data-original-remaining] .aa105-live .date-label {color:#16264a;}
+body[data-original-remaining="academic_calendar"] .acad-calendar-container {
+  width:100%; max-width:800px; min-width:0; margin-inline:auto!important;
+}
+body[data-original-remaining="academic_calendar"] .acad-calendar-desc {
+  min-width:0!important; max-width:100%; overflow-wrap:anywhere;
+}
+body[data-original-remaining="academic_calendar"] .acad-calendar-card {min-width:0; max-width:100%; box-sizing:border-box;}
+body[data-original-remaining="academic_calendar"] .handbook-container {
+  background:rgba(255,255,255,.94); padding:clamp(18px,4vw,40px); border-radius:12px;
+}
+body[data-original-remaining="academic_calendar"] .handbook-container h2,
+body[data-original-remaining="academic_calendar"] .handbook-container p {color:#16264a;}
+body[data-original-remaining="news_events"] .seloquent-gallery:has(#galleryTrack) .gallery-title {color:#fff!important;}
+body[data-original-remaining="news_events"] .aa10101-video-unavailable {
+  display:flex; flex-direction:column; align-items:center; justify-content:center; gap:12px;
+  width:100%; min-height:180px; padding:24px; background:#f0f2f7; border-radius:8px; color:#39445b; text-align:center;
+}
+body[data-original-remaining="news_events"] .aa10101-video-unavailable i {font-size:32px;}
+body[data-original-remaining="contact"] .google-map .map-container {
+  height:auto!important; min-height:0!important; width:calc(100% - 32px);
+  max-width:1100px; margin:24px auto; overflow:hidden; border-radius:12px;
+}
+body[data-original-remaining="contact"] .aa10101-location {
+  display:grid; grid-template-columns:1fr 1fr; align-items:center; gap:24px;
+  background:#f4f6f9; color:#16264a; text-align:left;
+}
+body[data-original-remaining="contact"] .aa10101-location img {
+  width:100%; height:240px; object-fit:cover; display:block;
+}
+body[data-original-remaining="contact"] .aa10101-location > div {padding:24px; min-width:0;}
+body[data-original-remaining="contact"] .aa10101-location h2 {font-size:24px; color:#16264a;}
+body[data-original-remaining="contact"] .aa10101-location a {color:#142750; text-decoration:underline; font-weight:700;}
+body[data-original-remaining="donate"] .about-banner {
+  background-image:linear-gradient(rgba(18,25,49,.62),rgba(18,25,49,.62)),url("/assets/eduact-phase105/media/81a147a8658d90d02aeee209.jpg")!important;
+  background-size:cover; background-position:center;
+}
+body[data-original-remaining="donate"] .donation-form-box .aa105-inquiry label,
+body[data-original-remaining="donate"] .donation-form-box .aa105-inquiry p {color:#fff!important;}
+body[data-original-remaining="careers"] .apply-now-form-wrapper {background:rgba(255,255,255,.96)!important;}
+body[data-original-remaining="careers"] .apply-now-form-wrapper label,
+body[data-original-remaining="careers"] .apply-now-form-wrapper p {color:#16264a!important;}
+@media(max-width:991px) {
+  .eduact-source-public .main-footer .footer-space {grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px;}
+}
+@media(max-width:767px) {
+  .eduact-source-public .about-banner {
+    height:auto!important; min-height:300px; display:flex; align-items:center; justify-content:center;
+  }
+  .eduact-source-public .about-banner__overlay {
+    height:auto!important; min-height:300px; width:100%; display:flex; align-items:center; padding:30px 0;
+  }
+  .eduact-source-public .about-banner__content {
+    margin-top:0!important; margin-bottom:0!important; padding:24px 12px;
+    width:100%; max-width:100%; box-sizing:border-box; text-align:center;
+  }
+  .eduact-source-public .about-banner__content h1 {
+    font-size:clamp(25px,7.5vw,36px)!important; line-height:1.18; overflow-wrap:anywhere;
+  }
+  .eduact-source-public .page-header__breadcrumb {
+    flex-wrap:wrap; justify-content:center; white-space:normal; max-width:100%; overflow-wrap:anywhere;
+  }
+  body[data-original-remaining="academic_calendar"] .acad-calendar-container {margin-top:0!important; margin-bottom:0!important;}
+  body[data-original-remaining="contact"] .aa10101-location {grid-template-columns:1fr; gap:0;}
+  body[data-original-remaining="contact"] .aa10101-location img {height:180px;}
+}
+@media(max-width:575px) {
+  .eduact-source-public .main-footer .footer-space {grid-template-columns:minmax(0,1fr); gap:24px;}
+  .eduact-source-public .main-footer .footer-images img {margin-left:0;}
+}
+
+/* Phase 10.10.2: Remove nested footer scrollbar */
+.eduact-source-public .main-footer {
+  display: flow-root;
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+  height: auto !important;
+  max-height: none !important;
+  padding-bottom: 16px;
+}
+
+/* Phase 10.10.3: Footer layout and spacing */
+
+.eduact-source-public .main-footer {
+  box-sizing: border-box;
+  display: flow-root;
+  position: relative;
+  height: auto !important;
+  max-height: none !important;
+  padding-top: 36px !important;
+  padding-bottom: 28px !important;
+  overflow-x: clip !important;
+  overflow-y: visible !important;
+}
+
+.eduact-source-public .main-footer .footer-space {
+  align-items: start;
+  margin-bottom: 0 !important;
+}
+
+.eduact-source-public .main-footer .footer-space > .copyright {
+  grid-column: 1 / -1;
+  position: static !important;
+  width: 100%;
+  margin: 0 !important;
+  padding: 20px 0 0 !important;
+  box-sizing: border-box;
+  text-align: center;
+  height: auto !important;
+  line-height: 1.6;
+  overflow-wrap: anywhere;
+}
+
+.eduact-source-public .main-footer .copyright p {
+  margin: 0 !important;
+  padding: 0;
+  line-height: 1.6;
+}
+
+@media (max-width: 767px) {
+  .eduact-source-public .main-footer {
+    padding-top: 28px !important;
+    padding-bottom: 24px !important;
+  }
+
+  .eduact-source-public .main-footer .footer-space > .copyright {
+    padding-top: 16px !important;
+    font-size: 13px;
+  }
+}

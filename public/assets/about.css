@@ -1,0 +1,1295 @@
+/* Acumen Academy - About Us Page */
+
+.aa-about-page {
+  --about-gold: #f1bb1d;
+  --about-dark: #0e1821;
+  --about-navy: #001b43;
+
+  font-family: "Urbanist", sans-serif;
+
+  color: var(--about-dark);
+
+  line-height: 1.7;
+  overflow-wrap: break-word;
+}
+
+.aa-about-page *,
+.aa-about-page *::before,
+.aa-about-page *::after {
+  box-sizing: border-box;
+}
+
+.aa-about-page [hidden] {
+  display: none !important;
+}
+
+.aa-about-page img {
+  display: block;
+  max-width: 100%;
+}
+
+.aa-about-page p {
+  margin: 0 0 16px;
+}
+
+.aa-about-page h2,
+.aa-about-page h3 {
+  font-family: "Urbanist", sans-serif;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.aa-about-page ul {
+  padding-left: 22px;
+  list-style: disc;
+}
+
+.aa-about-page li {
+  margin-bottom: 8px;
+}
+
+.aa-about-container {
+  width: min(1200px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.aa-about-wide-container {
+  width: min(1300px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.aa-about-section-title {
+  margin: 0 0 30px;
+  color: var(--about-navy);
+  font-size: clamp(32px, 4vw, 56px);
+  text-align: center;
+}
+
+/* Original About Us Banner */
+
+.aa-about-banner {
+  min-height: 400px;
+
+  display: grid;
+  place-items: center;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.5),
+      rgba(0, 0, 0, 0.5)
+    ),
+    url("/assets/reference/about-banner.png")
+    center center / cover no-repeat;
+
+  color: #ffffff;
+  text-align: center;
+}
+
+.aa-about-banner-inner {
+  padding: 50px 20px;
+}
+
+.aa-about-banner h1 {
+  margin: 0 0 18px;
+
+  color: #ffffff;
+  font-size: clamp(40px, 5vw, 64px);
+  line-height: 1.15;
+}
+
+.aa-about-breadcrumb {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+  font-weight: 600;
+}
+
+.aa-about-breadcrumb li {
+  margin: 0;
+}
+
+.aa-about-breadcrumb a {
+  color: #ffffff;
+  text-decoration: none;
+}
+
+.aa-about-breadcrumb a:hover {
+  color: var(--about-gold);
+}
+
+/* Leadership */
+
+.aa-about-leadership {
+  padding: 60px 0;
+  background: #ffffff;
+}
+
+.aa-about-leadership-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 2fr);
+
+  gap: 40px;
+  align-items: center;
+}
+
+.aa-about-leadership-photo img {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+.aa-about-leadership h2 {
+  margin: 0 0 20px;
+
+  color: var(--about-navy);
+  font-size: clamp(30px, 3.5vw, 46px);
+}
+
+.aa-about-leadership h3 {
+  margin: 26px 0 12px;
+
+  color: var(--about-navy);
+  font-size: 24px;
+}
+
+.aa-about-leadership blockquote {
+  margin: 22px 0;
+  padding: 20px 24px;
+
+  background: #f8f9fb;
+
+  border-left:
+    4px solid var(--about-gold);
+
+  font-size: 19px;
+  font-style: italic;
+  color: #333333;
+}
+
+/* Our Story */
+
+.aa-about-story {
+  padding: 100px 0;
+
+  background: linear-gradient(
+    120deg,
+    #f1bb1d 50%,
+    #0e1821 50%
+  );
+}
+
+.aa-about-story-card {
+  max-width: 950px;
+  margin: auto;
+  padding: 35px;
+
+  background: rgba(255, 255, 255, 0.93);
+
+  border-radius: 16px;
+
+  box-shadow:
+    0 16px 45px rgba(0, 0, 0, 0.13);
+
+  color: #333333;
+  font-size: 17.5px;
+}
+
+.aa-about-story-card h2 {
+  margin: 0 0 22px;
+
+  color: var(--about-navy);
+  font-size: clamp(32px, 4vw, 56px);
+}
+
+.aa-about-story-card li::marker {
+  color: #b3870a;
+}
+
+/* Mission and Vision */
+
+.aa-about-mission {
+  padding: 60px 0;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.6),
+      rgba(0, 0, 0, 0.6)
+    ),
+    url("/assets/reference/about-mission.png")
+    center / cover no-repeat;
+}
+
+.aa-about-mission .aa-about-section-title {
+  color: #ffffff;
+}
+
+.aa-about-mission-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 24px;
+}
+
+.aa-about-mission-card {
+  padding: 30px;
+
+  background: rgba(14, 24, 33, 0.78);
+
+  border:
+    1px solid rgba(255, 255, 255, 0.19);
+
+  border-radius: 40px;
+
+  color: #ffffff;
+}
+
+.aa-about-mission-card h3 {
+  margin: 0 0 18px;
+
+  color: var(--about-gold);
+  font-size: 27px;
+}
+
+.aa-about-mission-card p,
+.aa-about-mission-card li {
+  color: #ffffff;
+}
+
+.aa-about-mission-card li::marker {
+  color: var(--about-gold);
+}
+
+/* Our Philosophy */
+
+.aa-about-philosophy {
+  padding: 50px 0 65px;
+  background: #f8f9fa;
+}
+
+.aa-about-vision {
+  max-width: 900px;
+  margin: 0 auto 45px;
+  padding: 25px;
+
+  background: #ffffff;
+
+  border-radius: 10px;
+
+  box-shadow:
+    0 6px 25px rgba(0, 0, 0, 0.04);
+}
+
+.aa-about-vision p {
+  text-align: center;
+}
+
+.aa-about-vision ul {
+  width: fit-content;
+  margin: 18px auto 0;
+
+  color: var(--about-navy);
+  font-weight: 700;
+}
+
+.aa-about-philosophy-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 24px;
+}
+
+.aa-about-philosophy-card {
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 30px rgba(0, 27, 67, 0.07);
+}
+
+.aa-about-philosophy-card img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+}
+
+.aa-about-card-body {
+  padding: 22px;
+}
+
+.aa-about-card-body h3 {
+  margin: 0 0 12px;
+
+  color: var(--about-navy);
+  font-size: 23px;
+}
+
+/* Our Approach */
+
+.aa-about-approach {
+  padding: 60px 0 75px;
+
+  background:
+    #f4f5fa
+    url("/assets/reference/homepage-pattern.png")
+    center top / cover;
+}
+
+.aa-about-approach-subtitle {
+  max-width: 850px;
+
+  margin: 0 auto 35px !important;
+
+  font-size: 19px;
+  text-align: center;
+  color: #4a5568;
+}
+
+.aa-about-experience +
+.aa-about-experience {
+  margin-top: 65px;
+}
+
+.aa-about-experience-title {
+  margin: 0 auto 18px;
+
+  font-size: clamp(28px, 3vw, 39px);
+  text-align: center;
+}
+
+.aa-about-experience-intro {
+  max-width: 1050px;
+
+  margin: 0 auto 30px !important;
+
+  text-align: center;
+}
+
+.aa-about-experience-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 20px;
+}
+
+.aa-about-experience-card {
+  padding: 22px;
+
+  border-radius: 10px;
+  background: #ffffff;
+
+  border-top:
+    3px solid var(--about-gold);
+
+  box-shadow:
+    0 6px 22px rgba(0, 0, 0, 0.05);
+
+  transition: transform 180ms ease;
+}
+
+.aa-about-experience-card h3 {
+  margin: 0 0 14px;
+
+  color: var(--about-navy);
+  font-size: 21px;
+}
+
+.aa-about-experience-card ul {
+  margin-bottom: 0;
+}
+
+.aa-about-experience-card li::marker {
+  color: #a77b00;
+}
+
+@media (hover: hover) {
+
+  .aa-about-experience-card:hover {
+    transform: translateY(-4px);
+  }
+
+}
+
+/* Testimonials */
+
+.aa-about-testimonials {
+  padding: 85px 0;
+  background: #ffffff;
+}
+
+.aa-about-testimonial-label {
+  text-align: center;
+
+  color: #987000;
+  font-weight: 700;
+  font-size: 24px;
+}
+
+.aa-about-testimonial-panel {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.5fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 35px;
+  padding: 35px;
+
+  background: #f9fafc;
+
+  border-radius: 30px;
+
+  box-shadow:
+    0 12px 35px rgba(0, 0, 0, 0.04);
+}
+
+.aa-about-testimonial-panel img {
+  width: 100%;
+  max-height: 350px;
+  object-fit: contain;
+}
+
+.aa-about-testimonial-slide {
+  margin: 0 0 20px;
+}
+
+.aa-about-testimonial-slide blockquote {
+  margin: 0 0 20px;
+
+  color: #111111;
+
+  font-size: 21px;
+  line-height: 1.7;
+}
+
+.aa-about-testimonial-slide figcaption {
+  color: var(--about-navy);
+
+  font-size: 19px;
+  font-weight: 700;
+}
+
+.aa-about-testimonial-controls {
+  display: flex;
+  gap: 12px;
+  margin-top: 25px;
+}
+
+.aa-about-testimonial-controls button {
+  display: grid;
+  place-items: center;
+
+  width: 46px;
+  height: 46px;
+
+  border:
+    1px solid var(--about-gold);
+
+  border-radius: 50%;
+
+  background: var(--about-gold);
+  color: #111111;
+
+  cursor: pointer;
+  font-size: 23px;
+}
+
+.aa-about-testimonial-controls button:hover {
+  background: var(--about-dark);
+  color: #ffffff;
+}
+
+/* Admission Call to Action */
+
+.aa-about-cta {
+  padding: 60px 0;
+
+  background: #0c112b;
+  color: #ffffff;
+}
+
+.aa-about-cta-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.5fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 40px;
+}
+
+.aa-about-cta h2 {
+  margin: 0 0 25px;
+
+  color: #ffffff;
+  font-size: clamp(28px, 3vw, 40px);
+}
+
+.aa-about-cta-grid img {
+  width: 100%;
+  max-width: 380px;
+  height: auto;
+
+  margin-inline: auto;
+
+  border-radius: 16px;
+
+  object-fit: contain;
+}
+
+.aa-about-cta-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.aa-about-button {
+  display: inline-flex;
+
+  justify-content: center;
+  align-items: center;
+
+  min-height: 44px;
+
+  padding: 12px 22px;
+
+  background: #efc000;
+  color: #111111;
+
+  border-radius: 7px;
+
+  font-size: 15px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.aa-about-button:hover {
+  background: #ffffff;
+  color: #111111;
+}
+
+.aa-about-page a:focus-visible,
+.aa-about-page button:focus-visible {
+  outline: 3px solid #d69f00;
+  outline-offset: 4px;
+}
+
+/* Tablet Responsive */
+
+@media (max-width: 1024px) {
+
+  .aa-about-leadership-grid {
+
+    grid-template-columns:
+      minmax(0, 1fr)
+      minmax(0, 1.4fr);
+
+    gap: 24px;
+  }
+
+  .aa-about-experience-grid {
+
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+  }
+
+  .aa-about-mission-card {
+    padding: 24px;
+    border-radius: 24px;
+  }
+
+  .aa-about-philosophy-grid {
+    gap: 16px;
+  }
+
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 767px) {
+
+  .aa-about-container,
+  .aa-about-wide-container {
+    width: calc(100% - 32px);
+  }
+
+  .aa-about-banner {
+    min-height: 250px;
+  }
+
+  .aa-about-banner-inner {
+    padding: 40px 16px;
+  }
+
+  .aa-about-banner h1 {
+    font-size: 40px;
+  }
+
+  .aa-about-leadership,
+  .aa-about-story,
+  .aa-about-mission,
+  .aa-about-philosophy,
+  .aa-about-approach,
+  .aa-about-testimonials,
+  .aa-about-cta {
+    padding: 45px 0;
+  }
+
+  .aa-about-leadership-grid,
+  .aa-about-mission-grid,
+  .aa-about-philosophy-grid,
+  .aa-about-experience-grid,
+  .aa-about-testimonial-panel,
+  .aa-about-cta-grid {
+
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 22px;
+  }
+
+  .aa-about-leadership-content {
+    text-align: center;
+  }
+
+  .aa-about-leadership-photo img {
+    max-width: 500px;
+    margin-inline: auto;
+  }
+
+  .aa-about-story-card {
+    padding: 24px;
+    font-size: 16px;
+  }
+
+  .aa-about-story-card h2 {
+    text-align: center;
+  }
+
+  .aa-about-section-title {
+    margin-bottom: 25px;
+  }
+
+  .aa-about-testimonial-panel {
+    padding: 22px;
+  }
+
+  .aa-about-testimonial-slide blockquote {
+    font-size: 18px;
+  }
+
+  .aa-about-cta {
+    text-align: center;
+  }
+
+  .aa-about-cta-actions,
+  .aa-about-testimonial-controls {
+    justify-content: center;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .aa-about-banner h1 {
+    font-size: 34px;
+  }
+
+  .aa-about-cta-actions {
+    flex-direction: column;
+  }
+
+  .aa-about-button {
+    width: 100%;
+  }
+
+  .aa-about-story-card,
+  .aa-about-mission-card,
+  .aa-about-experience-card {
+    padding: 20px 16px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .aa-about-page * {
+    transition: none;
+  }
+
+}
+
+/* Acumen Academy - About Us Reference Alignment */
+
+/* Preserve original Urbanist typography */
+
+.academy-public .aa-about-page {
+  font-family: "Urbanist", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+.academy-public .aa-about-page h1,
+.academy-public .aa-about-page h2,
+.academy-public .aa-about-page h3,
+.academy-public .aa-about-page p,
+.academy-public .aa-about-page li {
+  font-family: "Urbanist", sans-serif;
+}
+
+/* About Us Banner */
+
+.academy-public .aa-about-banner h1 {
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+  margin-bottom: 10px;
+}
+
+.academy-public .aa-about-breadcrumb {
+  font-size: 16px;
+  font-weight: 600;
+}
+
+/* Leadership and Welcome */
+
+.academy-public .aa-about-leadership h2 {
+  font-size: clamp(30px, 3.25vw, 44px);
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+.academy-public .aa-about-leadership-content p {
+  color: #555555;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+.academy-public .aa-about-leadership-content > p:first-of-type {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.academy-public .aa-about-leadership-content blockquote {
+  font-size: 18px;
+  line-height: 1.7;
+}
+
+/* Our Story */
+
+.academy-public .aa-about-story-card {
+  width: 100%;
+  max-width: 950px;
+
+  padding: 35px;
+
+  background:
+    rgba(255, 255, 255, 0.9);
+
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+
+  border-radius: 16px;
+
+  color: #333333;
+}
+
+.academy-public .aa-about-story-card h2 {
+  color: #001b43;
+
+  font-size: 56px;
+  font-weight: 700;
+  line-height: 1.2;
+
+  text-align: center;
+
+  margin: 0 0 16px;
+}
+
+.academy-public .aa-about-story-card p,
+.academy-public .aa-about-story-card li {
+  color: #333333;
+
+  font-size: 17.5px;
+  font-weight: 400;
+  line-height: 1.7;
+
+  text-align: left;
+}
+
+.academy-public .aa-about-story-card p {
+  margin-bottom: 18px;
+}
+
+.academy-public .aa-about-story-card li {
+  margin-bottom: 8px;
+}
+
+.academy-public .aa-about-story-card li::marker {
+  color: #333333;
+}
+
+.academy-public .aa-about-story-card strong {
+  font-weight: 700;
+}
+
+/* Wide desktop story layout */
+
+@media (min-width: 1500px) {
+
+  .academy-public .aa-about-story .aa-about-container {
+    width: min(1280px, calc(100% - 60px));
+  }
+
+  .academy-public .aa-about-story-card {
+    max-width: 1200px;
+    padding: 40px;
+  }
+
+  .academy-public .aa-about-story-card p,
+  .academy-public .aa-about-story-card li {
+    font-size: 19px;
+    line-height: 1.7;
+  }
+
+}
+
+/* Mission and Vision */
+
+.academy-public .aa-about-mission-card {
+  background: rgba(14, 24, 33, 0.45);
+
+  border: 1px solid rgba(255, 255, 255, 0.24);
+
+  border-radius: 40px;
+
+  padding: 30px;
+}
+
+.academy-public .aa-about-mission-card h3 {
+  color: #f1bb1d;
+
+  font-size: 24px;
+  font-weight: 700;
+
+  margin-bottom: 15px;
+}
+
+.academy-public .aa-about-mission-card p,
+.academy-public .aa-about-mission-card li {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+
+  color: #ffffff;
+}
+
+/* Our Philosophy Heading */
+
+.academy-public .aa-about-philosophy .aa-about-section-title,
+.academy-public .aa-about-approach .aa-about-section-title {
+  font-size: clamp(34px, 4vw, 64px);
+  font-weight: 700;
+  color: #001b43;
+  line-height: 1.2;
+}
+
+/* Philosophy Introduction */
+
+.academy-public .aa-about-vision {
+  max-width: 900px;
+  padding: 20px 25px;
+  margin-bottom: 40px;
+
+  text-align: left;
+
+  background: #ffffff;
+
+  box-shadow:
+    0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.academy-public .aa-about-vision p {
+  text-align: left;
+
+  color: #001b42;
+
+  font-size: 17.6px;
+  font-weight: 600;
+  line-height: 1.45;
+
+  margin-bottom: 15px;
+}
+
+.academy-public .aa-about-vision ul {
+  width: auto;
+
+  margin: 12px 0 0;
+  padding-left: 22px;
+
+  text-align: left;
+}
+
+.academy-public .aa-about-vision li {
+  color: #333333;
+
+  font-size: 16px;
+  font-weight: 700;
+  line-height: 1.6;
+
+  margin-bottom: 8px;
+}
+
+/* Philosophy Cards */
+
+.academy-public .aa-about-philosophy-grid {
+  gap: 30px;
+}
+
+.academy-public .aa-about-philosophy-card {
+  text-align: center;
+
+  border-radius: 18px;
+
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.07);
+
+  transition:
+    transform 200ms ease,
+    box-shadow 200ms ease;
+}
+
+.academy-public .aa-about-philosophy-card img {
+  width: 100%;
+  height: 220px;
+
+  aspect-ratio: auto;
+  object-fit: cover;
+}
+
+.academy-public .aa-about-card-body {
+  padding: 20px 20px 25px;
+}
+
+.academy-public .aa-about-card-body h3 {
+  color: #001c44;
+
+  font-size: 22.4px;
+  font-weight: 600;
+
+  text-align: center;
+
+  margin: 0 0 10px;
+}
+
+.academy-public .aa-about-card-body p {
+  color: #555555;
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+
+  text-align: center;
+
+  margin-bottom: 0;
+}
+
+@media (hover: hover) {
+
+  .academy-public .aa-about-philosophy-card:hover {
+
+    transform: translateY(-6px);
+
+    box-shadow:
+      0 15px 35px rgba(0, 0, 0, 0.11);
+
+  }
+
+}
+
+/* Our Approach Typography */
+
+.academy-public .aa-about-experience-card p,
+.academy-public .aa-about-experience-card li {
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+
+  color: #4a5568;
+}
+
+/* Active About Us Navigation */
+
+body:has(.aa-about-page)
+.academy-header a[href="/about"],
+
+body:has(.aa-about-page)
+.academy-mobile-drawer a[href="/about"] {
+  color: #b58a00;
+  font-weight: 700;
+}
+
+/* Tablet Alignment */
+
+@media (max-width: 1024px) {
+
+  .academy-public .aa-about-story-card {
+    padding: 30px;
+  }
+
+  .academy-public .aa-about-story-card h2 {
+    font-size: 44px;
+  }
+
+  .academy-public .aa-about-philosophy-grid {
+    gap: 18px;
+  }
+
+  .academy-public .aa-about-philosophy-card img {
+    height: 190px;
+  }
+
+  .academy-public .aa-about-mission-card {
+    padding: 24px;
+    border-radius: 24px;
+  }
+
+}
+
+/* Mobile Alignment */
+
+@media (max-width: 767px) {
+
+  .academy-public .aa-about-banner h1 {
+    font-size: 40px;
+  }
+
+  .academy-public .aa-about-story-card {
+    padding: 22px;
+  }
+
+  .academy-public .aa-about-story-card h2 {
+    font-size: 34px;
+  }
+
+  .academy-public .aa-about-story-card p,
+  .academy-public .aa-about-story-card li {
+    font-size: 16px;
+    line-height: 1.65;
+  }
+
+  .academy-public .aa-about-leadership h2 {
+    font-size: 30px;
+    text-align: center;
+  }
+
+  .academy-public .aa-about-vision {
+    padding: 22px;
+  }
+
+  .academy-public .aa-about-vision p {
+    font-size: 16px;
+  }
+
+  .academy-public .aa-about-philosophy-card img {
+    height: auto;
+    aspect-ratio: 16 / 9;
+  }
+
+  .academy-public .aa-about-mission-card {
+    padding: 24px;
+    border-radius: 22px;
+  }
+
+  .academy-public .aa-about-philosophy .aa-about-section-title,
+  .academy-public .aa-about-approach .aa-about-section-title {
+    font-size: 34px;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .academy-public .aa-about-banner h1 {
+    font-size: 34px;
+  }
+
+  .academy-public .aa-about-story-card {
+    padding: 18px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .academy-public .aa-about-philosophy-card {
+    transition: none;
+  }
+
+}
+
+/* Acumen Academy - About Us Banner Breadcrumb Alignment */
+
+.academy-public .aa-about-banner-inner {
+  width: 100%;
+  margin-inline: auto;
+  text-align: center;
+}
+
+/* Reset inherited navigation styling */
+
+.academy-public .aa-about-banner-inner nav {
+  display: block;
+
+  width: 100%;
+  min-height: 0;
+
+  margin: 0 auto;
+  padding: 0;
+
+  text-align: center;
+}
+
+/* About Us heading */
+
+.academy-public .aa-about-banner h1 {
+  color: #ffffff;
+
+  font-size: 48px;
+  font-weight: 700;
+  line-height: 1.2;
+
+  text-align: center;
+
+  margin: 0 0 10px;
+}
+
+/* Breadcrumb container */
+
+.academy-public .aa-about-banner .aa-about-breadcrumb {
+  display: flex;
+
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+
+  width: 100%;
+
+  gap: 6px;
+
+  margin: 0 auto;
+  padding: 0;
+
+  list-style: none;
+
+  text-align: center;
+
+  color: #ffffff;
+}
+
+/* Breadcrumb text */
+
+.academy-public .aa-about-breadcrumb li,
+.academy-public .aa-about-breadcrumb li a {
+  font-family: "Urbanist", sans-serif;
+
+  font-size: 20px;
+  font-weight: 400;
+  line-height: 1.4;
+
+  color: #ffffff;
+
+  margin: 0;
+  padding: 0;
+
+  list-style: none;
+  text-decoration: none;
+
+  white-space: nowrap;
+}
+
+.academy-public .aa-about-breadcrumb li a:hover {
+  color: #f1bb1d;
+}
+
+/* Wide Desktop Banner */
+
+@media (min-width: 1500px) {
+
+  .academy-public .aa-about-banner {
+    min-height: 275px;
+
+    display: grid;
+
+    place-items: start center;
+
+    background-position: center 41%;
+  }
+
+  .academy-public .aa-about-banner-inner {
+    padding: 30px 20px 0;
+  }
+
+}
+
+/* Mobile Banner */
+
+@media (max-width: 767px) {
+
+  .academy-public .aa-about-banner {
+    min-height: 250px;
+
+    place-items: center;
+
+    background-position: center;
+  }
+
+  .academy-public .aa-about-banner-inner {
+    padding: 30px 16px;
+  }
+
+  .academy-public .aa-about-banner h1 {
+    font-size: 40px;
+  }
+
+  .academy-public .aa-about-breadcrumb li,
+  .academy-public .aa-about-breadcrumb li a {
+    font-size: 16px;
+  }
+
+}
+
+/* Small Mobile */
+
+@media (max-width: 380px) {
+
+  .academy-public .aa-about-banner h1 {
+    font-size: 34px;
+  }
+
+}

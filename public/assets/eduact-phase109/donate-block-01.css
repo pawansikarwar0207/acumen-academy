@@ -1,0 +1,860 @@
+
+    .acumen-premium {
+        /* background: linear-gradient(135deg, #ccd4dd, #2b283de3); */
+        background-image: url("/assets/eduact-original/media/0e835c1c35b47ea776076862.png");
+        padding: 100px 20px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .highlight-card.wow.fade-in.animated {
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        background: #19152f42;
+    }
+
+    .highlight-card.wow.fade-in.animated:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3);
+    }
+
+    .acumen-premium .container {
+        max-width: 1200px;
+        margin: 0 auto;
+        display: flex;
+        flex-direction: column;
+        gap: 60px;
+    }
+
+    .premium-content {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 50px;
+        align-items: center;
+        margin: -5% -80px -5% -44px;
+    }
+
+    .text-block h1 {
+        font-size: 3rem;
+        font-weight: 700;
+        color: #f1bb1d;
+        line-height: 1.2;
+    }
+
+    .text-block h1 span {
+        color: #0e1821;
+    }
+
+    .text-block p {
+        margin-top: 20px;
+        font-size: 1.2rem;
+        color: #1d2f40;
+        line-height: 1.8;
+    }
+
+    .cards-block {
+        display: flex;
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .highlight-card {
+        background: #fff;
+        border-radius: 20px;
+        padding: 20px;
+        display: flex;
+        align-items: center;
+        box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+        opacity: 0;
+        transform: translateY(30px);
+        animation: fadeInUp 0.8s ease forwards;
+        animation-delay: var(--delay);
+    }
+
+    .highlight-card:hover {
+        transform: translateY(-5px);
+        box-shadow: 0 15px 35px rgba(0, 0, 0, 0.12);
+    }
+
+    .icon-circle {
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        overflow: hidden;
+        flex-shrink: 0;
+        margin-right: 20px;
+        background: #eaf3fb;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+    }
+
+    .icon-circle img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+    }
+
+    .card-text h3 {
+        font-size: 1.5rem;
+        color: #0e1821;
+        margin-bottom: 10px;
+    }
+
+    .card-text p {
+        font-size: 1rem;
+        color: #f0f9ff;
+    }
+
+    .btn {
+        display: inline-block;
+        margin-top: 10px;
+        padding: 8px 20px;
+        background: linear-gradient(135deg, #fefefe 0%, #0e1821 30%, #d29f41 60%, white 100%);
+        color: #fff;
+        border-radius: 25px;
+        font-size: 0.9rem;
+        text-decoration: none;
+        transition: background 0.3s ease;
+    }
+
+    /*.btn:hover {*/
+    /*    background: linear-gradient(135deg, #fefefe 0%, #0e1821 30%, #d29f41 60%, white 100%);*/
+    /*}*/
+
+    @keyframes fadeInUp {
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* 📲 Responsive Styles */
+
+    /* Tablet (≤767px) */
+    @media (max-width: 767px) {
+        .premium-content {
+            grid-template-columns: 1fr;
+            margin: 0;
+            gap: 30px;
+        }
+
+        .text-block h1 {
+            font-size: 2.2rem;
+            text-align: center;
+        }
+
+        .text-block p {
+            text-align: center;
+            font-size: 1.1rem;
+        }
+
+        .cards-block {
+            gap: 20px;
+        }
+
+        .highlight-card {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .icon-circle {
+            margin: 0 auto 15px auto;
+        }
+
+        .card-text h3 {
+            font-size: 1.3rem;
+        }
+
+        .card-text p {
+            font-size: 0.95rem;
+        }
+    }
+
+    /* Mobile (≤480px) */
+    @media (max-width: 480px) {
+        .acumen-premium {
+            padding: 60px 15px;
+        }
+
+        .text-block h1 {
+            font-size: 1.8rem;
+        }
+
+        .text-block p {
+            font-size: 1rem;
+        }
+
+        .highlight-card {
+            padding: 15px;
+        }
+
+        .icon-circle {
+            width: 60px;
+            height: 60px;
+        }
+
+        .card-text h3 {
+            font-size: 1.2rem;
+        }
+
+        .card-text p {
+            font-size: 0.9rem;
+        }
+
+        .btn {
+            padding: 6px 15px;
+            font-size: 0.85rem;
+        }
+    }
+
+    /* next */
+    /* .acumen-timeline {
+  position: relative;
+  background: #f8fafc;
+  padding: 50px 20px;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.acumen-timeline::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: url('https://media.istockphoto.com/id/1428719730/video/library-books-and-bookshelf-for-reading-learning-or-knowledge-background-public-access.jpg?s=640x640&k=20&c=ley35smAfLuy3JfBNycGmjTi8JtcNyKcbQ0Dtc7CObs=') center/cover no-repeat;
+  z-index: -2;
+} */
+
+.philosophy-section {
+    background: linear-gradient(135deg, #637b93, #d4dadf);
+    color: #fff;
+    text-align: center;
+    padding: 80px 20px;
+    position: relative;
+    overflow: hidden;
+}
+
+.philosophy-section h2 {
+    font-size: 2.8rem;
+    margin-bottom: 50px;
+    letter-spacing: 2px;
+    color: #123652;
+}
+
+.timeline {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    padding-left: 10px;
+    border-left: 2px solid #444;
+        margin-left: 106px;
+    margin-right: 71px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 60px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -10px;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    background: #1c5f8e;
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.timeline-content {
+    background: rgb(242 242 242 / 79%);
+    backdrop-filter: blur(5px);
+    border-radius: 8px;
+    padding: 20px;
+    margin-left: 40px;
+    text-align: left;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    transition: transform 0.3s ease;
+}
+
+.timeline-content:hover {
+    transform: translateY(-5px);
+}
+
+.timeline-content img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+.timeline-content h3 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+    color: #383754;
+}
+
+.timeline-content p {
+    font-size: 1rem;
+    color: #315171;
+    line-height: 1.6;
+}
+
+/* ✅ Responsive Styles */
+
+@media (max-width: 1200px) {
+    .philosophy-section {
+        padding: 60px 15px;
+    }
+
+    .timeline {
+        max-width: 700px;
+    }
+
+    .timeline-content {
+        margin-left: 30px;
+    }
+}
+
+@media (max-width: 900px) {
+    .philosophy-section h2 {
+        font-size: 2.2rem;
+        margin-bottom: 40px;
+    }
+
+    .timeline {
+        max-width: 600px;
+    }
+
+    .timeline-content {
+        margin-left: 20px;
+    }
+
+    .timeline-content h3 {
+        font-size: 1.5rem;
+    }
+
+    .timeline-content p {
+        font-size: 0.95rem;
+    }
+}
+
+@media (max-width: 400px) {
+    .timeline {
+        padding-left: 0;
+        border-left: none;
+    }
+
+    .timeline-content {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .timeline-content h3 {
+        font-size: 1.3rem;
+    }
+
+    .timeline-content p {
+        font-size: 0.9rem;
+    }
+}
+    /* recent;y */
+    .highlights-gallery {
+       background-image: url("/assets/eduact-original/media/60942abafb6a0ad15c8c2fb4.png");
+       background-color: #0e1821;
+        color: #fff;
+        padding: 60px 20px;
+    }
+
+    .gallery-title {
+        font-size: 3rem;
+        text-align: center;
+        margin-bottom: 40px;
+        color: #f1bb1d;
+        margin-top: -31px;
+    }
+
+    .gallery-track {
+        display: grid;
+        gap: 20px;
+        justify-content: center;
+        grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+        margin-right: 3px;
+        margin-left: 35px;
+    }
+
+    .gallery-item {
+        position: relative;
+        overflow: hidden;
+        border-radius: 12px;
+        width: 100%;
+        aspect-ratio: 4/3;
+        cursor: pointer;
+        background: #000;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+        transition: transform 0.3s ease;
+    }
+
+    .gallery-item:hover {
+        transform: translateY(-5px);
+    }
+
+    .gallery-item img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        display: block;
+        transition: transform 0.4s ease;
+    }
+
+    .gallery-item:hover img {
+        transform: scale(1.1);
+    }
+
+    .overlay {
+        position: absolute;
+        inset: 0;
+        background: rgba(0, 0, 0, 0.7);
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+        opacity: 0;
+        transition: opacity 0.3s ease;
+    }
+
+    .gallery-item:hover .overlay {
+        opacity: 1;
+    }
+
+    .read-more-inline {
+        color: #2c5282;
+        text-decoration: underline;
+        font-weight: 500;
+    }
+
+    .read-more-inline:hover {
+        color: #1a365d;
+    }
+.btn:hover {
+    color: #ffffff;
+}
+
+
+    .overlay h3 {
+        font-size: 20px;
+        color: #f1bb1d;
+        margin-bottom: 5px;
+        font-weight: 600;
+    }
+
+    .overlay p {
+        font-size: 0.85rem;
+        color: #ddd;
+        margin-bottom: 5px;
+    }
+
+    .overlay .date {
+        font-size: 0.75rem;
+        color: #aaa;
+    }
+
+    /* Responsive tweaks */
+    @media (max-width: 768px) {
+        .gallery-title {
+            font-size: 1.8rem;
+        }
+
+        .overlay h3 {
+            font-size: 0.95rem;
+        }
+
+        .overlay p {
+            font-size: 0.8rem;
+        }
+    }
+
+    @media (max-width: 480px) {
+        .gallery-title {
+            font-size: 1.5rem;
+        }
+
+        .gallery-item {
+            aspect-ratio: 3/2;
+        }
+
+        .overlay h3 {
+            font-size: 0.9rem;
+        }
+
+        .overlay p {
+            font-size: 0.75rem;
+        }
+    }
+
+    /* our story */
+    .our-story-modern {
+        position: relative;
+        padding: 100px 20px;
+        background: linear-gradient(120deg, #bae3ff 50%, #3f4464 50%);
+        font-family: 'Segoe UI', sans-serif;
+        overflow: hidden;
+    }
+
+    .story-bg::before {
+        content: '';
+        position: absolute;
+        top: -50px;
+        left: 50%;
+        width: 600px;
+        height: 600px;
+        background: radial-gradient(circle, rgba(255, 255, 255, 0.1), transparent);
+        transform: translateX(-50%);
+        animation: pulse 6s infinite alternate;
+        z-index: 0;
+    }
+
+    .story-card {
+        background: rgba(255, 255, 255, 0.85);
+        backdrop-filter: blur(6px);
+        border-radius: 16px;
+        padding: 30px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 30px;
+        align-items: center;
+        box-shadow: 0 8px 30px rgba(0, 0, 0, 0.1);
+        animation: fadeInUp 1s ease forwards;
+        margin-left: 21px;
+    }
+
+    .story-text {
+        flex: 1 1 55%;
+        color: #1a202c;
+    }
+
+    .story-text h2 {
+        font-size: 3rem;
+        margin-bottom: 20px;
+        color: #2b6cb0;
+        text-align: center;
+    }
+
+    .story-card {
+        margin-bottom: -4%;
+        margin-top: -4%;
+    }
+
+    .story-text p {
+        margin-bottom: 15px;
+        line-height: 1.7;
+        font-size: 18px;
+        color: #333;
+    }
+
+    .story-image {
+        flex: 1 1 40%;
+    }
+
+    .story-image img {
+        width: 100%;
+        border-radius: 12px;
+        box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+        transform: scale(0.95);
+        transition: transform 0.4s ease;
+    }
+
+    .story-image img:hover {
+        transform: scale(1);
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    @keyframes pulse {
+        from {
+            transform: translateX(-50%) scale(1);
+        }
+
+        to {
+            transform: translateX(-50%) scale(1.1);
+        }
+    }
+
+    /* Responsive */
+    @media (max-width: 768px) {
+        .story-card {
+            flex-direction: column;
+        }
+
+        .story-text,
+        .story-image {
+            flex: 1 1 100%;
+            text-align: center;
+        }
+    }
+
+    /* donation form css */
+  .donation-split-section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  background-image:url("/assets/eduact-original/media/6e7fb9296e9d3c2f7c204924.jpg");
+}
+
+.donation-split-container {
+    display: flex;
+    width: 100%;
+    max-width: 1300px;
+    min-height: 100vh;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.15);
+    background-color: #fff;
+    margin-top: 32px;
+    margin-bottom: 22px;
+}
+
+.donation-image-side {
+  flex: 1;
+  background-image: url("/assets/eduact-phase105/media/63905f0cd69d8567265d53d4.jpg");
+  background-size: cover;
+  background-position: center;
+  min-height: 100%;
+}
+
+.donation-form-side {
+  flex: 1;
+  padding: 60px 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+   background-color: #0a1b2b;
+}
+
+.donation-form-box {
+  width: 100%;
+  max-width: 500px;
+}
+
+.donation-form-heading {
+  font-size: 2.2rem;
+  color: #f1bb1d;
+  margin-bottom: 10px;
+}
+
+.donation-form-subtitle {
+  font-size: 1.1rem;
+  color: #fff;
+  margin-bottom: 30px;
+}
+
+.donation-form-structure {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+.donation-input-field,
+.donation-select-field,
+.donation-textarea-field {
+  padding: 14px 16px;
+  font-size: 1rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.donation-textarea-field {
+  height: 100px;
+  resize: vertical;
+}
+
+.donation-radio-options {
+  display: flex;
+  gap: 20px;
+  font-size: 0.95rem;
+  color: #fff;
+  margin-top: 10px;
+}
+
+.donation-submit-btn {
+ background-color: #f1bb1d;
+  color: #0a1b2b;
+  padding: 14px;
+  width: 33%;
+  font-size: 1rem;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.donation-submit-btn:hover {
+background-color: #0a1b2b;
+  color: #ffffff;
+    border: solid 2px #fff;
+}
+
+
+/* Tablets & small laptops (Landscape tablets & large mobiles) */
+@media (max-width: 992px) {
+  .donation-split-container {
+    flex-direction: column; /* Stack image & form vertically */
+    min-height: auto;
+    width: 80%;
+  }
+.about-banner__content{
+        margin-top: 36%;
+}
+  .donation-image-side {
+    min-height: 250px; /* Keep a reasonable height for the image */
+  }
+
+  .donation-form-side {
+    padding: 40px 20px;
+  }
+
+  .donation-form-heading {
+    font-size: 1.8rem;
+    text-align: center;
+  }
+
+  .donation-form-subtitle {
+    font-size: 1rem;
+    text-align: center;
+  }
+
+  .donation-submit-btn {
+    width: 60%;
+    margin: 0 auto; /* Center button */
+  }
+}
+
+/* Phones (Portrait & small landscape) */
+@media (max-width: 576px) {
+  .donation-form-side {
+    padding: 30px 15px;
+  }
+
+  .donation-form-heading {
+    font-size: 1.6rem;
+    text-align: center;
+  }
+
+  .donation-form-subtitle {
+    font-size: 0.95rem;
+    text-align: center;
+  }
+
+  .donation-input-field,
+  .donation-select-field,
+  .donation-textarea-field {
+    font-size: 0.95rem;
+    padding: 12px;
+  }
+
+  .donation-radio-options {
+    flex-direction: column;
+    font-size: 0.9rem;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+
+  .donation-submit-btn {
+    font-size: 1rem;
+    padding: 12px;
+    border-radius: 25px;
+    width: 74%;
+    margin: 0 auto; /* Center button */
+  }
+}
+
+
+ .about-banner {
+  background-image: url("/assets/eduact-phase105/media/9efc69e67117df3e70412de8.jpg");
+  background-size: cover;
+  background-position: bottom;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  height: 400px;
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.about-banner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background:rgb(0 0 0 / 67%);
+  z-index: 1;
+}
+
+.about-banner__content {
+  position: relative;
+  text-align: center;
+  color: #fff;
+  z-index: 2;
+  width: 100%;
+  padding: 0 20px;
+}
+
+.about-banner__content h1 {
+  font-size: 48px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.about-banner__breadcrumb {
+  font-size: 18px;
+  list-style: none;
+  padding: 0;
+  margin: 0 auto;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.about-banner__breadcrumb li {
+  color: #fff;
+}
+
+.about-banner__breadcrumb a {
+  color: #fff;
+}
+
+/* Responsive (optional) */
+@media (max-width: 768px) {
+  .about-banner {
+    height: 300px;
+  }
+  .about-banner__content h1 {
+    font-size: 32px;
+  }
+}
+.xebertech-link {
+    color: inherit;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.xebertech-link:hover {
+    color: yellow;
+    text-decoration: underline;
+}

@@ -1,0 +1,218 @@
+
+/* ===== High School Section ===== */
+.high-tuition-section {
+  background: #fdfcfa;
+  padding: 60px 20px;
+  border-radius: 14px;
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.high-tuition-section h2 {
+    text-align: center;
+    font-size: 2rem;
+    margin-top: -26px;
+    color: #011c44;
+    margin-bottom: 15px;
+}
+
+.high-tuition-section p.section-subtitle {
+  text-align: center;
+  font-size: 1rem;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+/* Tuition Boxes */
+.high-tuition-box {
+  border-radius: 16px;
+  text-align: center;
+  padding: 25px 20px;
+  margin-bottom: 30px;
+}
+
+.high-tuition-box.inperson {
+  background: linear-gradient(135deg, #f9f3e7, #fff);
+  border: 2px solid #f2c94c;
+  color: #f2c94c;
+      margin-left: 119px;
+    margin-right: 77px;
+}
+
+.high-tuition-box.online {
+  background: linear-gradient(135deg, #e8f0fe, #fff);
+  border: 2px solid #001c44;
+  color: #001c44;
+      margin-left: 119px;
+    margin-right: 71px;
+}
+
+/* Tuition Cards */
+.high-tuition-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0 20px; /* responsive spacing on sides */
+          margin-left: 76px;
+        margin-right: 47px;
+}
+
+.high-tuition-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+}
+
+.high-tuition-card h4 {
+  font-size: 1.2rem;
+  color: #34495e;
+  margin-bottom: 12px;
+}
+
+.high-tuition-card ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.highlight {
+  color: #e67e22;
+  font-weight: 600;
+}
+
+/* ===== Media Queries ===== */
+/* ===== Base Styles ===== */
+/* Already defined in your code */
+
+/* ===== Media Queries ===== */
+
+/* Extra large desktops / wide screens (>1440px) */
+@media (min-width: 1441px) {
+  .high-tuition-section {
+    padding: 60px 40px;
+  }
+  .high-tuition-box.inperson,
+  .high-tuition-box.online {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 700px;
+  }
+  .high-tuition-cards {
+    margin-left: auto;
+    margin-right: auto;
+    gap: 25px;
+  }
+}
+
+/* Large laptops / desktops (1200px - 1440px) */
+@media (min-width: 1200px) and (max-width: 1440px) {
+  .high-tuition-section {
+    padding: 55px 30px;
+  }
+  .high-tuition-box.inperson,
+  .high-tuition-box.online {
+    margin-left: 100px;
+    margin-right: 100px;
+  }
+  .high-tuition-cards {
+    gap: 22px;
+  }
+}
+
+/* Laptops / small desktops (992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .high-tuition-box.inperson,
+  .high-tuition-box.online {
+    margin-left: 60px;
+    margin-right: 60px;
+  }
+  .high-tuition-cards {
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    padding: 0 20px;
+  }
+}
+
+/* Tablets (768px - 991px) */
+@media (min-width: 768px) and (max-width: 991px) {
+  .high-tuition-section {
+    padding: 50px 20px;
+  }
+  .high-tuition-box.inperson,
+  .high-tuition-box.online {
+    margin-left: 40px;
+    margin-right: 40px;
+  }
+  .high-tuition-cards {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+    padding: 0 15px;
+  }
+  .high-tuition-card h4 {
+    font-size: 1.1rem;
+  }
+  .high-tuition-card ul {
+    font-size: 0.9rem;
+  }
+}
+
+/* Small tablets / large phones (576px - 767px) */
+@media (min-width: 576px) and (max-width: 767px) {
+  .high-tuition-box.inperson,
+  .high-tuition-box.online {
+    margin-left: 20px;
+    margin-right: 20px;
+  }
+  .high-tuition-cards {
+    grid-template-columns: 1fr;
+    gap: 15px;
+    padding: 0 10px;
+  }
+  .high-tuition-card h4 {
+    font-size: 1rem;
+  }
+  .high-tuition-card ul {
+    font-size: 0.85rem;
+  }
+  .high-tuition-box h3 {
+    font-size: 1.15rem;
+  }
+  .high-tuition-box p {
+    font-size: 0.9rem;
+  }
+}
+
+/* Mobile devices / small phones (up to 575px) */
+@media (max-width: 575px) {
+  .high-tuition-section {
+    padding: 40px 10px;
+  }
+  .high-tuition-box.inperson,
+  .high-tuition-box.online {
+    margin-left: 10px;
+    margin-right: 10px;
+    padding: 18px 12px;
+  }
+  .high-tuition-box h3 {
+    font-size: 1rem;
+  }
+  .high-tuition-box p {
+    font-size: 0.85rem;
+  }
+  .high-tuition-cards {
+    grid-template-columns: 1fr;
+    padding: 0 10px;
+            width: 100%;
+        margin-left: 1px;
+    gap: 12px;
+  }
+  .high-tuition-card h4 {
+    font-size: 0.95rem;
+  }
+  .high-tuition-card ul {
+    font-size: 0.8rem;
+    line-height: 1.4;
+  }
+}

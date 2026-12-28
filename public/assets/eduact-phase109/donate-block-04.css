@@ -1,0 +1,88 @@
+
+    .section-monthly-giving {
+  /*background: linear-gradient(to right, #ffe8ec, #ffd8f0);*/
+  padding: 80px 20px;
+    background-image: url("/assets/eduact-original/media/60942abafb6a0ad15c8c2fb4.png");
+       background-color: #0e1821;
+        color: #fff;
+        padding: 60px 20px;
+}
+
+.container-monthly-giving {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.image-monthly-giving {
+  flex: 1;
+}
+
+.image-monthly-giving img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+}
+
+.content-monthly-giving {
+  flex: 1;
+}
+
+.heading-monthly-giving {
+  font-size: 34px;
+  color:#f1bb1d;
+  margin-bottom: 20px;
+}
+
+.text-monthly-giving {
+  font-size: 18px;
+  color: #fff;
+  margin-bottom: 25px;
+  line-height: 1.6;
+}
+
+.button-monthly-giving {
+      background-color: #f1bb1d;
+    color: #0a1b2b;
+  padding: 14px 28px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.button-monthly-giving:hover {
+  border: 1px solid #fff;
+      color: #fff;
+    background-color: #0a1b2b;
+}
+
+/* Mobile Only */
+@media (max-width: 480px) {
+  .container-monthly-giving {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image-monthly-giving {
+    order: -1;
+    margin-bottom: 20px;
+  }
+
+  .heading-monthly-giving {
+    font-size: 26px;
+  }
+
+  .text-monthly-giving {
+    font-size: 15px;
+  }
+
+  .button-monthly-giving {
+    width: 100%;
+    padding: 14px 0;
+  }
+}

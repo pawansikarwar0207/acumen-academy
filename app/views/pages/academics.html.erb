@@ -1,70 +1,174 @@
-<section class="subhero">
-  <div class="container">
-    <p class="eyebrow">Academic programs</p>
-    <h1>A foundation for lifelong learning</h1>
-    <p>Explore academic and enrichment pathways from early childhood to high school.</p>
+<div class="aa-program-page">
+
+  <section class="aa-about-banner aa-program-banner"
+         aria-labelledby="program-title">
+
+  <div class="aa-about-banner-inner">
+
+    <h1 id="program-title">Academic Programs</h1>
+
+    <nav aria-label="Breadcrumb">
+
+      <ol class="aa-about-breadcrumb">
+        <li><%= link_to "Home", root_path %></li>
+        <li aria-hidden="true">&gt;</li>
+        <li aria-current="page">Academic Programs</li>
+      </ol>
+
+    </nav>
+
   </div>
+
 </section>
-<section class="section ">
-  <div class="container">
-    <div class="card-grid">
-      <article class="card">
-        <span class="tag">PreK–5</span>
-        <h3>Elementary school</h3>
-        <p>Carefully guided reading, mathematics, discovery and creativity for young learners.</p>
-        <a class="link" href="/elementary-school">Learn more</a>
-      </article>
-      <article class="card">
-        <span class="tag">Grades 6–8</span>
-        <h3>Middle school</h3>
-        <p>A supportive transition towards independent study, critical thinking and collaboration.</p>
-        <a class="link" href="/middle-school">Learn more</a>
-      </article>
-      <article class="card">
-        <span class="tag">Grades 9–12</span>
-        <h3>High school</h3>
-        <p>Academic depth, thoughtful course planning and preparation for life after graduation.</p>
-        <a class="link" href="/high-school">Learn more</a>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="section soft">
-  <div class="container">
-    <div class="intro">
-      <p class="eyebrow">Learning beyond the classroom</p>
-      <h2>Enrichment opportunities</h2>
-    </div>
-    <div class="card-grid">
-      <article class="card">
-        <h3>Child programs & practices</h3>
-        <p>Play, exploration and age-appropriate development.</p>
-        <a class="link" href="/child-programs">Learn more</a>
-      </article>
-      <article class="card">
-        <h3>Arabic language</h3>
-        <p>Language practice adapted to student readiness.</p>
-        <a class="link" href="/arabic-language">Learn more</a>
-      </article>
-      <article class="card">
-        <h3>Islamic studies</h3>
-        <p>Faith-centered reflection and character development.</p>
-        <a class="link" href="/islamic-studies">Learn more</a>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="section ">
-  <div class="container">
-    <div class="cta">
-      <div>
-        <h2>Find your place at Acumen Academy.</h2>
-        <p>Ask about our learning pathways or arrange an introductory visit.</p>
+
+
+  <section class="aa-program-section">
+
+    <div class="aa-program-container">
+
+      <h2 class="aa-program-title">
+        Academic Programs
+      </h2>
+
+      <div class="aa-program-grid">
+
+        <article class="aa-program-card aa-program-overview-card">
+
+  <img src="/assets/reference/about-students.jpg"
+     alt=""
+     loading="lazy">
+
+
+  <h3>Elementary School</h3>
+
+  <p>Grades PreK-5</p>
+
+  <%= link_to "Learn More", elementary_school_path,
+      class: "aa-program-button" %>
+
+</article>
+
+<article class="aa-program-card aa-program-overview-card">
+
+  <img src="/assets/reference/middle-school.png"
+     alt=""
+     loading="lazy">
+
+
+  <h3>Middle School</h3>
+
+  <p>Grades 6-8</p>
+
+  <%= link_to "Learn More", middle_school_path,
+      class: "aa-program-button" %>
+
+</article>
+
+<article class="aa-program-card aa-program-overview-card">
+
+  <img src="/assets/reference/homepage-cta-photo.jpg"
+     alt=""
+     loading="lazy">
+
+
+  <h3>High School</h3>
+
+  <p>Grades 9-12</p>
+
+  <%= link_to "Learn More", high_school_path,
+      class: "aa-program-button" %>
+
+</article>
+
+<article class="aa-program-card aa-program-overview-card">
+
+  <img src="/assets/reference/about-learning.jpg"
+     alt=""
+     loading="lazy">
+
+
+  <h3>Child Programs &amp; Practices</h3>
+
+  <p>Whole-child development</p>
+
+  <%= link_to "Learn More", child_programs_path,
+      class: "aa-program-button" %>
+
+</article>
+
+<article class="aa-program-card aa-program-overview-card">
+
+
+
+  <img
+     src="/assets/reference/qa-restored/321b82a3151c13396e3e5f4b.jpg"
+     alt="Islamic curriculum"
+     loading="lazy"
+     decoding="async">
+<h3>Islamic Studies</h3>
+
+  <p>Faith and character</p>
+
+  <%= link_to "Learn More", islamic_studies_path,
+      class: "aa-program-button" %>
+
+</article>
+
+<article class="aa-program-card aa-program-overview-card">
+
+
+
+  <img
+     src="/assets/reference/qa-restored/1b4e08c9de3114e5f788ec1a.jpg"
+     alt="Arabic language learning"
+     loading="lazy"
+     decoding="async">
+<h3>Arabic Language</h3>
+
+  <p>Language and culture</p>
+
+  <%= link_to "Learn More", arabic_language_path,
+      class: "aa-program-button" %>
+
+</article>
+
+
       </div>
-      <div class="actions">
-        <a class="button gold" href="/apply">Apply now</a>
-        <a class="button ghost" href="/schedule-tour">Schedule a tour</a>
-      </div>
+
     </div>
+
+  </section>
+
+  <section class="aa-program-cta">
+
+  <div class="aa-program-container aa-program-cta-grid">
+
+    <div>
+
+      <h2>Ready to join the Acumen family?</h2>
+
+      <div class="aa-program-actions">
+
+        <%= link_to "Apply Now", apply_path,
+            class: "aa-program-button" %>
+
+        <%= link_to "Request Info", request_info_path,
+            class: "aa-program-button" %>
+
+        <%= link_to "Schedule a Tour", schedule_tour_path,
+            class: "aa-program-button" %>
+
+      </div>
+
+    </div>
+
+    <img src="/assets/reference/homepage-cta-photo.jpg"
+         alt="Acumen Academy students"
+         loading="lazy">
+
   </div>
+
 </section>
+
+
+</div>

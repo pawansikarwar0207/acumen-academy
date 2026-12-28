@@ -1,0 +1,71 @@
+
+    .seloquent-gallery {
+  background-image: url("/assets/eduact-original/media/60942abafb6a0ad15c8c2fb4.png");
+  background-color: #0e1821;
+  color: #fff;
+  padding: 60px 20px;
+  overflow: hidden;
+}
+
+ baaki sab same hai, bas parent prefix add kiya
+
+.seloquent-gallery .gallery-title {
+  font-size: 3rem !important;
+  text-align: center;
+  margin-bottom: 40px;
+  color: #f1bb1d;
+  margin-top: -31px;
+}
+
+.seloquent-gallery .gallery-slider {
+  position: relative;
+  width: 100%;
+  display: flex;
+  align-items: center;
+}
+
+.seloquent-gallery .gallery-track-container {
+  overflow: hidden;
+  flex: 1;
+}
+
+.seloquent-gallery .gallery-track {
+  display: flex;
+  gap: 20px;
+  transition: transform 0.4s ease;
+}
+
+.seloquent-gallery .gallery-item {
+  flex: 0 0 auto;
+  width: 250px;
+  /*aspect-ratio: 3/4;*/
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: pointer;
+  background: #000;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+  transition: transform 0.3s ease;
+}
+
+.seloquent-gallery .gallery-item:hover {
+  transform: translateY(-5px);
+}
+
+.seloquent-gallery .gallery-item img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover;
+}
+
+.seloquent-gallery .gallery-btn {
+  background-color: rgba(0, 0, 0, 0.5);
+  border: none;
+  color: #fff;
+  font-size: 2rem;
+  padding: 0 15px;
+  cursor: pointer;
+}
+
+.seloquent-gallery .gallery-btn:hover {
+  background-color: rgba(0, 0, 0, 0.8);
+}

@@ -1,0 +1,85 @@
+
+    .section-fundraising-campaigns {
+  background: #f7f9fc;
+  padding: 80px 20px;
+}
+
+.header-fundraising-campaigns {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.title-fundraising {
+  font-size: 34px;
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.subtitle-fundraising {
+  font-size: 17px;
+  color: #475569;
+}
+
+.grid-fundraising-campaigns {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.card-fundraising {
+  background: #fff;
+  border-radius: 16px;
+  overflow: hidden;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.07);
+  transition: transform 0.3s ease;
+}
+
+.card-fundraising:hover {
+  transform: translateY(-8px);
+}
+
+.card-fundraising img {
+  width: 100%;
+  display: block;
+  height: 300px;
+}
+
+.content-fundraising {
+  padding: 20px;
+}
+
+.card-title {
+  font-size: 20px;
+  color: #0f172a;
+  margin-bottom: 10px;
+}
+
+.card-description {
+  font-size: 16px;
+  color: #334155;
+}
+
+/* Mobile Only */
+@media (max-width: 480px) {
+  .title-fundraising {
+    font-size: 26px;
+  }
+
+  .subtitle-fundraising {
+    font-size: 15px;
+  }
+
+  .card-title {
+    font-size: 18px;
+  }
+
+  .card-description {
+    font-size: 14px;
+  }
+
+  .grid-fundraising-campaigns {
+    padding: 0 10px;
+  }
+}

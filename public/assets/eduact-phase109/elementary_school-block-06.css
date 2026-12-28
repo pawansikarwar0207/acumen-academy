@@ -1,0 +1,74 @@
+
+/* ELECTIVES SECTION */
+.k5-electives-section {
+  padding: 60px 20px;
+  background: #fafafa;
+  text-align: center;
+}
+
+.k5-electives-title {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #222;
+}
+
+.k5-electives-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.k5-electives-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.k5-electives-card img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.k5-electives-card h3 {
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+}
+
+.k5-electives-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.12);
+}
+
+/* ✅ MEDIA QUERIES */
+
+/* Laptops (up to 1200px) */
+@media (max-width: 1200px) {
+  .k5-electives-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablets (up to 992px) */
+@media (max-width: 992px) {
+  .k5-electives-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile devices (up to 576px) */
+@media (max-width: 576px) {
+  .k5-electives-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .k5-electives-card img {
+    height: 180px;
+  }
+}

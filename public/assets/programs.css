@@ -1,0 +1,711 @@
+/* Acumen Academy - Academic Programs and Resources */
+
+.aa-program-page,
+.aa-program-resource,
+.aa-program-inquiry {
+  --program-navy: #001b43;
+  --program-gold: #f1bb1d;
+  --program-dark: #0e1821;
+
+  font-family: "Urbanist", sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+
+  color: #333333;
+
+  overflow-wrap: break-word;
+}
+
+.aa-program-page *,
+.aa-program-resource *,
+.aa-program-inquiry * {
+  box-sizing: border-box;
+}
+
+.aa-program-container {
+  width: min(1240px, calc(100% - 40px));
+  margin-inline: auto;
+}
+
+.aa-program-section {
+  padding: 65px 0;
+  background: #ffffff;
+}
+
+.aa-program-section.aa-program-soft {
+  background: #f6f8fb;
+}
+
+.academy-public .aa-program-title {
+  font-family: "Urbanist", sans-serif;
+
+  color: #001b43;
+
+  font-size: clamp(30px, 3.5vw, 46px);
+  font-weight: 700;
+  line-height: 1.25;
+
+  margin: 0 0 30px;
+
+  text-align: center;
+}
+
+/* Shared inner page banner */
+
+.academy-public .aa-program-page .aa-program-banner {
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.65),
+      rgba(0, 0, 0, 0.65)
+    ),
+    url("/assets/reference/admissions-banner.jpg")
+    center / cover no-repeat;
+}
+
+.academy-public .aa-program-banner h1 {
+  max-width: 1100px;
+
+  margin-inline: auto;
+
+  font-family: "Urbanist", sans-serif;
+
+  font-size: clamp(32px, 4vw, 48px);
+  font-weight: 700;
+
+  color: #ffffff;
+}
+
+/* Program introductions */
+
+.aa-program-page
+.aa-program-section:nth-of-type(2) {
+  background:
+    linear-gradient(
+      to right,
+      #e0f7fa,
+      #f1f8e9
+    );
+}
+
+.aa-program-intro {
+  max-width: 1000px;
+
+  margin: 0 auto 24px;
+
+  color: #333333;
+  font-size: 17px;
+}
+
+.aa-program-intro:empty {
+  display: none;
+}
+
+.academy-public .aa-program-intro p {
+  margin: 0 0 18px;
+
+  color: #444444;
+
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+.aa-program-intro ul,
+.aa-program-intro ol {
+  margin: 20px 0;
+
+  padding-left: 24px;
+}
+
+.aa-program-intro li {
+  margin-bottom: 10px;
+}
+
+.aa-program-intro img {
+  display: block;
+
+  width: min(100%, 620px);
+
+  max-height: 540px;
+
+  height: auto;
+
+  object-fit: contain;
+
+  margin: 25px auto;
+
+  border-radius: 16px;
+}
+
+/* Academic cards */
+
+.aa-program-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(3, minmax(0, 1fr));
+
+  gap: 26px;
+
+  align-items: stretch;
+}
+
+.aa-program-card {
+  min-width: 0;
+
+  padding: 28px;
+
+  overflow: hidden;
+
+  background: #ffffff;
+
+  border: 1px solid #e7ebf1;
+  border-radius: 15px;
+
+  box-shadow:
+    0 7px 20px rgba(0, 27, 67, 0.06);
+
+  transition:
+    transform 180ms ease,
+    box-shadow 180ms ease;
+}
+
+.academy-public .aa-program-card h3 {
+  margin: 0 0 16px;
+
+  font-family: "Urbanist", sans-serif;
+
+  color: #001b43;
+
+  font-size: 23px;
+  font-weight: 700;
+  line-height: 1.3;
+}
+
+.academy-public .aa-program-card p {
+  margin: 0 0 12px;
+
+  color: #555555;
+
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.65;
+}
+
+.aa-program-card ul,
+.aa-program-card ol {
+  padding-left: 20px;
+}
+
+.aa-program-card li {
+  margin-bottom: 9px;
+
+  color: #444444;
+}
+
+.aa-program-card li::marker {
+  color: #b58a00;
+}
+
+.aa-program-card img {
+  display: block;
+
+  width: 100%;
+
+  max-height: 240px;
+
+  height: auto;
+
+  margin: 0 0 20px;
+
+  object-fit: contain;
+
+  border-radius: 10px;
+}
+
+.aa-program-card-copy:empty {
+  display: none;
+}
+
+@media (hover: hover) {
+
+  .aa-program-card:hover {
+
+    transform: translateY(-5px);
+
+    box-shadow:
+      0 13px 30px rgba(0, 27, 67, 0.1);
+  }
+
+}
+
+/* Academic overview cards */
+
+.aa-program-overview-card {
+  text-align: center;
+}
+
+.aa-program-overview-card img {
+  height: 240px;
+
+  object-fit: contain;
+
+  background: #f5f7fa;
+}
+
+/* Tuition and fees */
+
+.aa-program-fees {
+  background: #f4f6fa !important;
+}
+
+.aa-program-fees .aa-program-card {
+  border-top: 4px solid #f1bb1d;
+}
+
+.aa-program-fees .aa-program-intro {
+  padding: 24px;
+
+  background: #ffffff;
+
+  border-radius: 12px;
+}
+
+.academy-public .aa-program-note {
+  margin: 25px auto 0;
+
+  color: #555555;
+
+  font-size: 15px;
+  text-align: center;
+}
+
+/* Islamic Studies FAQ */
+
+.aa-program-faq-grid {
+  max-width: 950px;
+
+  display: grid;
+
+  gap: 15px;
+
+  margin: 0 auto;
+}
+
+.aa-program-faq {
+  border: 1px solid #dce2ea;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+}
+
+.aa-program-faq summary {
+  padding: 18px 24px;
+
+  cursor: pointer;
+
+  font-size: 18px;
+  font-weight: 700;
+
+  color: #001b43;
+}
+
+.aa-program-faq[open] summary {
+  color: #8b6900;
+  border-bottom: 1px solid #e5e9ee;
+}
+
+.aa-program-faq .aa-program-card-copy {
+  padding: 18px 24px;
+}
+
+/* Arabic Language */
+
+.aa-program-arabic-section {
+  background:
+    linear-gradient(
+      125deg,
+      #fffaf0,
+      #f4ce4d
+    ) !important;
+}
+
+.aa-program-arabic-section .aa-program-intro {
+  display: flow-root;
+}
+
+.aa-program-arabic-section li {
+  padding: 12px 16px;
+
+  margin-bottom: 10px;
+
+  background: #ffffff;
+
+  border-left: 4px solid #001b43;
+
+  border-radius: 6px;
+}
+
+.aa-program-arabic-section .aa-program-intro img {
+  max-width: 620px;
+
+  border-radius: 18px;
+}
+
+/* Tables */
+
+.aa-program-table-wrap {
+  overflow-x: auto;
+
+  border-radius: 10px;
+
+  background: #ffffff;
+}
+
+.aa-program-table {
+  width: 100%;
+
+  border-collapse: collapse;
+}
+
+.aa-program-table th,
+.aa-program-table td {
+  padding: 16px;
+
+  text-align: left;
+
+  border: 1px solid #dce2ea;
+}
+
+.aa-program-table th {
+  background: #34495e;
+
+  color: #ffffff;
+}
+
+/* Shared admission CTA */
+
+.aa-program-cta {
+  padding: 60px 0;
+
+  background: #0c112b;
+
+  color: #ffffff;
+}
+
+.aa-program-cta-grid {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1.5fr)
+    minmax(0, 1fr);
+
+  align-items: center;
+
+  gap: 40px;
+}
+
+.academy-public .aa-program-cta h2 {
+  margin: 0 0 25px;
+
+  color: #ffffff;
+
+  font-size: clamp(28px, 3vw, 40px);
+  font-weight: 700;
+}
+
+.aa-program-cta img {
+  width: min(100%, 380px);
+
+  height: auto;
+
+  margin-inline: auto;
+
+  border-radius: 16px;
+}
+
+.aa-program-actions {
+  display: flex;
+
+  align-items: center;
+  flex-wrap: wrap;
+
+  gap: 12px;
+}
+
+.academy-public .aa-program-button {
+  display: inline-flex;
+
+  align-items: center;
+  justify-content: center;
+
+  min-height: 44px;
+
+  padding: 12px 24px;
+
+  background: #efc000;
+
+  color: #111111;
+
+  border: 1px solid #efc000;
+  border-radius: 7px;
+
+  font-size: 16px;
+  font-weight: 700;
+
+  text-decoration: none;
+}
+
+.academy-public .aa-program-button:hover {
+  background: #001b43;
+
+  color: #ffffff;
+
+  border-color: #001b43;
+}
+
+/* Resource pages - preserve dynamic content */
+
+.academy-public .aa-program-resource .subhero,
+.academy-public .aa-program-inquiry .subhero {
+  padding: 85px 0;
+
+  background:
+    linear-gradient(
+      rgba(0, 0, 0, 0.72),
+      rgba(0, 0, 0, 0.72)
+    ),
+    url("/assets/reference/admissions-banner.jpg")
+    center / cover no-repeat;
+
+  text-align: center;
+}
+
+.academy-public .aa-program-resource .subhero h1,
+.academy-public .aa-program-inquiry .subhero h1 {
+  color: #ffffff;
+
+  font-family: "Urbanist", sans-serif;
+
+  font-size: clamp(34px, 4vw, 48px);
+  font-weight: 700;
+}
+
+.academy-public .aa-program-resource .subhero p,
+.academy-public .aa-program-inquiry .subhero p {
+  color: #ffffff;
+
+  font-size: 17px;
+}
+
+.academy-public .aa-program-resource .subhero .eyebrow,
+.academy-public .aa-program-inquiry .subhero .eyebrow {
+  color: #f1bb1d;
+}
+
+.aa-program-resource .listing article {
+  margin: 15px 0;
+
+  padding: 25px;
+
+  background: #ffffff;
+
+  border: 1px solid #e0e6ee;
+  border-radius: 12px;
+
+  box-shadow:
+    0 5px 15px rgba(0, 27, 67, 0.05);
+}
+
+.aa-program-resource .date-label {
+  color: #8b6900;
+
+  font-weight: 700;
+}
+
+/* Contact Us and Careers */
+
+.aa-program-inquiry .form-layout {
+  display: grid;
+
+  grid-template-columns:
+    minmax(0, 1fr)
+    minmax(0, 2fr);
+
+  align-items: start;
+
+  gap: 40px;
+}
+
+.aa-program-inquiry .form-layout > div {
+  padding: 30px;
+
+  background: #ffffff;
+
+  border: 1px solid #e1e4eb;
+  border-radius: 14px;
+
+  box-shadow:
+    0 8px 25px rgba(0, 27, 67, 0.05);
+}
+
+.aa-program-inquiry .form-layout .aside {
+  background: #f5f7fa;
+
+  border-radius: 12px;
+}
+
+.aa-program-contact {
+  padding: 60px 0;
+
+  background: #f6f8fb;
+}
+
+.aa-program-contact-grid {
+  display: grid;
+
+  grid-template-columns:
+    repeat(4, minmax(0, 1fr));
+
+  gap: 22px;
+}
+
+.aa-program-contact-grid .aa-program-card {
+  text-align: center;
+
+  border-top: 3px solid #f1bb1d;
+}
+
+.aa-program-contact-grid a {
+  color: #001b43;
+  overflow-wrap: anywhere;
+
+  font-weight: 600;
+}
+
+.aa-program-page a:focus-visible,
+.aa-program-page summary:focus-visible,
+.aa-program-resource a:focus-visible,
+.aa-program-inquiry a:focus-visible {
+  outline: 3px solid #b58a00;
+  outline-offset: 4px;
+}
+
+/* Wide Desktop */
+
+@media (min-width: 1500px) {
+
+  .aa-program-container {
+    width: min(1320px, calc(100% - 60px));
+  }
+
+}
+
+/* Tablet */
+
+@media (max-width: 1024px) {
+
+  .aa-program-grid,
+  .aa-program-contact-grid {
+    grid-template-columns:
+      repeat(2, minmax(0, 1fr));
+
+    gap: 22px;
+  }
+
+}
+
+/* Mobile */
+
+@media (max-width: 767px) {
+
+  .aa-program-container {
+    width: calc(100% - 32px);
+  }
+
+  .aa-program-section,
+  .aa-program-cta,
+  .aa-program-contact {
+    padding: 40px 0;
+  }
+
+  .aa-program-grid,
+  .aa-program-contact-grid,
+  .aa-program-cta-grid,
+  .aa-program-inquiry .form-layout {
+    grid-template-columns:
+      minmax(0, 1fr);
+
+    gap: 22px;
+  }
+
+  .academy-public .aa-program-title {
+    font-size: 30px;
+  }
+
+  .academy-public .aa-program-banner h1 {
+    font-size: 32px;
+  }
+
+  .academy-public
+  .aa-program-banner .aa-about-breadcrumb li {
+    white-space: normal;
+  }
+
+  .aa-program-card {
+    padding: 23px;
+  }
+
+  .aa-program-intro,
+  .academy-public .aa-program-intro p {
+    font-size: 16px;
+  }
+
+  .aa-program-cta {
+    text-align: center;
+  }
+
+  .aa-program-actions {
+    justify-content: center;
+  }
+
+  .aa-program-inquiry .form-layout > div {
+    padding: 20px;
+  }
+
+  .academy-public .aa-program-resource .subhero,
+  .academy-public .aa-program-inquiry .subhero {
+    padding: 55px 0;
+  }
+
+}
+
+@media (max-width: 380px) {
+
+  .aa-program-actions {
+    flex-direction: column;
+  }
+
+  .aa-program-actions .aa-program-button {
+    width: 100%;
+  }
+
+  .academy-public .aa-program-banner h1 {
+    font-size: 28px;
+  }
+
+  .aa-program-card {
+    padding: 18px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  .aa-program-page *,
+  .aa-program-resource *,
+  .aa-program-inquiry * {
+    transition: none;
+  }
+
+}

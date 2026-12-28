@@ -1,0 +1,5 @@
+.aa105-inquiry { display:grid; gap:12px; }
+.aa105-inquiry input:not([type=hidden]),.aa105-inquiry textarea { width:100%; padding:12px; border:1px solid #b6beca; border-radius:6px; }
+.aa105-live { max-width:1100px; margin:32px auto; padding:24px; background:white; color:#16264a; border:1px solid #e0e4ec; border-radius:12px; }
+.aa105-live article { padding:16px 0; border-bottom:1px solid #e0e4ec; }
+.aa105-unavailable { padding:24px; text-align:center; }

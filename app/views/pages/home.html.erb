@@ -1,137 +1,323 @@
-<section class="hero">
-  <div class="container hero-grid">
-    <div class="hero-copy">
-      <p class="eyebrow">A community of curious learners</p>
-      <h1>Learn with purpose. <br>
-        <em>Grow with confidence.</em>
+<section class="academy-home-hero"
+         aria-labelledby="academy-home-title">
+
+  <div class="academy-hero-overlay"></div>
+
+  <div class="academy-hero-decoration"
+       aria-hidden="true"></div>
+
+  <div class="container academy-hero-container">
+
+    <div class="academy-hero-content hero-copy">
+
+      <h1 id="academy-home-title">
+        Welcome to<br>
+        Acumen Academy
       </h1>
-      <p class="hero-description">A PreK–12 education that brings academic curiosity, faith, kindness and personal growth together. Every learner deserves a place to belong.</p>
-      <div class="actions">
-        <a class="button primary" href="/academics">Explore programs</a>
-        <a class="button outline" href="/request-info">Request information</a>
+
+      <h2>Educate. Elevate. Empower.</h2>
+
+      <p>
+        Faith-Based. College-Ready. PreK–12
+      </p>
+
+      <div class="academy-hero-actions">
+
+        <%= link_to "Explore Programs",
+                    academics_path,
+                    class: "academy-hero-button" %>
+
+        <%= link_to "Request Info",
+                    request_info_path,
+                    class: "academy-hero-button" %>
+
+        <%= link_to "Donate",
+                    donate_path,
+                    class: "academy-hero-button" %>
+
       </div>
+
     </div>
-    <img class="hero-img" src="/assets/classroom.webp" alt="Teacher and students learning together in an illustrative classroom">
+
   </div>
+
 </section>
-<div class="quick-strip">
-  <div class="container">
-    <span>PreK–12 learning pathways</span>
-    <span>Academic and character development</span>
-    <span>In-person and online program enquiries</span>
-  </div>
-</div>
-<section class="section ">
-  <div class="container">
-    <div class="split">
-      <div>
-        <div class="intro">
-          <p class="eyebrow">Welcome to Acumen Academy</p>
-          <h2>A school day with room to grow</h2>
-          <p>We imagine a learning community where each student is known, supported and challenged. Our approach combines strong foundations in academic subjects with meaningful opportunities to build character, connect with others and discover new interests.</p>
-        </div>
-        <div class="actions">
-          <a class="button outline" href="/about">Meet our school</a>
-        </div>
+
+<div class="academy-home-sections">
+
+  <!-- Welcome, Admissions and Interactive Learning -->
+
+  <section class="academy-welcome-section"
+           aria-labelledby="academy-welcome-title">
+
+    <div class="container academy-welcome-grid">
+
+      <div class="academy-welcome-copy">
+
+        <h2 id="academy-welcome-title">
+          <span>Welcome to</span> Acumen Academy
+        </h2>
+
+        <p>At Acumen Academy, we believe every child deserves an education that nurtures both the mind and the soul. Founded with the vision of combining academic excellence with strong values, our school prepares students to thrive in an ever-changing world while staying grounded in their identity and purpose.</p>
+<p>Located in Minneapolis, Minnesota, Acumen Academy offers PreK–12 education through both in-person and online programs, serving families locally and globally. Our curriculum blends rigorous academics with faith-based learning, leadership development, and whole-child enrichment. From the classroom to the community, we empower students to become leaders of integrity, compassion, and resilience.</p>
+
       </div>
-      <div class="card">
-        <span class="tag">Admissions</span>
-        <h3>Explore the next step for your family.</h3>
-        <p>Learn about grade-level options, the admissions process and what to expect when you request a visit.</p>
-        <div class="actions">
-          <a class="button primary" href="/admissions">Admissions information</a>
-          <a class="button outline" href="/schedule-tour">Book a tour</a>
-        </div>
+
+      <div class="academy-welcome-cards">
+
+        <article class="academy-intro-card academy-admission-card">
+
+          <div class="academy-intro-card-image">
+
+            <img src="/assets/reference/logo-gold.png"
+                 alt="Acumen Academy"
+                 loading="lazy">
+
+          </div>
+
+          <div class="academy-intro-card-content">
+
+            <h3>Admissions</h3>
+
+            <p>Acumen Academy focuses on knowledge, insight, and understanding. Choosing the right education is crucial.</p>
+
+            <%= link_to "Read More",
+                        admissions_path,
+                        class: "academy-home-button" %>
+
+          </div>
+
+        </article>
+
+        <article class="academy-intro-card academy-learning-card">
+
+          <div class="academy-intro-card-image">
+
+            <img src="/assets/reference/learning.jpeg"
+                 alt="Interactive classroom learning"
+                 loading="lazy">
+
+          </div>
+
+          <div class="academy-intro-card-content">
+
+            <h3>Interactive Learning</h3>
+
+            <p>We make world-class education accessible, helping children grow, learn, and explore.</p>
+
+            <%= link_to "Apply Now",
+                        apply_path,
+                        class: "academy-home-button" %>
+
+          </div>
+
+        </article>
+
       </div>
+
     </div>
-  </div>
-</section>
-<section class="section soft">
-  <div class="container">
-    <div class="intro">
-      <p class="eyebrow">Academic pathways</p>
-      <h2>Support at every stage</h2>
-      <p>From the first years of learning to the transition beyond high school, discover the pathways available for your family.</p>
-    </div>
-    <div class="card-grid">
-      <article class="card">
-        <span class="tag">PreK–5</span>
-        <h3>Elementary school</h3>
-        <p>Carefully guided reading, mathematics, discovery and creativity for young learners.</p>
-        <a class="link" href="/elementary-school">Learn more</a>
-      </article>
-      <article class="card">
-        <span class="tag">Grades 6–8</span>
-        <h3>Middle school</h3>
-        <p>A supportive transition towards independent study, critical thinking and collaboration.</p>
-        <a class="link" href="/middle-school">Learn more</a>
-      </article>
-      <article class="card">
-        <span class="tag">Grades 9–12</span>
-        <h3>High school</h3>
-        <p>Academic depth, thoughtful course planning and preparation for life after graduation.</p>
-        <a class="link" href="/high-school">Learn more</a>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="section ">
-  <div class="container">
-    <div class="intro">
-      <p class="eyebrow">Beyond academics</p>
-      <h2>Learning that builds character</h2>
-    </div>
-    <div class="card-grid">
-      <article class="card">
-        <h3>Islamic studies</h3>
-        <p>Explore faith, reflection, Qur’an learning and ethical practice in daily life.</p>
-        <a class="link" href="/islamic-studies">Learn more</a>
-      </article>
-      <article class="card">
-        <h3>Arabic language</h3>
-        <p>Develop communication skills and appreciation for language and culture.</p>
-        <a class="link" href="/arabic-language">Learn more</a>
-      </article>
-      <article class="card">
-        <h3>Student life</h3>
-        <p>Build connections through clubs, activities, service and collaboration.</p>
-        <a class="link" href="/student-life">Learn more</a>
-      </article>
-    </div>
-  </div>
-</section>
-<section class="section warm">
-  <div class="container">
-    <div class="split">
-      <img class="feature-photo" src="/assets/classroom.webp" alt="Illustrative interactive classroom">
-      <div>
-        <div class="intro">
-          <p class="eyebrow">Our approach</p>
-          <h2>A thoughtful learning experience</h2>
-          <p>Learning is not just about knowing more. It is also about developing habits of care, responsibility and independent thinking.</p>
-        </div>
-        <ul class="benefits">
-          <li>Meaningful academics</li>
-          <li>Character and values</li>
-          <li>Family partnership</li>
-          <li>Creative exploration</li>
+
+  </section>
+
+  <!-- Why Choose Acumen Academy -->
+
+  <section class="academy-why-section"
+           aria-labelledby="academy-why-title">
+
+    <div class="container academy-why-grid">
+
+      <div class="academy-why-image">
+
+        <img src="/assets/reference/middle-school.png"
+             alt="Acumen Academy school program"
+             loading="lazy"
+             decoding="async">
+
+      </div>
+
+      <div class="academy-why-copy">
+
+        <h2 id="academy-why-title">
+          Why Choose Acumen Academy?
+        </h2>
+
+        <ul class="academy-why-list">
+
+          <li><strong>Rigorous Academics</strong> – College-prep curriculum aligned with state and national standards.</li>
+<li><strong>Faith &amp; Character Development</strong> – Islamic studies, Qur’an, and Arabic programs integrated throughout.</li>
+<li><strong>Personalized Learning</strong> – Small class sizes, individualized support, and technology integration.</li>
+<li><strong>Global Access</strong> – Online programs open to students nationwide and worldwide.</li>
+<li><strong>Inclusive Community</strong> – A welcoming environment where diversity is celebrated.</li>
+
         </ul>
-        <a class="button outline" href="/about">Explore our values</a>
+
+        <p>
+          At Acumen Academy, we don’t just educate students — we elevate them to reach their full potential and empower them to transform the world.
+        </p>
+
       </div>
+
     </div>
+
+  </section>
+
+  <!-- What We Offer -->
+
+  <section class="academy-offer-section"
+           aria-labelledby="academy-offer-title">
+
+    <div class="academy-offer-container">
+
+      <h2 id="academy-offer-title">
+        What We Offer
+      </h2>
+
+      <div class="academy-offer-heading-line"></div>
+
+      <div class="academy-offer-grid">
+
+        <article class="academy-offer-card">
+
+  <img src="/assets/reference/learning.jpeg"
+       alt="Academic learning"
+       loading="lazy"
+       decoding="async">
+
+  <div class="academy-offer-card-content">
+
+    <h3>Comprehensive Curriculum</h3>
+
+    <p>Core academic subjects aligned with college readiness benchmarks.</p>
+
   </div>
-</section>
-<section class="section ">
-  <div class="container">
-    <div class="cta">
-      <div>
-        <h2>Find your place at Acumen Academy.</h2>
-        <p>Ask about our learning pathways or arrange an introductory visit.</p>
+
+</article>
+
+<article class="academy-offer-card">
+
+  <img src="/assets/classroom.webp"
+       alt="Students learning with a teacher"
+       loading="lazy"
+       decoding="async">
+
+  <div class="academy-offer-card-content">
+
+    <h3>Islamic Integration</h3>
+
+    <p>Daily Qur’an, Arabic, and Islamic Studies woven into the academic schedule.</p>
+
+  </div>
+
+</article>
+
+<article class="academy-offer-card">
+
+  <img src="/assets/reference/learning-programs.png"
+       alt="In-person and virtual learning"
+       loading="lazy"
+       decoding="async">
+
+  <div class="academy-offer-card-content">
+
+    <h3>Flexible Learning</h3>
+
+    <p>In-person and virtual learning pathways to meet family needs.</p>
+
+  </div>
+
+</article>
+
+<article class="academy-offer-card">
+
+  <img src="/assets/classroom.webp"
+       alt="Teacher supporting students"
+       loading="lazy"
+       decoding="async">
+
+  <div class="academy-offer-card-content">
+
+    <h3>Dedicated Educators</h3>
+
+    <p>Passionate teachers committed to individualized student success.</p>
+
+  </div>
+
+</article>
+
+
       </div>
-      <div class="actions">
-        <a class="button gold" href="/apply">Apply now</a>
-        <a class="button ghost" href="/schedule-tour">Schedule a tour</a>
-      </div>
+
     </div>
-  </div>
-</section>
+
+  </section>
+
+  <!-- Donation Banner -->
+
+  <section class="academy-giving-section"
+           aria-labelledby="academy-giving-title">
+
+    <div class="container academy-giving-inner">
+
+      <div class="academy-giving-copy">
+
+        <h2 id="academy-giving-title">
+          Empowering Education Through Giving
+        </h2>
+
+        <p>Every contribution to Acumen Academy is an investment in the leaders of tomorrow. They are the ones who will reimagine systems and redefine the future.</p>
+
+      </div>
+
+      <%= link_to "Donate Now",
+                  donate_path,
+                  class: "academy-home-button academy-giving-button" %>
+
+    </div>
+
+  </section>
+
+  <!-- Admission Call to Action -->
+
+  <section class="academy-join-section"
+           aria-labelledby="academy-join-title">
+
+    <div class="container academy-join-grid">
+
+      <div class="academy-join-content">
+
+        <h2 id="academy-join-title">
+          Ready to join the Acumen family?
+        </h2>
+
+        <div class="academy-join-actions">
+
+          <%= link_to "Apply Now",
+                      apply_path,
+                      class: "academy-home-button" %>
+
+          <%= link_to "Schedule a Tour",
+                      schedule_tour_path,
+                      class: "academy-home-button" %>
+
+          <%= link_to "Contact Us",
+                      contact_path,
+                      class: "academy-home-button" %>
+
+        </div>
+
+      </div>
+
+      <div class="academy-join-image">
+
+        <img src="/assets/reference/homepage-cta-photo.jpg"
+             alt="Acumen Academy"
+             loading="lazy"
+             decoding="async">
+
+      </div>
+
+    </div>
+
+  </section>
+
+</div>

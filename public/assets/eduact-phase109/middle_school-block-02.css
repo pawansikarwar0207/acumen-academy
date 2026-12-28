@@ -1,0 +1,166 @@
+
+.middle-school-section {
+  /*background-color: #f9f9fb;*/
+  background: url("/assets/eduact-original/media/0a14f2d16da15bec9e570b89.jpg");
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 60px 20px;
+}
+
+.middle-school-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+.middle-school-intro {
+  display: flex;
+  margin-top: -171px;
+    margin-bottom: -67px;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  /*background: url('https://img.freepik.com/free-vector/gray-abstract-wireframe-background_53876-99911.jpg?semt=ais_hybrid&w=740');*/
+  background-size: cover;
+  background-position: center;
+  padding: 30px;
+  border-radius: 12px;
+}
+
+.intro-text {
+  flex: 1;
+  min-width: 300px;
+}
+
+.intro-text h2 {
+  font-size: 36px;
+  color: #2c3e50;
+  margin-bottom: 20px;
+}
+
+.intro-text p {
+  font-size: 18px;
+  color: #555;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.feature-list {
+  list-style: none;
+  padding: 0;
+}
+
+.feature-list li {
+  font-size: 16px;
+  color: #444;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.feature-list li i {
+  color: #e67e22;
+  font-size: 20px;
+  margin-top: 3px;
+}
+
+.intro-image {
+  flex: 1;
+  max-width: 500px;
+  border-radius: 12px;
+  width: 100%;
+}
+
+/* ===== Responsive Media Queries ===== */
+/* ===== Responsive Media Queries ===== */
+
+/* Large desktops (1200px - 1440px) */
+@media (min-width: 1200px) and (max-width: 1439px) {
+  .middle-school-intro {
+    margin-top: -120px;
+    margin-bottom: -50px;
+    padding: 25px;
+    gap: 25px;
+  }
+  .intro-text h2 {
+    font-size: 34px;
+  }
+  .intro-text p {
+    font-size: 17px;
+  }
+  .feature-list li {
+    font-size: 15.5px;
+  }
+  .intro-image {
+    max-width: 480px;
+  }
+}
+
+/* Laptops / small desktops (992px - 1199px) */
+@media (min-width: 992px) and (max-width: 1199px) {
+  .middle-school-intro {
+    margin-top: -100px;
+    margin-bottom: -40px;
+    padding: 20px;
+    gap: 20px;
+  }
+  .intro-text h2 {
+    font-size: 32px;
+  }
+  .intro-text p {
+    font-size: 16px;
+  }
+  .feature-list li {
+    font-size: 15px;
+  }
+  .intro-image {
+    max-width: 450px;
+  }
+}
+
+/* Existing queries */
+@media (max-width: 1024px) {
+  .intro-text h2 {
+    font-size: 32px;
+  }
+  .intro-text p {
+    font-size: 16px;
+  }
+  .feature-list li {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 768px) {
+  .middle-school-intro {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+  .intro-text {
+    min-width: 100%;
+  }
+  .intro-image {
+    max-width: 90%;
+    margin-bottom: 20px;
+  }
+  .feature-list li {
+    justify-content: center;
+    gap: 8px;
+  }
+}
+
+@media (max-width: 480px) {
+  .intro-text h2 {
+    font-size: 28px;
+  }
+  .intro-text p {
+    font-size: 14px;
+  }
+  .feature-list li {
+    font-size: 14px;
+  }
+  .feature-list li i {
+    font-size: 18px;
+  }
+}

@@ -1,0 +1,202 @@
+
+/* ===== Base Styles ===== */
+.tuition-elementary {
+  background: #fdfcfa;
+  padding: 60px 20px;
+  border-radius: 15px; /* fixed typo */
+  box-shadow: 0 8px 24px rgba(0,0,0,0.08);
+}
+
+.tuition-elementary h2 {
+  margin-top: -16px;
+  text-align: center;
+  font-size: 2.2rem;
+  color: #2c3e50;
+  margin-bottom: 15px;
+}
+
+.tuition-elementary p.section-subtitle {
+  text-align: center;
+  font-size: 1.05rem;
+  color: #555;
+  margin-bottom: 40px;
+}
+
+.tuition-main-box {
+  background: linear-gradient(135deg, #f9f3e7, #fff);
+  border: 2px solid #f2c94c;
+  border-radius: 16px;
+  text-align: center;
+  padding: 30px 20px;
+  margin-bottom: 40px;
+ margin-left: 124px;
+    margin-right: 80px;
+}
+
+.tuition-main-box h3 {
+  font-size: 1.6rem;
+  color: #d35400;
+  margin-bottom: 12px;
+}
+
+.tuition-main-box p {
+  font-size: 1.2rem;
+  color: #444;
+}
+
+.tuition-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 0 5%;
+      margin-left: 46px;
+    margin-right: 13px;
+}
+
+.tuition-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 20px;
+  border: 1px solid #eee;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.05);
+  transition: transform 0.2s ease;
+}
+
+.tuition-card:hover {
+  transform: translateY(-4px);
+}
+
+.tuition-card h4 {
+  font-size: 1.2rem;
+  color: #34495e;
+  margin-bottom: 12px;
+}
+
+.tuition-card ul {
+  margin: 0;
+  padding-left: 18px;
+  font-size: 0.95rem;
+  color: #555;
+  line-height: 1.6;
+}
+
+.tuition-card ul li {
+  margin-bottom: 6px;
+}
+
+.highlight {
+  color: #e67e22;
+  font-weight: 600;
+}
+
+/* ===== Responsive Media Queries ===== */
+
+/* Extra Large Devices (Large desktops / 4K screens) */
+@media (min-width: 1600px) {
+  .tuition-elementary {
+    padding: 80px 40px;
+  }
+  .tuition-main-box {
+    padding: 40px 30px;
+  }
+  .tuition-main-box h3 {
+    font-size: 1.8rem;
+  }
+  .tuition-main-box p {
+    font-size: 1.4rem;
+  }
+}
+
+/* Large Devices: Laptops / Desktops */
+@media (max-width: 1440px) and (min-width: 1200px) {
+  .tuition-elementary {
+    padding: 70px 30px;
+  }
+  .tuition-main-box {
+    padding: 35px 25px;
+  }
+  .tuition-main-box h3 {
+    font-size: 1.7rem;
+  }
+  .tuition-main-box p {
+    font-size: 1.3rem;
+  }
+}
+
+/* Medium Devices: smaller laptops / tablets landscape */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .tuition-elementary {
+    padding: 60px 25px;
+  }
+  .tuition-main-box {
+    padding: 30px 20px;
+  }
+  .tuition-main-box h3 {
+    font-size: 1.6rem;
+  }
+  .tuition-main-box p {
+    font-size: 1.2rem;
+  }
+}
+
+/* Tablets / Small Laptops */
+@media (max-width: 991px) and (min-width: 768px) {
+  .tuition-elementary {
+    padding: 50px 20px;
+  }
+  .tuition-main-box {
+    padding: 25px 15px;
+  }
+  .tuition-main-box h3 {
+    font-size: 1.5rem;
+  }
+  .tuition-main-box p {
+    font-size: 1.1rem;
+  }
+  .tuition-cards {
+    gap: 15px;
+  }
+}
+
+/* Mobile Landscape */
+@media (max-width: 767px) and (min-width: 481px) {
+  .tuition-elementary {
+    padding: 40px 15px;
+  }
+  .tuition-main-box {
+    padding: 20px 15px;
+  }
+  .tuition-main-box h3 {
+    font-size: 1.4rem;
+  }
+  .tuition-main-box p {
+    font-size: 1rem;
+  }
+  .tuition-cards {
+    grid-template-columns: 1fr; /* stack cards vertically */
+    gap: 15px;
+  }
+}
+
+/* Mobile Portrait / Extra Small Devices */
+@media (max-width: 480px) {
+  .tuition-elementary {
+    padding: 30px 10px;
+  }
+  .tuition-main-box {
+    padding: 15px 10px;
+  }
+  .tuition-main-box h3 {
+    font-size: 1.3rem;
+  }
+  .tuition-main-box p {
+    font-size: 0.95rem;
+  }
+  .tuition-card h4 {
+    font-size: 1.1rem;
+  }
+  .tuition-card ul {
+    font-size: 0.9rem;
+    padding-left: 15px;
+  }
+}

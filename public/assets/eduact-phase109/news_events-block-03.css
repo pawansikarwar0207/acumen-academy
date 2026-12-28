@@ -1,0 +1,113 @@
+
+/* Section & Heading */
+.section-events-calendar-usa {
+  background: linear-gradient(135deg, #789dda, #caa539);
+  padding: 60px 30px;
+  text-align: center;
+}
+
+.events-calendar-heading-usa {
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+  color: #001c4a;
+}
+
+/* First Row: 3 cards in grid */
+.events-calendar-grid-usa.first-row {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin: 0 auto 40px;
+  max-width: 1200px;
+  padding: 0 20px;
+}
+
+/* Second Row: Centered 2 cards using flex */
+.events-calendar-flex.second-row {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  flex-wrap: wrap;
+  margin: 0 auto;
+  padding: 0 20px;
+}
+
+/* Card Styles */
+.event-calendar-card-usa {
+  color: white;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+  padding: 20px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-width: 350px;
+}
+
+.event-calendar-card-usa:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.2);
+}
+
+.event-calendar-card-usa img {
+  width: 100%;
+  height: 200px;
+  border-radius: 10px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.event-calendar-card-usa h4 {
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #fff;
+}
+
+.event-calendar-card-usa p {
+  font-size: 0.95rem;
+  line-height: 1.4;
+  margin: 4px 0;
+}
+
+/* Color Themes */
+/*.card-yellow { background-color: #f7a534; }*/
+/*.card-pink { background-color: #f74c8d; }*/
+/*.card-green { background-color: #50b66d; }*/
+/*.card-blue { background-color: #5567dc; }*/
+/*.card-brown { background-color: #8c5c47; }*/
+
+/* Responsive Design */
+@media (max-width: 992px) {
+  .events-calendar-grid-usa.first-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .event-calendar-card-usa {
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 600px) {
+  .events-calendar-grid-usa.first-row {
+    grid-template-columns: 1fr;
+  }
+
+  .events-calendar-flex.second-row {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .event-calendar-card-usa img {
+    height: 160px;
+  }
+
+  .event-calendar-card-usa h4 {
+    font-size: 1.1rem;
+  }
+
+  .event-calendar-card-usa p {
+    font-size: 0.88rem;
+  }
+}

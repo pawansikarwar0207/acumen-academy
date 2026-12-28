@@ -1,0 +1,171 @@
+
+/* SECTION WRAPPER */
+.leadership-section {
+  padding: 60px 20px;
+  background-color: #f8f9fa;
+  max-width: 1250px;
+  margin: auto;
+}
+
+/* CUSTOM GRID */
+.leadership-row {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0 -15px;
+}
+
+.leadership-col-4,
+.leadership-col-8 {
+  padding: 0 15px;
+}
+
+.leadership-col-4 {
+  flex: 0 0 33.33%;
+  max-width: 33.33%;
+}
+
+.leadership-col-8 {
+  flex: 0 0 66.66%;
+  max-width: 66.66%;
+}
+
+/* IMAGE */
+.leadership-image {
+  height: 460px;
+  display: flex;
+}
+
+.leadership-image img {
+  width: 100%;
+  height: 100%;
+  border-radius: 12px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+  transition: transform 0.4s ease-in-out;
+}
+.leadership-image img:hover {
+  transform: scale(1.05);
+}
+
+/* CONTENT */
+.leadership-content {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.leadership-content h2 {
+  font-size: 3rem;
+  color: #001b42;
+  margin-bottom: 15px;
+}
+
+.leadership-content .intro-text {
+  font-weight: 600;
+  color: #555;
+  font-size: 18px;
+}
+
+.leadership-content blockquote {
+  font-style: italic;
+  background: white;
+  border-left: 4px solid #001b42;
+  padding: 15px 20px;
+  font-size: 18px;
+  margin: 20px 0;
+  color: #333;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.leadership-content .author {
+  font-weight: bold;
+  color: #001b42;
+}
+
+.extra-info h3 {
+  margin-top: 20px;
+  font-size: 2.3rem;
+  color: #001b42;
+}
+
+.extra-info p {
+  color: #555;
+  line-height: 1.6;
+  font-size: 18px;
+}
+
+/* ------------------ RESPONSIVE ------------------ */
+
+/* Large screens (1440px and below) */
+@media (max-width: 1440px) {
+  .leadership-content h2 {
+    font-size: 2.6rem;
+  }
+  .extra-info h3 {
+    font-size: 2rem;
+  }
+  .leadership-image {
+    height: 420px;
+  }
+}
+
+/* Desktops & laptops (1025px and below) */
+@media (max-width: 1025px) {
+  .leadership-content h2 {
+    font-size: 2.3rem;
+  }
+  .extra-info h3 {
+    font-size: 1.8rem;
+  }
+  .leadership-image {
+    height: 380px;
+  }
+}
+
+/* Tablets (769px and below) */
+@media (max-width: 769px) {
+  .leadership-col-4,
+  .leadership-col-8 {
+    flex: 0 0 100%;
+    max-width: 100%;
+  }
+
+  .leadership-image {
+    height: 66%;
+    margin-bottom: 20px;
+  }
+
+  .leadership-image img {
+    height: auto;
+  }
+
+  .leadership-content {
+    text-align: center;
+    margin-top: -50%;
+  }
+
+  .leadership-content blockquote {
+    text-align: left;
+  }
+}
+
+/* Mobile devices (480px and below) */
+@media (max-width: 480px) {
+  .leadership-content h2 {
+    font-size: 1.8rem;
+  }
+  .leadership-content .intro-text,
+  .extra-info p,
+  .leadership-content blockquote {
+    font-size: 16px;
+  }
+  .extra-info h3 {
+    font-size: 1.4rem;
+  }
+  .leadership-content {
+        text-align: center;
+        margin-top: -4%;
+    }
+  .leadership-image {
+    height: auto;
+  }
+}

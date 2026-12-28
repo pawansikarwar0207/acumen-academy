@@ -1,0 +1,108 @@
+
+    /* Section styles */
+.k5-wellbeing {
+  background: #f0f7f9; /* light background */
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.wellbeing-heading {
+  font-size: 2rem;
+  margin-bottom: 40px;
+  color: #001b44; /* teal accent */
+}
+
+/* Grid container */
+.wellbeing-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); /* 2 per row by default */
+  gap: 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  align-items: stretch;
+}
+
+/* Card styles */
+.wellbeing-card {
+  background: #fff;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  height: 100%;
+}
+
+.wellbeing-card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.wellbeing-card h3 {
+  font-size: 1.3rem;
+  margin: 15px 0 20px;
+  color: #001b44;
+  font-weight: 600;
+}
+
+/* Hover effect */
+.wellbeing-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 6px 16px rgba(0,0,0,0.15);
+}
+
+/* ✅ Responsive Media Queries */
+
+/* Large desktops & laptops (≥1200px) */
+@media (min-width: 1200px) {
+  .wellbeing-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+  }
+}
+
+/* Small laptops & large tablets (992px – 1199px) */
+@media (max-width: 1199px) and (min-width: 992px) {
+  .wellbeing-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+  }
+}
+
+/* Tablets (768px – 991px) */
+@media (max-width: 991px) and (min-width: 768px) {
+  .wellbeing-grid {
+    grid-template-columns: repeat(2, 1fr); /* still 2 per row */
+    gap: 20px;
+  }
+  .wellbeing-card img {
+    height: 200px; /* smaller image height */
+  }
+}
+
+/* Mobile devices (≤767px) */
+@media (max-width: 767px) {
+  .wellbeing-grid {
+    grid-template-columns: 1fr; /* 1 card per row */
+    gap: 20px;
+  }
+  .wellbeing-heading {
+    font-size: 1.6rem;
+  }
+  .wellbeing-card h3 {
+    font-size: 1.1rem;
+  }
+}
+
+/* Optional: Very large 4K screens (≥1600px) */
+@media (min-width: 1600px) {
+  .wellbeing-grid {
+    max-width: 1200px; /* keep grid centered */
+    margin: 0 auto;
+  }
+}

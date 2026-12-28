@@ -1,0 +1,170 @@
+
+/* =================== Academic Enrichment Section =================== */
+.ae-section {
+  padding: 80px 20px;
+  background: linear-gradient(135deg, #f5f7fa, #e4ebf0);
+}
+
+.ae-container {
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1300px; /* Center container */
+}
+
+.ae-title {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #001a45;
+  margin-bottom: 10px;
+}
+
+.ae-subtitle {
+  font-size: 1.2rem;
+  color: #666;
+  margin-bottom: 50px;
+}
+
+/* Card Grid */
+.ae-card-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-content: center;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Card Item */
+.ae-card-item {
+  background: #fff;
+  padding: 30px 25px;
+  border-radius: 15px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+  transition: all 0.4s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.ae-card-item::before {
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(72, 142, 255, 0.05);
+  transition: all 0.4s ease;
+}
+
+.ae-card-item:hover::before {
+  top: 0;
+}
+
+.ae-icon {
+  font-size: 2.5rem;
+  color: #f1bb1d;
+  margin-bottom: 15px;
+  transition: transform 0.3s ease;
+}
+
+.ae-card-title {
+  font-size: 1.3rem;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.ae-card-text {
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* Hover Effects */
+.ae-card-item:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.ae-card-item:hover .ae-icon {
+  transform: rotate(8deg) scale(1.2);
+}
+
+
+
+/* ==================== Responsive Media Queries ==================== */
+
+/* Large desktops/laptops >= 1200px */
+@media (min-width: 1200px) {
+  .ae-card-grid {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+/* Laptops / Medium screens <= 1199px */
+@media (max-width: 1199px) {
+  .ae-card-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+}
+
+/* Tablets <= 992px */
+@media (max-width: 992px) {
+  .ae-card-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+  .ae-title {
+    font-size: 1.8rem;
+  }
+  .ae-subtitle {
+    font-size: 1.1rem;
+  }
+}
+
+/* Small tablets / large mobiles <= 768px */
+@media (max-width: 768px) {
+  .ae-card-grid {
+    grid-template-columns: 1fr;
+    gap: 18px;
+  }
+  .ae-title {
+    font-size: 1.6rem;
+  }
+  .ae-subtitle {
+    font-size: 1rem;
+  }
+  .ae-card-item {
+    padding: 20px;
+  }
+  .ae-card-title {
+    font-size: 1.2rem;
+  }
+  .ae-card-text {
+    font-size: 0.9rem;
+  }
+  .ae-icon {
+    font-size: 2rem;
+  }
+}
+
+/* Extra small mobiles <= 480px */
+@media (max-width: 480px) {
+  .ae-title {
+    font-size: 1.4rem;
+  }
+  .ae-subtitle {
+    font-size: 0.9rem;
+  }
+  .ae-card-item {
+    padding: 15px;
+  }
+  .ae-card-title {
+    font-size: 1.1rem;
+  }
+  .ae-card-text {
+    font-size: 0.85rem;
+  }
+  .ae-icon {
+    font-size: 1.8rem;
+  }
+}

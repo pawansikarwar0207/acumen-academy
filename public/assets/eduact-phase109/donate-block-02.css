@@ -1,0 +1,61 @@
+
+    .section-why-donate {
+  background: linear-gradient(to right, #fefcea, #f1da36);
+  padding: 80px 20px;
+}
+
+.container-why-donate {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  max-width: 1200px;
+  margin: 0 auto;
+  gap: 40px;
+}
+
+.text-why-donate {
+  flex: 1;
+}
+
+.heading-why-donate {
+  font-size: 36px;
+  color: #0f172a;
+  margin-bottom: 20px;
+}
+
+.paragraph-why-donate {
+  font-size: 18px;
+  color: #334155;
+  line-height: 1.7;
+}
+
+.image-why-donate {
+  flex: 1;
+}
+
+.image-why-donate img {
+  width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+/* Mobile Responsive */
+@media (max-width: 480px) {
+  .container-why-donate {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .image-why-donate {
+    order: -1;
+    margin-bottom: 20px;
+  }
+
+  .heading-why-donate {
+    font-size: 26px;
+  }
+
+  .paragraph-why-donate {
+    font-size: 15px;
+  }
+}
