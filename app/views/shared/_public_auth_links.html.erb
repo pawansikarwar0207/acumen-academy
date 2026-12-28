@@ -1,0 +1,4 @@
+<% unless user_signed_in? %>
+  <li class="acumen-auth-menu-login"><%= link_to "Login", new_user_session_path %></li>
+<% end %>
+<li class="acumen-auth-menu-admin"><%= link_to "Admin", admin_access_path %></li>
