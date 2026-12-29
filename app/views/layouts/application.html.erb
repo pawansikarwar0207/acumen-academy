@@ -11,7 +11,7 @@
 remaining_page = original_remaining[request.path]
 remaining_page ||= {"contact"=>"contact", "career"=>"careers", "donation"=>"donate"}[@kind] if request.path == "/inquiries"
 %>
-<% if remaining_page && !user_signed_in? %>
+<% if remaining_page %>
   <%= render "shared/original_remaining/#{remaining_page}" %>
 <% else %>
 <% original_programs = {
@@ -26,7 +26,7 @@ remaining_page ||= {"contact"=>"contact", "career"=>"careers", "donation"=>"dona
 }
 original_program = original_programs[request.path]
 %>
-<% if original_program && !user_signed_in? %>
+<% if original_program %>
   <%= render "shared/original_programs/#{original_program}" %>
 <% else %>
 <!doctype html>
@@ -37,6 +37,24 @@ original_program = original_programs[request.path]
     <meta name="theme-color" content="#0a1b2b">
     <meta name="description" content="Explore Acumen Academy’s learning programs and admissions.">
     
+    <link rel="stylesheet" href="/assets/eduact-original/css/22958b614281-bootstrap.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/af1afefe2966-bootstrap-select.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/eeb64ac4dd22-jquery-ui.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/960ef5acdb69-animate.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/8a4f8340793b-all.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/79f584859464-style.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/04a8f3d233c7-jarallax.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/ee8736e7acc8-jquery.magnific-popup.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/3153de70820a-nouislider.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/523e4e8bdf1e-nouislider.pips.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/c25ad78dbba3-odometer.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/6bd484a7af3d-tiny-slider.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/faafbba519a7-owl.carousel.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/4888f55fea29-owl.theme.default.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/f5659550b27d-all.min.css">
+    <link rel="stylesheet" href="/assets/eduact-original/css/15222f14d30c-eduact.css">
+    <link rel="stylesheet" href="/assets/eduact-original/integration.css">
+    <link rel="stylesheet" href="/assets/eduact-phase105/integration.css">
     <link rel="stylesheet" href="/assets/site.css">
     <link rel="stylesheet" href="/assets/navigation.css">
     <link rel="stylesheet" href="/assets/footer.css">
@@ -70,9 +88,10 @@ original_program = original_programs[request.path]
   <link rel="stylesheet" href="/assets/qa-fontawesome/css/all.min.css">
   <link rel="stylesheet" href="/assets/reference-final.css">
 </head>
-  <body class="academy-public">
+  <body class="academy-public eduact-source-public acumen-shared-shell">
     <a class="skip" href="#main">Skip to content</a>
-    <%= render "shared/header" %>
+    <div class="page-wrapper">
+    <%= render "shared/public_shell_header" %>
 
     <%= render "shared/toasts" %>
 
@@ -80,9 +99,33 @@ original_program = original_programs[request.path]
 		  <%= yield %>
 		</main>
 
-    <%= render "shared/footer" %>
+    <%= render "shared/original_programs/footer" %>
+    </div>
 
-    <%= render "shared/back_to_top" %>
+    <%= render "shared/public_shell_mobile" %>
+    <script src="/assets/eduact-original/js/f2ce75514766-jquery-3.5.1.min.js"></script>
+    <script src="/assets/eduact-original/js/9a13c1abf23d-bootstrap.bundle.min.js"></script>
+    <script src="/assets/eduact-original/js/916515b28afc-bootstrap-select.min.js"></script>
+    <script src="/assets/eduact-original/js/09e680d6efde-jquery-ui.js"></script>
+    <script src="/assets/eduact-original/js/20cc3f4c33a7-jarallax.min.js"></script>
+    <script src="/assets/eduact-original/js/23e6efcd54a4-jquery.ajaxchimp.min.js"></script>
+    <script src="/assets/eduact-original/js/53f6f99ccb55-jquery.appear.min.js"></script>
+    <script src="/assets/eduact-original/js/f5dc13a18d5e-jquery.circle-progress.min.js"></script>
+    <script src="/assets/eduact-original/js/a9ee5d9e1a37-jquery.magnific-popup.min.js"></script>
+    <script src="/assets/eduact-original/js/5ce53f4aa8e3-jquery.validate.min.js"></script>
+    <script src="/assets/eduact-original/js/2173dfcdf4d9-nouislider.min.js"></script>
+    <script src="/assets/eduact-original/js/c2321ac95217-odometer.min.js"></script>
+    <script src="/assets/eduact-original/js/8ba3c25a4d9e-tiny-slider.min.js"></script>
+    <script src="/assets/eduact-original/js/2b76f89bf421-owl.carousel.min.js"></script>
+    <script src="/assets/eduact-original/js/882d39c418c3-wNumb.min.js"></script>
+    <script src="/assets/eduact-original/js/493d07533132-jquery.circleType.js"></script>
+    <script src="/assets/eduact-original/js/1634ec2bb059-jquery.lettering.min.js"></script>
+    <script src="/assets/eduact-original/js/b94f2b503c92-tilt.jquery.js"></script>
+    <script src="/assets/eduact-original/js/ffa7559a4939-wow.js"></script>
+    <script src="/assets/eduact-original/js/bb5541201c94-isotope.js"></script>
+    <script src="/assets/eduact-original/js/40883d68d297-countdown.min.js"></script>
+    <script src="/assets/eduact-original/js/92afa57f0879-eduact.js"></script>
+    <script src="/assets/eduact-phase105/integration.js"></script>
   <script src="/assets/about.js" defer></script>
   </body>
 </html>

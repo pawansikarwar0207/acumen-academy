@@ -1,0 +1,71 @@
+<header class="main-header">
+            <nav class="main-menu">
+                <div class="container">
+                    <div class="main-menu__logo">
+                        <a href="/">
+                            <img src="/assets/eduact-original/media/b62c3473cd9a18ce29e22054.svg" height="120" width="150" alt="Acumen Academy" class="Eduactt">
+                        </a>
+                    </div>
+                    <div class="main-menu__nav">
+                        <ul class="main-menu__list">
+                            <li class="<%= request.path == "/" ? "current" : "" %>">
+                                <a href="/" <% if request.path == "/" %>aria-current="page"<% end %>>Home</a>
+
+                            </li>
+                            <li><a href="/about">About Us</a></li>
+
+                            <li class="dropdown">
+                                <a href="#">Programs</a>
+                                  <ul>
+                                      <li><a href="/admissions">Admissions</a>
+                                    </li><li class="dropdown"><a href="#">Academic Programs</a>
+                                    <ul>
+                                        <li><%= link_to "Academic Overview", academics_path %></li>
+                                        <li><a href="/elementary-school">Elementary School (Grades PreK-5)</a></li>
+                                         <li><a href="/middle-school">Middle School (Grades 6-8)</a></li>
+                                          <li><a href="/high-school">High School (Grades 9-12)</a></li>
+                                           <li><a href="/child-programs">Child Programs &amp; Practices</a></li>
+                                    </ul>
+                                    </li>
+
+                                    <li class="dropdown"><a href="#">Islamic Studies</a>
+                                    <ul>
+                                        <li><a href="/islamic-studies">Islamic Studies Curriculum</a></li>
+                                    </ul>
+                                    </li>
+                                        <li><a href="/arabic-language">Arabic Language</a></li>
+
+                                      <li><a href="/student-life">Student Life</a>
+
+                                    </li><li><a href="/summer-programs">Summer Programs</a></li>
+
+                                </ul>
+                            </li>
+                             <li class="dropdown">
+                                <a href="#">Resources</a>
+                                  <ul>
+                                    <li><a href="/academic-calendar">Academic Calender</a></li>
+
+                                    <li><a href="/news-events">News &amp; Events</a></li>
+                                    <li><a href="/family-portal">FACTS Family Portal </a></li>
+                                    <li><a href="/careers">Careers</a></li>
+                                    <li><%= link_to "Request Info", request_info_path %></li>
+
+                                </ul>
+                            </li>
+                              <li><a href="/contact">Contact Us</a></li>
+                              <%= render "shared/public_auth_links" %>
+
+
+                        </ul>
+                    </div><div class="main-menu__right">
+                         <a href="/donate" class="eduact-btn"><span class="eduact-btn__curve"></span>Donate</a>
+                        </div>
+                    <div class="main-menu__right">
+                        <a href="/apply" class="eduact-btn eduact-btn-second"><span class="eduact-btn__curve"></span>Apply Now</a>
+                        <a href="#" class="main-menu__toggler mobile-nav__toggler"><i class="fa fa-bars"></i></a>
+                    </div>
+</div></nav>
+            </header>
+<div class="stricky-header stricked-menu main-menu">
+            <div class="sticky-header__content"></div></div>

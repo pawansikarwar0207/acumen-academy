@@ -188,3 +188,132 @@ body[data-original-remaining="careers"] .apply-now-form-wrapper p {color:#16264a
     letter-spacing: 0.15px;
   }
 }
+
+/* ACUMEN PHASE 10.4.2 AUTHENTICATED NAVIGATION */
+
+.eduact-source-public .acumen-public-logout-form {
+  margin: 0;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+.eduact-source-public .acumen-public-logout-button {
+  appearance: none;
+  background: transparent;
+  border: 0;
+  border-radius: 0;
+  box-shadow: none;
+  margin: 0;
+  padding: 0;
+  font-family: inherit;
+  font-size: inherit;
+  font-weight: inherit;
+  line-height: inherit;
+  color: inherit;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.eduact-source-public .acumen-public-logout-button:hover {
+  color: #eab900;
+}
+
+.eduact-source-public .acumen-public-logout-button:focus-visible {
+  outline: 2px solid currentColor;
+  outline-offset: 4px;
+}
+
+.eduact-source-public .mobile-nav__container
+.acumen-public-logout-form {
+  display: block;
+  width: 100%;
+}
+
+.eduact-source-public .mobile-nav__container
+.acumen-public-logout-button {
+  display: block;
+  width: 100%;
+  min-height: 44px;
+  text-align: left;
+  color: #fff;
+}
+
+.eduact-source-public .mobile-nav__container
+.acumen-public-logout-button:hover {
+  color: #eab900;
+}
+
+
+/* ACUMEN PHASE 10.4.5 NAVIGATION POLISH */
+
+.eduact-source-public .main-menu__list
+.acumen-public-logout-button {
+  font-size: 15px;
+  font-weight: 600;
+  letter-spacing: 0.15px;
+  color: #111111;
+}
+
+.eduact-source-public .main-menu__list
+.acumen-public-logout-button:hover {
+  color: #eab900;
+}
+
+.eduact-source-public .mobile-nav__container
+.acumen-public-logout-button {
+  color: #ffffff;
+  min-height: 44px;
+}
+
+.eduact-source-public .mobile-nav__container
+.acumen-public-logout-button:hover {
+  color: #eab900;
+}
+
+body[data-original-remaining="home"]
+.highlight-card p {
+  color: #39445b;
+}
+
+/* ACUMEN PHASE 10.4.7.3 SHARED SHELL NAVIGATION */
+
+/*
+ * Prevent legacy responsive navigation rules from hiding
+ * the shared public navigation on fallback pages.
+ * The existing redesigned page layouts are unaffected.
+ */
+
+body.acumen-shared-shell
+.page-wrapper > header.main-header {
+  position: relative !important;
+  top: auto !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+body.acumen-shared-shell
+header.main-header > nav.main-menu {
+  display: block !important;
+  position: relative !important;
+  inset: auto !important;
+  width: 100% !important;
+  height: auto !important;
+  overflow: visible !important;
+}
+
+@media (max-width: 991px) {
+
+  body.acumen-shared-shell
+  header.main-header .main-menu__toggler {
+    display: inline-flex !important;
+    align-items: center;
+    justify-content: center;
+    visibility: visible !important;
+    opacity: 1 !important;
+    min-width: 32px;
+    min-height: 32px;
+    pointer-events: auto;
+  }
+
+}
